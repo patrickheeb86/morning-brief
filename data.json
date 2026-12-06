@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T02:57:24.520897Z",
+  "generated": "2026-12-06T02:28:26.147899Z",
   "forex": {
     "eur_chf": {
       "rate": 0.9223,
@@ -13,8 +13,8 @@
     }
   },
   "bitcoin": {
-    "price": 43767,
-    "changePct": -15.61632954443059
+    "price": 43640,
+    "changePct": -0.9035200654592019
   },
   "stocks": [
     {
@@ -44,26 +44,50 @@
   ],
   "news": [
     {
-      "title": "Dr. Natalya Borakowski’s Desert Bloom Skincare to Host Holiday Shopping Party in Scottsdale",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeGRNNHJXUGdxak5abmZPWjRybWF4dEFxOHFSVEhWRTF6ampFZnRQbGVqRTJmRklwWmg5ZTNEdDRCeTF2Tlo4Z0RLX2l0cUZYdnZrbEZpamJoa2R2U0hCQ1ZJQ2xraktrdWZoazZMQmhLby16WWtqNjgxcVdXS2RlY2l0SlpBaS1sMzg1dHU3cEpEZkpxX29fTkRUNzFVSHFTU3E1bWlGckZoZ1lFTC1Fdk9jcjBWRmJLVVl4MlNhN2dhcl9oZFc5M19sTUJEWUtqdUdFUmdqaXhISWRMekcxdVFRZmVFQlNycjlpN0c2blNRNnAtQ3NtbkZicDk1Zw?oc=5",
-      "source": "azcentral.com and The Arizona Republic",
-      "ago": "34 Min.",
+      "title": "Schwere Verletzungen! USA-Gastspiel endet für zwei Ski-Alpin-Asse bitter",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPckxUT2dQNmFja0EwMklLYkRCOEd6d1lPNnhJcmstSEhjeThoV3BCM3ZpbGY2RGEydjZnR0wxdXJNX05nTlZ6emFQcFJlY3BSUHF6VlBXazdPXzRXMlRoSjdPazhwVFhJQk82b1d4MWVIUDdYNWFHcmc1WWxfUjZ5U3E0M0poTWdnclY3Q3BmZURSaGRoS0xfWmstWmkzczF6T0V5eXBNcXRVdEN6WU9vbWktYkx1Zw?oc=5",
+      "source": "SPORT1",
+      "ago": "5 Std.",
+      "group": "Kliniken Schweiz",
+      "summary": ""
+    },
+    {
+      "title": "Florida Politics Now",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2VLUHFxQlRheUhHbHA1b3ExUmtzQ1F4cUJPd2tEWF8tYWxPZDl1MlVDbkR3Zll4OEJ6SHJDRGllRjFqM2tYTjdPNnc1TjY2bm5RTGxySDJ2QmxpM0k4YWtyMVI2cFNVNFZkcDI1NFlLRzh4cmpSc2cydlFRTGx1ZW9FRFJYeWJnbUpZYWV3?oc=5",
+      "source": "WSMV",
+      "ago": "10 Std.",
       "group": "Markt & Kongresse",
       "summary": ""
     },
     {
-      "title": "Phony NYC doctors gave boob job to NYC woman while she was fully awake:prosecutors",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbjZGcFpHd1M3Z2xaMk1idVMxVGx1QURuZERYd1lmejg5MlQ0MHNfVGwzbklHeTRzdndxdkp4WGtLRTB0OEhvYmhGejZ2RFNFZ0tIOTkyT1pSWkNOVXVvWXBQY0dDLU4xbENuLUN5d3Z0ejJJSDlzbWhjREtJS2xQb25LOFZ2dXhOLTFwbHg1ZEVjV1hXM2NERm80bUFnX3V1UWp5dXRpQmJVZ3NoZnFSdlBrYjVJaVNESzNjeHdDZE1HMkpK?oc=5",
-      "source": "New York Post",
-      "ago": "2 Std.",
+      "title": "House Call: Body contouring after significant weight loss",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbUhEdkt0enFXYUVRaGVrSTNsOU9ZX2drRURDeE5nRERaVE02NWo4eEtvNDU5cDV2U3dxLUVtZEJXQUt4ZlFZc28zNC1UQ2ExTkVEYlpiZWd2R2MzVEV6cEZBZGRmVWhONWRpMEJPaTlreHdmTVNaUWVDb05aQ2w5OGxSMFZSSU9COC10ZjY2NzUwbFRCLV9iWk1MTHhuMkM2eHVGa2Y1dFRsdExFM0Iw?oc=5",
+      "source": "WOWT",
+      "ago": "10 Std.",
       "group": "Markt & Kongresse",
+      "summary": ""
+    },
+    {
+      "title": "Establishment Labs Aktie: Aktienkurs, News & Analyse",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsalJHQ3U1YXVEVUtjdEJTUE9NbGhJY3Raa2hHRi1TZHFZMVJwdlZuSlRGRlFPelEzNWd2TGU0ZGxxZ29VOTdXYVNnQmVjOGpqQUJpTmZDMkZnU1Y4eTFia2djMUY?oc=5",
+      "source": "AktienCheck.de",
+      "ago": "19 Std.",
+      "group": "Motiva / Establishment Labs",
+      "summary": ""
+    },
+    {
+      "title": "Netzwelt-Adventskalender: Hinter Türchen 5 wartet die einzige Smartwatch, die den Blutdruck wie beim Arzt misst",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS0lOWmlWX0lmNkhRSE11RUJveVd6Y25Xd0FqWVVzbkxpUkV6QkY3dHd4X2s5QVlJeVJHVC0zSzQ1NXFPUm1KSU9JcWlnYXVrY0JQdkU2YkMwV29EZEl1Q2RTclJpZHBXc2lmaXBpNjROazRBcTBJb1dfSktIM3h0WVRFSC1KcXpCdmxObTZ4bkZtWHMyNmNKY2cwdEFIcnJaSjNwdW1VMTFYT05VdkRINWRjd1JqOFlFczN0YWItM2c?oc=5",
+      "source": "Netzwelt",
+      "ago": "22 Std.",
+      "group": "Regulatorik Schweiz",
       "summary": ""
     },
     {
       "title": "30 Years of Restylane: Advancing Individualized Facial Rejuvenation",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa1gxbjlxQmFwRVZUdzR1bndxcE8wWUhFVGhwRElrNFBZblR4VldKSTNIak1lLU81X0lFYTBFT3VjdmpPRDJrUW1EVUxheDJaQ3JaOHpTMUN6SjRjT01SMXNjOHNfWnJCVmM2TW9KajV6X28xa1dtajJ2TnNPYUxMY2xCTjNQYVdjcFFSczFhYUtuYjJ6blRNZmJaaFpJakxXNF9USnNhOA?oc=5",
       "source": "Dermatology Times",
-      "ago": "7 Std.",
+      "ago": "1 Tag",
       "group": "Galderma Aesthetik",
       "summary": ""
     },
@@ -71,7 +95,7 @@
       "title": "Hirslanden Klinik Birshof – Ihre erste Adresse für den Bewegungsapparat",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaGt3RDNQb0xFWHZsZjEyWXFLSnE0a3dZWTJKTjZiY3ZVbFBqaTJXN2VWUU9Tb21fVmlyeTgwbFFzZmVvcGJNTFFsUTMtTS0wYVZrQzVHMEJLcnBnbWhvdC1Wd0FWRnJkWlg3Qjhwc0JtemVFZEQ2TGdWRC04TVVVTWZlaDlXbWhCLUpQRDJBam5oZHBnWGlFNlgzcERfLXNpMVZXVTNoNU10SzVjTFlFd253?oc=5",
       "source": "Horizont",
-      "ago": "11 Std.",
+      "ago": "1 Tag",
       "group": "Kliniken Schweiz",
       "summary": ""
     },
@@ -79,7 +103,7 @@
       "title": "Tighten-Up for an Skin-Credible Race",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTENXZk1OaUJiZGR3elZlcDdzNFRHS2Zacy1zQ1NSS3NXVE00T3NmWThGZDB5RDh6ZnpvX0FJaG5VdGNCZ01sMnd5NGxTbmhXZmVNLTQ2TF9SZFI1Tmlpa252N0JYZ1NyNEtyTlp3R3FfUzBHWlVKeDUxNmExVFMtMU9RYWJGU1NUZ1lrX0d3MlMtSThUN0RNcmIyNzlLS2VUMGpWbUl6b9IBrAFBVV95cUxPc1h4THJrcDNJcGNDWFM3UjgybVB5dkVscVBvbTZISkZnaUJmNk42M3dNdTRPUUhkNnQ1VnZrV1ExZkFjT3NEUTBJbjZjTk1POXQ4T3N1M3UzOVA3TGpnWXplN1Q2WXdLSmZEOGFMZ29VVkxUeEZrT2cyNV9JbzlNcWtWOFdpTHE0eWVlUk50Qjl2MVJMVWZab1BRVzU5dEszSnZXcmxZSVpQRFNJ?oc=5",
       "source": "Deccan Chronicle",
-      "ago": "13 Std.",
+      "ago": "1 Tag",
       "group": "Skincare & Geraete",
       "summary": ""
     },
@@ -87,23 +111,23 @@
       "title": "Der Zahlenkrieg zwischen Helsana und Interpharma",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdHVaTVpIMlFydmh1clM5WXZWeXNNZUNlUGptcFU3a1lTMXBOdG1KaGFsTndRVTJmM3llZzZnRVROTVQ3TmxTWFBNUTkwY19YendpeUlObG5VcmVxallYZDVsVlA1QmhfSEtXMVR3MDVncTdhYUVHSmlabzh6b2Z3X0FuUHBic2szbXpxR0pPbV82YUE?oc=5",
       "source": "agefi.com",
-      "ago": "17 Std.",
+      "ago": "1 Tag",
       "group": "Regulatorik Schweiz",
       "summary": ""
     },
     {
-      "title": "Galderma Shareholders Approve All Extraordinary General Meeting Proposals",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmlZS2JoVHJVdFZkTnNLZDZOT3NsalpXMnRGQTA4T1Z2bVJKLXRoTjFZVnMwcUdWb0t4LS1HRW1Zc3pXcmVkajUwWVJET3FXLUwwTUFHVVQ5UW1hMDZVeDlkcGVOUGlwbUhBUEhEamFWQnpfTlQyTG50cFBsdkhUOHhwdG1lMERFTkpMZWVzbUNwcm1yMmR1Z2tHeHJxYU4yckNING5BdmtaVXZIOHpGdGdfc0hXZnRPU0JmZVJsd1p6Z3lnaHgybkV3?oc=5",
-      "source": "Business Wire",
-      "ago": "1 Tag",
-      "group": "Galderma Aesthetik",
+      "title": "Actor Moon Chae-won Says Ulthera Felt Like 'Being Hit on the Bone'",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRURJZUVURG9qRm9rOHlyckUtVEMyTmc3QlMwOVMxV2pUTktSZS1SXzdSbDhmLUFMQllVT2tOZjNZdnQybVJKT2xoTmQ2d2JzbWljMFhxOTJWMDd1VTd3TElXeWwzSFVlQ1FSejA5WE9NQy04S2o0MWJlT0tONHRrNmsxaXRBWHZtUWg2SWpkbWwtN1M3TnduT0VraW5WQS1iWXlJ?oc=5",
+      "source": "Seoul Economic Daily",
+      "ago": "2 Tage",
+      "group": "Skincare & Geraete",
       "summary": ""
     },
     {
       "title": "Moon Chae-won Says Ulthera Felt Like Hitting Bones",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOFFDZ01vMjM2Y1RYOEoyMk5mYnByUWMzNGZfaHJMTmpnN211dEhOZ3d2N2V5dW1MNnpKWEhGU3U0anp2YS1aVnVKaUItSW5FMjVWTjVDWVpXZzJjelJ3ckhQdGtqMktKS0kxZmtvWENxQlY3OGRSRHNudlRfSThBUmFKU1ZuM1V5QlZrTnBn?oc=5",
       "source": "조선일보",
-      "ago": "1 Tag",
+      "ago": "2 Tage",
       "group": "Skincare & Geraete",
       "summary": ""
     },
@@ -111,7 +135,7 @@
       "title": "Moon Chae-won recalls painful Ultherapy experience and rules out must-have treatments",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMG5keGxTYzBYTHVJdUJIblNFbjU4azJfT2prY2U1SWp3ZWhOWDJNVkc0QllSQTFJbGIzOXpUN3o5LWRRZ3cyQ0JRcnFCdmhjYUFRdGpRLU9XWE1laU9IaGtWY1BoT1VVdThoYWR0dXk4QVM4OTlmYXpOVkk1WHdHTXRjbTQyeEJO0gGcAUFVX3lxTE9zazdWczQ4eVk5RjFNWUR5SG5xTGpBcnZPNEhxYXVkMVlpeVI0aWtieU9kUHpaYlY3aGYyMUNvMlpZWG5YcHJDZGZTaFBVWFJvSVk0d0dqek9rb3NHMVBMZkZtb3dGMFFwWndaSVRQaVNfQTUyeDFRNWUyTFE5cjlUQVY3LWo2MFlocXliN0FrRUd2SlFiWlZTR010ag?oc=5",
       "source": "Chosunbiz",
-      "ago": "1 Tag",
+      "ago": "2 Tage",
       "group": "Skincare & Geraete",
       "summary": ""
     },
@@ -119,7 +143,7 @@
       "title": "MDR-Reform: Weniger Bürokratie und 3,3 Milliarden Euro Einsparpotenzial pro Jahr",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EeF9NMkVwYlVPc2w1VTNTeFVwRFA4OVk0ZGNfdVlDLVprUmQtdFVMTzRvcGJJX0hBLUo1WTZyZS1iMlRLZGpNeGFqQlEzckN1T3RwY0hTTQ?oc=5",
       "source": "Presseportal",
-      "ago": "1 Tag",
+      "ago": "2 Tage",
       "group": "Regulatorik Schweiz",
       "summary": ""
     },
@@ -127,7 +151,7 @@
       "title": "Integra LifeSciences auf der Citi Jährlich Global Healthcare Conference 2026: Turnaround gewinnt an Kontur",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMFNHQ0MyNW5VRFpvc2w5eHd2S2RfS3M4VDlSSzhBVmllcWN5ZHl4NzJnem5SYjJXZ0tMVTFCaUhpZ0RGLUZnanFXRWlRaE1tbTlMQmZmR2RFWGQzM3BITmJVYkxhdEItTFpyVEg2Nm5Rb1BiMnU1WXBRLVdBNVM0M0pCMHlGVEF6TlU2ZGk4cHBQaG1xd2hmc1ZXTk11VzhRNHVnZERTb2RxcHVXMnBNX0I1YmtveFZ5OFpjYU15Skk5TlhvYlpaNHRBM0pEY3FmWjR2eTlXaVhpeHlrWXhoQ2xPdHhadXZvWktVSDZMRkZ0dw?oc=5",
       "source": "Investing.com Deutsch",
-      "ago": "2 Tage",
+      "ago": "3 Tage",
       "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     },
@@ -135,23 +159,15 @@
       "title": "Integra LifeSciences at Citi Annual Global Healthcare Conference 2026: turnaround builds",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUl8tVWhOTFZkX2FuVDJPNXFfeTMzNENnTzhXaU1LM2tsYkJOcmVFS2xQQU4zTlBfWC1zQmc3eVRNaFFxM1RUbzBkMjVJMlpNM09CaU5ZYXZoREtuOU9aU3ZuVkR5N2NsNVlWRnI0QWdpb2ZEdEdBMC04LVBJNzEtU0htZVE1elZwVE9yQ2h4R2E3czdJbGNYd1pXYXhnQ1h1S2NBZllHSWQxdXNHckg0YnRObEtCNnZZN3VPVkoyeXYxOUQ3UVdFSnhiMkFnUEZZbmlGV0R2aFdTeDA?oc=5",
       "source": "Investing.com",
-      "ago": "2 Tage",
+      "ago": "3 Tage",
       "group": "Integra / Lipoelastic / Absorbest",
-      "summary": ""
-    },
-    {
-      "title": "Bausch Health Companies Inc (BVF.HM) Interactive Stock Chart",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yclRkc0w0WWtkWVBYTm9UQldJX0duM3Mxb095SW9icjJtY3pfNVBQSG9rVl9LN3JKT0VNN3pfVVNQVnRTR1U3NlRZNTNCUDBBMnZnSGN6WUNKeXJn?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "ago": "2 Tage",
-      "group": "Skincare & Geraete",
       "summary": ""
     },
     {
       "title": "Analysts’ Top Healthcare Picks: Elanco Animal Health (ELAN), Anteris Technologies Global Corp. (AVR)",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNSndFNm05ejVQRVBWekx2YXZRdEh5TjVQMGlCcmt0MzFaeE5DelBrbnZOQ0hPUnkzVEoybWJpTVRzTVZ5SW9ibDVqN1puVTFuczgyWXdCaFZsdW1WcW1kMWdDRDRzUGJwT0RrWm1xSHd5R3UyZjFlblJyQS0tUnVmemFkZUthSEFGTlVtYkJHbGNLU0gyc0MwdTlvb2F0TUJEZTFKMzNEREV1Y25UZG1vb3U1eldYV2dQNGpnTWtjeVF2WUJSbG9WdW1sWWItdWF3NDRtdTJEdWg3OEpMUHZPME5BNUVaZlVxY2N2Zzlhb0Zjb2o2Q0VBNXdTdjJXaDkyX1p5ckZWcw?oc=5",
       "source": "The Globe and Mail",
-      "ago": "2 Tage",
+      "ago": "3 Tage",
       "group": "Motiva / Establishment Labs",
       "summary": ""
     },
@@ -159,7 +175,7 @@
       "title": "Sechsfacher Preis für dasselbe Implantat",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0I3MEUweWptTERzcExxeU5JSHVoMnA3MnE3MURhMTQ0UHpOblp2QVhrMGp4SHZMVHBRa1FYb0tmNDNwXzZuYWF1Y2ktWHdmLV9CT3ZXNm9SUE15QkkxT3VKWnBRMEZrMUJmQS1sQjRTaDZvTThXSjRBV1JyWVlvd0VNWEU?oc=5",
       "source": "Medinside",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Regulatorik Schweiz",
       "summary": ""
     },
@@ -167,7 +183,7 @@
       "title": "Establishment Labs raised 2026 revenue guidance above $274 million after third-quarter growth.",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNEozT01LVzI1U2txQlhaZUQyWUZXal9sWUpGNGZrMEo3aFVERmc1eS1xNVpHUkZoZ0I3OC1JQ1BBbWFFVG1ZN2xQZzdZRUNMSmpRSDNiNE5PMDBUSEJuZzBXLU1PYU9SWDhLZUxaYzBMUUZ3UEY5c3VGVERhWExyTmdyd2Y5dDI1X21LYXQzRVAxdjF1VFE?oc=5",
       "source": "Pluang",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Motiva / Establishment Labs",
       "summary": ""
     },
@@ -175,32 +191,16 @@
       "title": "Establishment Labs: 3 Key Takeaways for Long-Term Investors",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRVBSSEExM0ZRQWd1OG9jakdSaXp5Zkh5cmN1TW04Sl85MW1CbHE2Qy0xUVNsc1BVd2g1RFEtNnlZQ1RqLUtDRDZDTXBfNGFjQUNBYUdsRFNtbEowU09OV2FhQUZpR21zZ3lyZVNOVmpNMW9zLWNiYllDT0pHTnpKQ2R5ZDQyZ0tTYzhOazZZTi1DN191NEc5NUVVREpsTE5MZTJZel84Qm85Q0c1QkR3ZWgwUDVVYWEyWDdLUnFieFFJQVlfVjVkVXpKeHhwbXZXcWRUTkt5N3hzVnRf?oc=5",
       "source": "The Globe and Mail",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Motiva / Establishment Labs",
-      "summary": ""
-    },
-    {
-      "title": "Swissmedic nach Millionenverlust: Bundesbeitrag soll weg",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObnplT01GZmN3ajJybXlnbVBpTmtfM2VYUWEzbmNYd1BXQXRhSUtldWhFVEdMTVVDb01NaWd0YXgzcm1CeC1vOVBQZWk1ZFk2ejk1cEZKcGJLanp0NkxubkpaYmxacHdaTjdqVFVmVjFuMVdyX240Y05va0FzMkstYy1LMFE1X2NGRGl3TXotdmNWTDhnMmNaajBLTFM?oc=5",
-      "source": "HZ Insurance",
-      "ago": "3 Tage",
-      "group": "Regulatorik Schweiz",
       "summary": ""
     },
     {
       "title": "Pomerantz investigates Integra LifeSciences over securities fraud claims",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWTNmQXAtMnpnSHlraGl2MHhSNnR0T29lR2M3Wk0ta2pZcDZQU2VxNkpUcnFrSEs4VVRYQjBYWU54VjdzTE5zSTZ2Mmp6bGtNanpYTVd5YXBDeHp6YmhvVmJjVWJSTUY3bVFzTjNFUFlQeXVuVURrMzFzaGFWUXVkRVZFbXpTZUxJNFFZbmNOQmhXM2NjLWdWdm1IY3Bqd1RpczFMYTNxSnItTEcwdXBnaFFiVUR1WnJHNmZtS3VNZGhLdw?oc=5",
       "source": "scanx.trade",
-      "ago": "3 Tage",
-      "group": "Integra / Lipoelastic / Absorbest",
-      "summary": ""
-    },
-    {
-      "title": "HC Wainwright initiates Apyx Medical coverage with Buy rating",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMkxBc2RYVkJnU2JMVFRVRE45SHRjS3pQTE9jUDVFNjUyRXBWaFV0VGhFSWtzYkdpSnBaMzdqMmtiZ1hEN3c3NTZwcnBNR1RmdzlkMmhoeEdnZ0NsdnFJd3AzUUQ3djRKNUJhVm82N0F4dF9zTkdxZzJ2TUNYX3hzNmhrMXRHQTdnemw0N2VPMzBkYWxRM1ZEbTVta1FQZzlOc09wSHNDZlN3WEU1dUt0Z0pkVzlOTEF2WmJ6MUhldkZGODA?oc=5",
-      "source": "scanx.trade",
       "ago": "4 Tage",
-      "group": "Apyx / Renuvion / AYON",
+      "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     }
   ]
