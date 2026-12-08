@@ -1,85 +1,141 @@
 {
-  "generated": "2026-12-07T02:42:28.096217Z",
+  "generated": "2026-12-08T07:10:13.761677Z",
   "forex": {
     "eur_chf": {
-      "rate": 0.9223,
-      "change": 0.0036000000000000476,
-      "changePct": 0.3918580603026067
+      "rate": 0.9259,
+      "change": 0.0035999999999999366,
+      "changePct": 0.39032852650980554
     },
     "usd_chf": {
-      "rate": 0.8539024164429219,
-      "change": 0.005375585372449976,
-      "changePct": 0.633519786954565
+      "rate": 0.8521859180855959,
+      "change": -0.0017164983573260129,
+      "changePct": -0.2010180934346554
     }
   },
   "bitcoin": {
-    "price": 46981,
-    "changePct": 7.337914061722657
+    "price": 47564,
+    "changePct": -1.2769750436230367
   },
   "stocks": [
     {
       "ticker": "ESTA",
       "name": "Establishment Labs",
-      "price": 70.45,
-      "change": -0.47,
-      "changePct": -0.6627,
-      "asOf": "2026-12-04"
+      "price": 69.28,
+      "change": -1.17,
+      "changePct": -1.6608,
+      "asOf": "2026-12-07"
     },
     {
       "ticker": "APYX",
       "name": "Apyx Medical",
-      "price": 2.4,
-      "change": -0.04,
-      "changePct": -1.6393,
-      "asOf": "2026-12-04"
+      "price": 2.39,
+      "change": -0.01,
+      "changePct": -0.4167,
+      "asOf": "2026-12-07"
     },
     {
       "ticker": "IART",
       "name": "Integra LifeSciences",
-      "price": 13.1,
-      "change": -0.0,
-      "changePct": -0.0,
-      "asOf": "2026-12-04"
+      "price": 12.84,
+      "change": -0.26,
+      "changePct": -1.9847,
+      "asOf": "2026-12-07"
     }
   ],
   "news": [
     {
-      "title": "CryoEmpress Wellness Announces Education Focus",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWU9FNHo5ZnZjd1c3eUcwYmxUTW5wVUktRW5hbGlmekFfWV9yQlVaT1NiTGR3bzRjeFkxNnBCVFNsMnNrOV9YTGgtb0Y1QkNUUkhwNmJieXM1TnVSVEtHYy14MXlDZmg4UlJfb3RxbFg1Tk5SZ0hxejYtalk5ZFgzbkQzVDRQTHhSUzV5bS00X3h6ODlYMElJUVk4algtNHJQV05wSG5HdHdBRGRWQ3BGaVA2RFJma1B1bHRfNVhYV1k?oc=5",
-      "source": "FinancialContent",
-      "ago": "2 Std.",
-      "group": "Markt & Kongresse",
-      "summary": ""
-    },
-    {
-      "title": "Kylie Jenner's Second-Skin Catsuit: The Growing Appeal of Lingerie-Inspired Fashion",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdnJqQTFjYVprR01RLVlEdTJvOEhGbDc0WjJlaTUyY3BnMFRHZGdDdk1hYjBZS3ZhZmFBazZ2Y1d5UGNGNDkyOHlLTVFZY3poVzdkSjh2YUx5eXpnMFQtdGJRUV9OOFh1X3FqOGF0LTN5T2JMcjlWMWRpeGVvTDFiUkdfVDlDdEt6UDJDMmZ0RzhtczlxdnMzdTdjZVlkZmtoemF4VUh1VndVOEN4U1lEVFptdW1OQnJ1alowVzNkdw?oc=5",
-      "source": "InsightTrendsWorld",
+      "title": "Solta Medical Korea hosts Thermage gala — NBNTV Global",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XLUZaXzFhSk1jaE0zcDRRTWtZREc5OHU3ZVhzZkcwbDhITzFZOXliYWRUZXRHbXJvM3cxSElqOVJUc0MwbnRiZ1RSQjd0M1pnT2lvZkRsd1RCN2RtalhMWGdiYmljU01VaVBCcEJoQQ?oc=5",
+      "source": "내외경제TV",
       "ago": "5 Std.",
+      "group": "Skincare & Geraete",
+      "summary": ""
+    },
+    {
+      "title": "Merz Aesthetics Korea’s Find Me Campaign Completes 17-Kilometer Chiang Mai International Trail Running Challenge",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOEh4ZmdHalhtT2x1V3VkcDh0cmlRelhtOXR1NnpSTVlvTzU3Z1N1SURQZFBrVFdTOVkwLW9PTHhFc2VPVk9jUkxTdG5fNnZ5UzhKSklMcUVIa3dDaGhjSnM0cXZIX1NpWFBUcjBrelluLXVwLUxZcUV4YXJXbVlTOUpFTFY2cTUzMWc?oc=5",
+      "source": "헬스조선",
+      "ago": "6 Std.",
+      "group": "Wettbewerb Aesthetik",
+      "summary": ""
+    },
+    {
+      "title": "Flight MH370 Search Resumes: What Ocean Infinity’s Deep Dive Means",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVnAzOUw2NXZ3UXdBYU45VTdHbmJqVGI1Ymx6Y2ZoZjZ0engtdm9EbXpKWjJmeURHdkw5NFFPbGk2b1lQb1FHU0M2Vlc3QkQ5anZXcmZUUUZGS3BCM1BSeWhhZGdqNnVaYWd0YzFieWphbEVMdjNDTEoxU3pJOFZpOGhicGkwaFgzZ1pEdnNNMGtTNjBteVpiUzFMeDDSAaIBQVVfeXFMT1pGNmpmNWdSYnJHcXRpNGNQd1FKZXFsdTBFODJacDdUcVhLd0phMWc5WVpMX1hJaXFVNjBqcllVNEM4dHUwREZDcFRPWkhfS2VlQkJQVjFEcVdJY2FrUElWQzdickRSLXA5dHo5NFNnTy0tQ2FDeXZDM0pkSFRUQkZhRGlTTDctSkM4X3RxaHhfTndTdmJ1ZEs3MWtUU0VGUGd3?oc=5",
+      "source": "Cultura Colectiva",
+      "ago": "11 Std.",
+      "group": "Fett & Liposuktion",
+      "summary": ""
+    },
+    {
+      "title": "Sue King Named Chief People Officer at Point2Web",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aeVdTS1hqa2hlNTZPLWVJd25CeUdlWm9GbU1ORGtETFRGV01zQnhqeGtwZFRIQ3FDWm5NbTRCNjQzUE9NVWtoYU9YeHBlcFZsZjVsYl9LZTJnTDNyMGhGYnF0ellsZDlLbVc5YXFzT2tEaGF3emhV?oc=5",
+      "source": "https://hrtoday.in/",
+      "ago": "13 Std.",
+      "group": "Wettbewerb Aesthetik",
+      "summary": ""
+    },
+    {
+      "title": "How to Choose a Cosmetic Surgeon in Jacksonville: Dr. Courtney Caplin Explains What to Verify Before You Book",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOMU5ON3hvYnh0Z255azkwRndyaWpIcjFzdkFoN3BzbVB6b1BORWZmSm1pT3UyX0Ytc19wZGJXdEJ1eldwNTNMVjZiTGRBdkJjd1VadnYzN0l2QTVFTGl6X0V1czgtRUlXUDZvb0U5YW9FUWdydkxxNjlkbjF0LXptNXVXc2ZGMl94Q25RUGlzRHZPMnB1ekEwZmFiX3lXNXNrNWkxUVBkVC10bVRWVGswOWh2cV9kSTJ5bGZWM194VC11NTQ0UnFUcVBDUWt5eDB4bjVZeEdsMDlPcXlVbFF0TG82X0FERzdiTEdsMjNBQ080UXMzOVdIclF1STVudWEyTm14aXR4QktOeTJqZFp2LV9yQnlMVFRQMG41Y1U5VVRMM1E?oc=5",
+      "source": "The Globe and Mail",
+      "ago": "14 Std.",
       "group": "Markt & Kongresse",
       "summary": ""
     },
     {
-      "title": "Schwere Verletzungen! USA-Gastspiel endet für zwei Ski-Alpin-Asse bitter",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPckxUT2dQNmFja0EwMklLYkRCOEd6d1lPNnhJcmstSEhjeThoV3BCM3ZpbGY2RGEydjZnR0wxdXJNX05nTlZ6emFQcFJlY3BSUHF6VlBXazdPXzRXMlRoSjdPazhwVFhJQk82b1d4MWVIUDdYNWFHcmc1WWxfUjZ5U3E0M0poTWdnclY3Q3BmZURSaGRoS0xfWmstWmkzczF6T0V5eXBNcXRVdEN6WU9vbWktYkx1Zw?oc=5",
-      "source": "SPORT1",
-      "ago": "1 Tag",
-      "group": "Kliniken Schweiz",
+      "title": "NASDAQ Composite Index-Titel Integra LifeSciences-Aktie: So viel hätte eine Investition in Integra LifeSciences von vor einem Jahr gekostet",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPenRQV3BKcGpiQWE2ZUFmREJmSnpKQ2xCVklJLWhnQ2NzM3ZJb21YdkNsWmZ0XzRveVc4UkNEd01rQkdMY1UwcEYwZUxXRnNvUEZOek4zcWFnTXg5YURqbzJPSF9ZZEdBdzllZGk5R1Rnamg4LUZtU2xNZW5kVHhOaUZHUG0zYlU3VXB6cWZYZFRYWEVpS3VZQllKWDlBby1uSV9SRFVIdE44bDF1SXlKbU8wTm5pOHU2Zlo4VVBUbFNVdG1kdHpULUVCQm1nLTZhRS16bmxQRnljWFFVSV9aemt6T01KVlZrczRrVjNuRFYyM3dTVmFsNDZBX3ZOcmhJQ3AtNlBoaGp0dFJHRU5IRjhPNmhXVEtfaE9BNDFB?oc=5",
+      "source": "Finanzen.ch",
+      "ago": "16 Std.",
+      "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     },
     {
-      "title": "Integra Lifesciences neues Kursziel",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObjJkNTFMa0ZwU3Jlb3M5cWQ1OW9HUWNPcjd6RWN3Q1pvZFFFcG40by1wZU0xcllmZUQ5R1BXeXJ0cC1pejJ2ZUM5VWNBdm1obV9aQlJtR3djU0N2OVhpdHZ5WFM4RnZLYnQ4UmtzRlRTSkRkRnhDX3J0NnduckxBRUw0SHRfOEVnTmc?oc=5",
-      "source": "AktienCheck.de",
-      "ago": "1 Tag",
+      "title": "SKIMS Closes Out 2026 With Another The North Face Collection on Dec. 10",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vbEtxVnZ5b1lMSERrM0pXZjhJaDN6TjJyZ1E2T3ZXRkNkUEY0eTBsdGlUemxqVE9QZFFQS0lvTWotakxwUHl0UDgyTkNuWlA2U2ZEbWNvWEQ2MDk5Qk1uZVh5bzJNdw?oc=5",
+      "source": "House of Heat°",
+      "ago": "16 Std.",
+      "group": "Markt & Kongresse",
+      "summary": ""
+    },
+    {
+      "title": "Integra Lifesciences (IART) Signs Deal to Distribute Marginum's HIVEN Brain Tumor Surgery System",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONU85QjVyZlhDZmk0NVYxS2hId0xOaEd5cjV0S0cwQXl0YXZhaEZDSVNGV1ZDaWMzYWYzTThodF9ucU1ZSjM3YXh3emk5dGVVZmRtRU9DQkRhUWg4Rk9CclZsWm51ZnRKd0I5YVhTRWowVkdxbFhLSFpGbEhkYkZSczRWVW5fYnFkaFJZR2RObVVmNElnWGoxYWtZRFhJdFRIdFF1cm1PeHRaXzA5bG5OZ3ZBb0ZuWmFiWUZlSnE5VDRZbUpwVDE4U1RSVnE?oc=5",
+      "source": "GuruFocus",
+      "ago": "19 Std.",
       "group": "Integra / Lipoelastic / Absorbest",
+      "summary": ""
+    },
+    {
+      "title": "Integra LifeSciences to distribute Marginum's HIVEN device in UK and Ireland",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUzFzQ3BLcU5GZGxWcTg1SHpJNldtQzVYVktQNGVNbTFnTk01dVRhMjYwN3M0TFNiQnUyQnFQSEU3cllPeTNiVWNZTTNVZ1NhenJtYUdCRzJwX0tlNTIzb1hoc3NyYXMyRVZhc3lqaXcwNEpLTm1LcVZhWE1iV0diN25jMjQzX1doTE1Pc3Q3bUlWaHFuNkhlYnV4TUNZblZsZFVDb3FSMnRZZXEzV0VaQjdZMUp6Z3A5eGdiYmxaTmc0YjhHalJYcmk1TzBhdDA?oc=5",
+      "source": "StreetInsider",
+      "ago": "19 Std.",
+      "group": "Integra / Lipoelastic / Absorbest",
+      "summary": ""
+    },
+    {
+      "title": "Marginum and Integra LifeSciences Announce Partnership in the UK and Ireland",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPUUdpZHBKa21WejF3eERPeFZGb3E2Nzg1MWpSTnNBQ0hCc081Q1l5NnhMR1JOQ2s3RGpNNXBDM0JiTW05NWU4b3VlVU54Q1h1enN5WmZkZzRKZjZZM1N3WUZyMGlwM1hPMHVDTEZTNUs0cVRqV2VTZ0ZfNFRabmlfdUtnZi1WbE5JdHZrMC0zLVdfOE9CdFdZeUZjUjFwaG9tZmV6RFM4Rmo1V2UtUHZPc044ZFFTNGliTFhxVV9vQ1RIMk8tVUR3UkpwS2ZuVzlSTjBqTGl1U0dUNnlHWHpSTHV5QV9kRlI1NlV2M3NvSDBHNWNEYUR4M0wyaWhpbUd6WjlFUE14OHZaZ1U?oc=5",
+      "source": "The Joplin Globe",
+      "ago": "20 Std.",
+      "group": "Integra / Lipoelastic / Absorbest",
+      "summary": ""
+    },
+    {
+      "title": "Sculptra Sales Set to Quadruple in Three Years: South Korea Is Fourth-Largest Market",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sT2FBNHRFOUR0aTNlZzQxN0hDNUNQdVFGNnNIcUs5Z0xRZjNIUDVqd1A2SE5lUjctY09maFF0ODdjWVdpUWVtYTRiOA?oc=5",
+      "source": "매일경제",
+      "ago": "22 Std.",
+      "group": "Galderma Aesthetik",
       "summary": ""
     },
     {
       "title": "Establishment Labs Aktie: Aktienkurs, News & Analyse",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsalJHQ3U1YXVEVUtjdEJTUE9NbGhJY3Raa2hHRi1TZHFZMVJwdlZuSlRGRlFPelEzNWd2TGU0ZGxxZ29VOTdXYVNnQmVjOGpqQUJpTmZDMkZnU1Y4eTFia2djMUY?oc=5",
       "source": "AktienCheck.de",
-      "ago": "1 Tag",
+      "ago": "3 Tage",
       "group": "Motiva / Establishment Labs",
       "summary": ""
     },
@@ -87,31 +143,15 @@
       "title": "Netzwelt-Adventskalender: Hinter Türchen 5 wartet die einzige Smartwatch, die den Blutdruck wie beim Arzt misst",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS0lOWmlWX0lmNkhRSE11RUJveVd6Y25Xd0FqWVVzbkxpUkV6QkY3dHd4X2s5QVlJeVJHVC0zSzQ1NXFPUm1KSU9JcWlnYXVrY0JQdkU2YkMwV29EZEl1Q2RTclJpZHBXc2lmaXBpNjROazRBcTBJb1dfSktIM3h0WVRFSC1KcXpCdmxObTZ4bkZtWHMyNmNKY2cwdEFIcnJaSjNwdW1VMTFYT05VdkRINWRjd1JqOFlFczN0YWItM2c?oc=5",
       "source": "Netzwelt",
-      "ago": "1 Tag",
+      "ago": "3 Tage",
       "group": "Regulatorik Schweiz",
-      "summary": ""
-    },
-    {
-      "title": "30 Years of Restylane: Advancing Individualized Facial Rejuvenation",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa1gxbjlxQmFwRVZUdzR1bndxcE8wWUhFVGhwRElrNFBZblR4VldKSTNIak1lLU81X0lFYTBFT3VjdmpPRDJrUW1EVUxheDJaQ3JaOHpTMUN6SjRjT01SMXNjOHNfWnJCVmM2TW9KajV6X28xa1dtajJ2TnNPYUxMY2xCTjNQYVdjcFFSczFhYUtuYjJ6blRNZmJaaFpJakxXNF9USnNhOA?oc=5",
-      "source": "Dermatology Times",
-      "ago": "2 Tage",
-      "group": "Galderma Aesthetik",
-      "summary": ""
-    },
-    {
-      "title": "Hirslanden Klinik Birshof – Ihre erste Adresse für den Bewegungsapparat",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaGt3RDNQb0xFWHZsZjEyWXFLSnE0a3dZWTJKTjZiY3ZVbFBqaTJXN2VWUU9Tb21fVmlyeTgwbFFzZmVvcGJNTFFsUTMtTS0wYVZrQzVHMEJLcnBnbWhvdC1Wd0FWRnJkWlg3Qjhwc0JtemVFZEQ2TGdWRC04TVVVTWZlaDlXbWhCLUpQRDJBam5oZHBnWGlFNlgzcERfLXNpMVZXVTNoNU10SzVjTFlFd253?oc=5",
-      "source": "Horizont",
-      "ago": "2 Tage",
-      "group": "Kliniken Schweiz",
       "summary": ""
     },
     {
       "title": "Tighten-Up for an Skin-Credible Race",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTENXZk1OaUJiZGR3elZlcDdzNFRHS2Zacy1zQ1NSS3NXVE00T3NmWThGZDB5RDh6ZnpvX0FJaG5VdGNCZ01sMnd5NGxTbmhXZmVNLTQ2TF9SZFI1Tmlpa252N0JYZ1NyNEtyTlp3R3FfUzBHWlVKeDUxNmExVFMtMU9RYWJGU1NUZ1lrX0d3MlMtSThUN0RNcmIyNzlLS2VUMGpWbUl6b9IBrAFBVV95cUxPc1h4THJrcDNJcGNDWFM3UjgybVB5dkVscVBvbTZISkZnaUJmNk42M3dNdTRPUUhkNnQ1VnZrV1ExZkFjT3NEUTBJbjZjTk1POXQ4T3N1M3UzOVA3TGpnWXplN1Q2WXdLSmZEOGFMZ29VVkxUeEZrT2cyNV9JbzlNcWtWOFdpTHE0eWVlUk50Qjl2MVJMVWZab1BRVzU5dEszSnZXcmxZSVpQRFNJ?oc=5",
       "source": "Deccan Chronicle",
-      "ago": "2 Tage",
+      "ago": "3 Tage",
       "group": "Skincare & Geraete",
       "summary": ""
     },
@@ -119,7 +159,7 @@
       "title": "Der Zahlenkrieg zwischen Helsana und Interpharma",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdHVaTVpIMlFydmh1clM5WXZWeXNNZUNlUGptcFU3a1lTMXBOdG1KaGFsTndRVTJmM3llZzZnRVROTVQ3TmxTWFBNUTkwY19YendpeUlObG5VcmVxallYZDVsVlA1QmhfSEtXMVR3MDVncTdhYUVHSmlabzh6b2Z3X0FuUHBic2szbXpxR0pPbV82YUE?oc=5",
       "source": "agefi.com",
-      "ago": "2 Tage",
+      "ago": "3 Tage",
       "group": "Regulatorik Schweiz",
       "summary": ""
     },
@@ -127,7 +167,7 @@
       "title": "Skin boosters hydrate, firm and increase collagen: everything you need to know about Profhilo and other injectables",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcGxkNm5HQjk3bUM1Z1NxQkJ4dEhvelBZU2lPWm1paTJVUnVKa0lOS3JZTURzU0NUQ1FEUzFWdzdId2FHdFloQlZ5WUdHVGZmU0hIRVZkU0VGZXA5VTY3am1vSHpYUVJ0bUYwRGg3cUJYTVlQNlNoQWQwbDIxWE1FUjRjTHVndG4xc0kwVHUxd0xYbUR0?oc=5",
       "source": "Harper's BAZAAR",
-      "ago": "2 Tage",
+      "ago": "3 Tage",
       "group": "Filler & Regenerativ",
       "summary": ""
     },
@@ -135,7 +175,7 @@
       "title": "Actor Moon Chae-won Says Ulthera Felt Like 'Being Hit on the Bone'",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRURJZUVURG9qRm9rOHlyckUtVEMyTmc3QlMwOVMxV2pUTktSZS1SXzdSbDhmLUFMQllVT2tOZjNZdnQybVJKT2xoTmQ2d2JzbWljMFhxOTJWMDd1VTd3TElXeWwzSFVlQ1FSejA5WE9NQy04S2o0MWJlT0tONHRrNmsxaXRBWHZtUWg2SWpkbWwtN1M3TnduT0VraW5WQS1iWXlJ?oc=5",
       "source": "Seoul Economic Daily",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Skincare & Geraete",
       "summary": ""
     },
@@ -143,15 +183,7 @@
       "title": "Moon Chae-won Says Ulthera Felt Like Hitting Bones",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOFFDZ01vMjM2Y1RYOEoyMk5mYnByUWMzNGZfaHJMTmpnN211dEhOZ3d2N2V5dW1MNnpKWEhGU3U0anp2YS1aVnVKaUItSW5FMjVWTjVDWVpXZzJjelJ3ckhQdGtqMktKS0kxZmtvWENxQlY3OGRSRHNudlRfSThBUmFKU1ZuM1V5QlZrTnBn?oc=5",
       "source": "조선일보",
-      "ago": "3 Tage",
-      "group": "Skincare & Geraete",
-      "summary": ""
-    },
-    {
-      "title": "Moon Chae-won recalls painful Ultherapy experience and rules out must-have treatments",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMG5keGxTYzBYTHVJdUJIblNFbjU4azJfT2prY2U1SWp3ZWhOWDJNVkc0QllSQTFJbGIzOXpUN3o5LWRRZ3cyQ0JRcnFCdmhjYUFRdGpRLU9XWE1laU9IaGtWY1BoT1VVdThoYWR0dXk4QVM4OTlmYXpOVkk1WHdHTXRjbTQyeEJO0gGcAUFVX3lxTE9zazdWczQ4eVk5RjFNWUR5SG5xTGpBcnZPNEhxYXVkMVlpeVI0aWtieU9kUHpaYlY3aGYyMUNvMlpZWG5YcHJDZGZTaFBVWFJvSVk0d0dqek9rb3NHMVBMZkZtb3dGMFFwWndaSVRQaVNfQTUyeDFRNWUyTFE5cjlUQVY3LWo2MFlocXliN0FrRUd2SlFiWlZTR010ag?oc=5",
-      "source": "Chosunbiz",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Skincare & Geraete",
       "summary": ""
     },
@@ -159,7 +191,7 @@
       "title": "MDR-Reform: Weniger Bürokratie und 3,3 Milliarden Euro Einsparpotenzial pro Jahr",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EeF9NMkVwYlVPc2w1VTNTeFVwRFA4OVk0ZGNfdVlDLVprUmQtdFVMTzRvcGJJX0hBLUo1WTZyZS1iMlRLZGpNeGFqQlEzckN1T3RwY0hTTQ?oc=5",
       "source": "Presseportal",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Regulatorik Schweiz",
       "summary": ""
     },
@@ -167,40 +199,8 @@
       "title": "PROLLENIUM presents Chateau Prollenium, produced by Savoir Agency",
       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeVNaZFk5N2xfSVpMY3YzSC1iM1ZvSlFlUFRnRG9jSUs2bkJHU2ZHTTdtdmgteDBTS3BGbFNWUXdaYzRhTmpfazZkQi1tNjdGMG5YUWlFXzRzeWpzeEFrWHNGTUJBUC1wU1dNY2lKbE9McnItaGEyaHcwNzZiVVBuQlpkXzBMbUtBLTRpbTdpQWhSazhGbE9oMHEzd0lCVk1hZFdBSy1adVRNSmU0MmZsZ0FhZ0l1RzJMTlpvLXY2eV9UNzl3MUFzWjRyUnY2elc0a3p2YS1wQkhJUHhIVVgzSUJSc2JHczNNNUpVaXRXSU5hX2tFVXNTQWxDekZGdi1saVdWUE10TUxLZw?oc=5",
       "source": "Press Pass LA",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Filler & Regenerativ",
-      "summary": ""
-    },
-    {
-      "title": "Integra LifeSciences auf der Citi Jährlich Global Healthcare Conference 2026: Turnaround gewinnt an Kontur",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMFNHQ0MyNW5VRFpvc2w5eHd2S2RfS3M4VDlSSzhBVmllcWN5ZHl4NzJnem5SYjJXZ0tMVTFCaUhpZ0RGLUZnanFXRWlRaE1tbTlMQmZmR2RFWGQzM3BITmJVYkxhdEItTFpyVEg2Nm5Rb1BiMnU1WXBRLVdBNVM0M0pCMHlGVEF6TlU2ZGk4cHBQaG1xd2hmc1ZXTk11VzhRNHVnZERTb2RxcHVXMnBNX0I1YmtveFZ5OFpjYU15Skk5TlhvYlpaNHRBM0pEY3FmWjR2eTlXaVhpeHlrWXhoQ2xPdHhadXZvWktVSDZMRkZ0dw?oc=5",
-      "source": "Investing.com Deutsch",
-      "ago": "4 Tage",
-      "group": "Integra / Lipoelastic / Absorbest",
-      "summary": ""
-    },
-    {
-      "title": "Integra LifeSciences at Citi Annual Global Healthcare Conference 2026: turnaround builds",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUl8tVWhOTFZkX2FuVDJPNXFfeTMzNENnTzhXaU1LM2tsYkJOcmVFS2xQQU4zTlBfWC1zQmc3eVRNaFFxM1RUbzBkMjVJMlpNM09CaU5ZYXZoREtuOU9aU3ZuVkR5N2NsNVlWRnI0QWdpb2ZEdEdBMC04LVBJNzEtU0htZVE1elZwVE9yQ2h4R2E3czdJbGNYd1pXYXhnQ1h1S2NBZllHSWQxdXNHckg0YnRObEtCNnZZN3VPVkoyeXYxOUQ3UVdFSnhiMkFnUEZZbmlGV0R2aFdTeDA?oc=5",
-      "source": "Investing.com",
-      "ago": "4 Tage",
-      "group": "Integra / Lipoelastic / Absorbest",
-      "summary": ""
-    },
-    {
-      "title": "Analysts’ Top Healthcare Picks: Elanco Animal Health (ELAN), Anteris Technologies Global Corp. (AVR)",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZGhfVGEzbWlEX3h6SjNwYTAwSURYQmFJQXNTbnlZYkZPR2RibVhmZzFTVExRcE5yTUxmNWphWml6RUZsTmxaR05UNnk4NGVlM19aWWhIWGFWdWNEUjB5cXhoSFJncnRzazBkYVhWLXE2WE9YdWlkbnBvZDBTS0dxS2JzZF85dXNsT2JUMzJ1MVFFSWE4dG1ta2dSMWVzV2JTUnZPbGlnbUd2cXFZamdiSWZYaWMzM05xRWJJbVd1cWtlbVBINU5iYUdZREFyS2lrOHQzbzJqam9UejY5YU93Nm5CLV9MMTRvc2gzVG5pVzNaV093UWRXVzZtZUlTYTVOOW0tckxEZWg?oc=5",
-      "source": "The Globe and Mail",
-      "ago": "4 Tage",
-      "group": "Motiva / Establishment Labs",
-      "summary": ""
-    },
-    {
-      "title": "Apyx Medical (Nasdaq:APYX)",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Cbkkxd1Q5bmpFbXFQMjVJblZza3JqN1Fld3VqNmoxWE04dTA2Rjg1ZEh0b3hHaWMyblpjWWZEMVdoZWZpZnhya1JrYnVFWjZ4OVRnMUk1QktCd1ljUXM3WVVsNm1UY1RVQkFQazhQeU5KYnlzekE?oc=5",
-      "source": "Simply Wall St",
-      "ago": "4 Tage",
-      "group": "Apyx / Renuvion / AYON",
       "summary": ""
     }
   ]
