@@ -1,85 +1,149 @@
 {
-  "generated": "2026-12-09T05:56:45.156523Z",
+  "generated": "2026-12-10T09:48:49.741448Z",
   "forex": {
     "eur_chf": {
-      "rate": 0.9278,
-      "change": 0.0019000000000000128,
-      "changePct": 0.2052057457608827
+      "rate": 0.9303,
+      "change": 0.0025000000000000577,
+      "changePct": 0.2694546238413514
     },
     "usd_chf": {
-      "rate": 0.8554305734833118,
-      "change": 0.003244655397715901,
-      "changePct": 0.3807450145391864
+      "rate": 0.8550551470588235,
+      "change": -0.0003754264244882899,
+      "changePct": -0.043887421858159005
     }
   },
   "bitcoin": {
-    "price": 47502,
-    "changePct": -0.16620414070726458
+    "price": 47888,
+    "changePct": -0.5662784622098188
   },
   "stocks": [
     {
       "ticker": "ESTA",
       "name": "Establishment Labs",
-      "price": 70.33,
-      "change": 1.05,
-      "changePct": 1.5156,
-      "asOf": "2026-12-08"
+      "price": 69.61,
+      "change": -0.72,
+      "changePct": -1.0237,
+      "asOf": "2026-12-09"
     },
     {
       "ticker": "APYX",
       "name": "Apyx Medical",
-      "price": 2.64,
-      "change": 0.25,
-      "changePct": 10.4603,
-      "asOf": "2026-12-08"
+      "price": 2.62,
+      "change": -0.02,
+      "changePct": -0.7576,
+      "asOf": "2026-12-09"
     },
     {
       "ticker": "IART",
       "name": "Integra LifeSciences",
-      "price": 12.97,
-      "change": 0.13,
-      "changePct": 1.0125,
-      "asOf": "2026-12-08"
+      "price": 12.8,
+      "change": -0.17,
+      "changePct": -1.3107,
+      "asOf": "2026-12-09"
     }
   ],
   "news": [
     {
-      "title": "Integra LifeSciences (IART) Stock Could Be Undervalued On Cash Flow",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ3pjczN1cU0zSzF1SVZPX0l2NkNfcThvV3F4aU5lU25PLUkwbVNaWXFDU2VPbldDcHZmNElQUWVkSU5rR0E0RThBekZsWnY3bWNMbmpMbk0yT3ZpaXVhbGFYSE5FdW84aXdiLWxkNXBEZzM1amV2YnZud1BoTEFCZFlSSTNaTWE4Y09RcnNkMlRGMkotdnY2OFFmX1Z0R1Q5cDRFeg?oc=5",
+      "title": "Establishment Labs Holdings (ESTA) Stock May Be 23% Undervalued As Cash Flow Recovers",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTWZKM1hWN01RdmN5QWpndTBua0I4anpiTzlkWFhMbFlLanNTUEJZVUJkRUs5QlhNTjBYdXlqRHNIcXRVTXRLVFAwZEpwMzFLb2IxS25KQ2ZPbnh4alRrSWpuOGVLd0MtWWw5bllGVkJKNFJnQVN2SV9sYU0xYU9adDdzLUNGVlVYdVhpa1pCOUJabzlBRG9RVWlrOVNtV1Y0ajhvTDdn?oc=5",
       "source": "Yahoo Finance",
       "ago": "2 Std.",
+      "group": "Motiva / Establishment Labs",
+      "summary": ""
+    },
+    {
+      "title": "Utech Recognized as a Leading Advanced Multispectral Skin Analyzer Manufacturer at IMCAS Paris",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWFExWWRHU002djJ4a2FBaEppQ0dMN3RMQjdrOFN4eTRUVXB4QmxRclZCU1Qtalg1STQ2WlBLVE5VZ0dFQ21lR1UyODFnb29VX0R2akJjd2tabUxkVE1kUkNxYklDR3EwMWZJTkc2UFBUd2NObmZaUkltMkhLZjhmZWhwbWl5X3FxV0ZfbjFtV2Q4S2QzNlU2cmxCUC0zZnR4czdQUnJJUFZrS2hieUZfZ0tBV2hEVzlVbXRqT0NJMllWdHBBWm9weUp3bkotNFRmeE5IUDl6TTM?oc=5",
+      "source": "EIN Presswire",
+      "ago": "4 Std.",
+      "group": "Markt & Kongresse",
+      "summary": ""
+    },
+    {
+      "title": "Integra LifeSciences Holdings (IART) Just Gave Investors Something To Think About",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUEZXVDRrYVRzU3hQdXZWcXJOSFdqa2JHN2xhWE16NzI2SGJyRXR0MTV6Snl4Z1JwTWlXX0JaUS1vOUhZR2VmZlU5X3RKZzRDeWJqMnhRMzljV21zUXBxZkhvYzdNbWRzSmszNTJfcGFTdmtyUjNZd1pJekR0RHVqMkw5N05mbkt2ekJHanBSZ0h0OUoySEFUcWotekhoYWZDTGc?oc=5",
+      "source": "Yahoo Finance",
+      "ago": "4 Std.",
       "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     },
     {
-      "title": "Jenny McCarthy says she woke up during a $1,500 breast augmentation at 19",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zN255dElKNG5jM1dqT1NWTGNkS3JkX2hwaU9tMUdxcVpJNjFZajdybGFYY3QtX2g0eUJyQkdjbXJFMjc2Rm83ZTFyaENzSUwy?oc=5",
-      "source": "Digg",
-      "ago": "2 Std.",
-      "group": "Markt & Kongresse",
-      "summary": ""
-    },
-    {
-      "title": "Eterna Med Spa to open in Scottsdale with focus on personalized aesthetic treatments",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWi03dVhDWUFKSU1QZkhWSnpmaEVmVlJjMmJmMXdOSzFmckFYWGl1aXY2NERXN3VOQzJvby1Lc2xIUkdpcFdzV0dYTDBkZ0VoZzVLdVh2V3FlZ0JzREkwMEQ4ZEhxT2RwNURrU2tfTm1GUUhrR29RR3pHb3FURUlid0ZVUVF4RFZXUHF6eVVBM0pFb2hXc2IteF96d2FyaUVJbUVmQ0hoVjk0Vm8yZGx5c0dmNU51UFptYVZrRTNn?oc=5",
-      "source": "Arizona Digital Free Press",
-      "ago": "9 Std.",
-      "group": "Markt & Kongresse",
-      "summary": ""
-    },
-    {
-      "title": "Galderma News aktuell: Prognose zum zweiten Mal angehoben, ZO Skin Health für 1,5 Milliarden Dollar",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzX3dYVHpOSWliMTJaQ25Fc0ZNVlducFRfamVuQ1hLNHEtSEV1N196NVZhNHI4WXlZMXllRlp1QldFRndLZ3hmNnRCZTYySmF4UDBQdlFVRW5SUEZxLWg1TTN3?oc=5",
-      "source": "AktienCheck.de",
+      "title": "UK Launches £3m Project To Tackle Antimicrobial Resistance In Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM0Y5cGQ2eGJrZ290RHNiQ3RGdlNfc0lxLTVBcE1GNzItLWx3cC1kNWVIaHJXX1llVEN1Mm5DV1dOR0QwNGtXa0FjZzlEc1NJZG5SeFdSRU9EWGFvT2VkbXdaaFVYT2o2X2RxeEpRQUY2WlBlbWNobXFZNWk4TmxlYUotWXR2dWRDNVhwR2Y3YnYyeE9fV2laY0RJTVNJQzBxbS1ZTHktZTg3dDA?oc=5",
+      "source": "Channels Television",
       "ago": "10 Std.",
-      "group": "Galderma Aesthetik",
+      "group": "Markt & Kongresse",
+      "summary": ""
+    },
+    {
+      "title": "Citi Maintains Integra Lifesciences(IART.US) With Hold Rating, Maintains Target Price $14",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVY3bnlldnRjRmdYNzZwRUJZQlhFVkhxRy1aUVFHSmpPT1BmRjJPOUl5QXMtbVVDZzBQdHFMcEVhcUNKWW9SczBSNC1WdWQ1R2pHR1A3bmlvakNEN1NBaVVaZ3BseDM4S2lvMUttdGFWeUlWQkszMVVQTmdveUkwMlJZcVBhNkE5RW1ONnFyNXd2WWEwcjdLc1Z5RUJZcmlzV2gzakk3ZG5iSmFSN25xNmRzRkxLaFdsY1dFVQ?oc=5",
+      "source": "Moomoo",
+      "ago": "15 Std.",
+      "group": "Integra / Lipoelastic / Absorbest",
+      "summary": ""
+    },
+    {
+      "title": "Sask DLC Students Join Sask Polytech Health Career Camps in Regina",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOGh2TG1UQzBSZU9xbnNraHJQWFdQUkZFdDlyRlV0RXBjOVBEUmhLLXQ4LWltNlFLZ2txcnJmRUFTVUt4bkN0MnZnSnR6cXZ4UElnMUkwSk9nRWZWX0o3Ylp5QzhEOGF6ZlRsYk1fcm9INjZFakY1dUZ4ek5fVlRucnpuUUt2dDNYQUhVQlNvcE1wejRkNHVQeVdMR3dSSnlDSURwdGJR?oc=5",
+      "source": "Wisevoter",
+      "ago": "16 Std.",
+      "group": "Wettbewerb Implantate",
+      "summary": ""
+    },
+    {
+      "title": "39 Awards, One Science-Driven Portfolio: Allergan Aesthetics Wins Big in 2026",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVm1RTm83MzVLOXJfM0dpQlZxMzFDVGpOYWVmNHBTcDhxYjJ0TFVvS0JreldzR3FtMnkzOXd2TEdEaXRHSzFmNU1mQkNJNGhQdHZ1Z2tPbng3OXVJQWxKWkhEX0RIakNhLXVTVW9QSW5mZmp4dEk2aDZDQ1g4YVBqRjZWMno5dWlOdWZybjhQNXVvNW5YVHY0Zzl3UnN2Wi1yUWZsTw?oc=5",
+      "source": "Investing News Network",
+      "ago": "18 Std.",
+      "group": "Wettbewerb Aesthetik",
+      "summary": ""
+    },
+    {
+      "title": "Regina's Global Transportation Hub Authority Signs Letter of Intent With DP World",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWFdPaFR6cTMwVjhWajR5RC1BTnc1RTlDVl9iSFd0YzE3ZEVmdmxndExHRW44OENFZ0hjQkJ1aHdLQlFUbG5XMDQwUkU3OFF6eTd1TDlsREgydm9abElkcTJ0UWx2bllOOWMwdlhHcGpvNkg2NW9mUHpHSDJVNGdVb0pWNDFYbEtidENWRmJrcVd5Zw?oc=5",
+      "source": "Wisevoter",
+      "ago": "19 Std.",
+      "group": "Wettbewerb Implantate",
+      "summary": ""
+    },
+    {
+      "title": "Apyx Medical (NASDAQ:APYX) Defies a Gloomy Day for Small Healthcare Stocks",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmhBdl9CbGNvVGxKTjZxck0tVnZTNnF6T0E5UkxvcHA2c2hIdVRKRkJQb3pRekRmUjBUT0pMZ2t4NmlxNWRoVUQ3VEJ5X2pnSXg5YkxDXzZ3M2dFT1pRbjVtSzFlNDJlQnF0cFUxQi1LNy1MRl8tdUZSMk11M1FaZkVuMEoxcTVqc1psbXhaZUEycnJZSk1NSXZoUkxhVm1VV2t3V05NcGU1Vjg?oc=5",
+      "source": "kalkine.com",
+      "ago": "19 Std.",
+      "group": "Apyx / Renuvion / AYON",
+      "summary": ""
+    },
+    {
+      "title": "Medical devices: 101 company stories in 30 days",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KbmxMWThHY3YyNFZrU1FPQ0h1QWpMQkJvaEtlNXRtcEh1M0F4ZEg1b196djRRcE5mR3VmOTlQelV0S0pidnpMNmk3bFFaOG4tVHRxWk16d2RSRFh2ZFE?oc=5",
+      "source": "Quantisnow",
+      "ago": "21 Std.",
+      "group": "Apyx / Renuvion / AYON",
+      "summary": ""
+    },
+    {
+      "title": "Air India becomes first Indian airline to receive Airbus A350-1000 in wide-body expansion push",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOeWMza1J3V3JpeVp3Q1duZk5QMGl2elFfaGh4MXkwQkR0bDJuSnhRaUx1VTJEWXRoLWsyUFdpZ00taXY1bi1GWmZydjlINmJ6aWtMQTVsS0dwalVVMGwxOThlaE5CdXJrcllTVm9WazhnZE12ZTg4WkRYV1JOOG9XUmZfcmZWM09EVjlJWEx0czh6U182ZnVVbG9lZHRMdFFGNGhQTXR2c0xiVXYyeTd3dlczaEs0ZDRyamxubC0wcjVjVFY1ZTFWVVJwdDBMRjhRRTdNS3NuakFfY2dfMG4xdGhkRmJ3em4wRWR4dGtscF85MGN6ZFBHaV9sZWJWTHVCUWpqTTgwLVZfc0R3cGlsQXpLYjFKNnExY2g3STlwZTIxUdIBogJBVV95cUxOeWMza1J3V3JpeVp3Q1duZk5QMGl2elFfaGh4MXkwQkR0bDJuSnhRaUx1VTJEWXRoLWsyUFdpZ00taXY1bi1GWmZydjlINmJ6aWtMQTVsS0dwalVVMGwxOThlaE5CdXJrcllTVm9WazhnZE12ZTg4WkRYV1JOOG9XUmZfcmZWM09EVjlJWEx0czh6U182ZnVVbG9lZHRMdFFGNGhQTXR2c0xiVXYyeTd3dlczaEs0ZDRyamxubC0wcjVjVFY1ZTFWVVJwdDBMRjhRRTdNS3NuakFfY2dfMG4xdGhkRmJ3em4wRWR4dGtscF85MGN6ZFBHaV9sZWJWTHVCUWpqTTgwLVZfc0R3cGlsQXpLYjFKNnExY2g3STlwZTIxUQ?oc=5",
+      "source": "The Economic Times",
+      "ago": "1 Tag",
+      "group": "Fett & Liposuktion",
+      "summary": ""
+    },
+    {
+      "title": "Integra LifeSciences (IART) Stock Could Be Undervalued On Cash Flow",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ3pjczN1cU0zSzF1SVZPX0l2NkNfcThvV3F4aU5lU25PLUkwbVNaWXFDU2VPbldDcHZmNElQUWVkSU5rR0E0RThBekZsWnY3bWNMbmpMbk0yT3ZpaXVhbGFYSE5FdW84aXdiLWxkNXBEZzM1amV2YnZud1BoTEFCZFlSSTNaTWE4Y09RcnNkMlRGMkotdnY2OFFmX1Z0R1Q5cDRFeg?oc=5",
+      "source": "Yahoo Finance",
+      "ago": "1 Tag",
+      "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     },
     {
       "title": "Apyx Medical Corporation kündigt europäische Einführung des AYON Body Contouring System an",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOblo3ellCdHZka1pLMG1raUJlckxRb0t3N0JuNDUyTDlIMWNjdkZMUU9pS0FHd2lRSHFRRWp4WU45OFdDOFRfUm1HN0RuUzAydzZmc0hzSnZZdlpTY2lseUE2eXB1elBHRU54eUFDdzlYZGcxbHIwOVN2cUVSVF8tWDJhZmllcTNfYV9ZdVhVV3k2aDVDdUJqVHFKc2tNN180TDFUOUttZWxmMm85anZ3S21zMWpwajFhWXRUbzRVeVIxNVE3MUh1MTFEMlEzZC1SOGprZnJGZ0ZIZHp2QzVTaHo4eUhINHc1QW80d2laLUM?oc=5",
       "source": "MarketScreener Deutschland",
-      "ago": "11 Std.",
+      "ago": "1 Tag",
       "group": "Apyx / Renuvion / AYON",
       "summary": ""
     },
@@ -87,7 +151,7 @@
       "title": "Marginum and Integra LifeSciences enter UK-Ireland distribution agreement",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeHZLZ3RXb0R3SDA4N2pVUWhqaWhSMm5TWXdOLWJ6MWdJdVBGY1hPS0FsX3NxeEFQV0c2V0RZVkNMdGVGdE82a3c5Tm16UzZXOUJkSnRWMnJ5TnVWZU90Y1U1bGdESVQzdS1IVU5GNGVyTF9LbmZxN0NqMFYtcERyX3kyakM2b2hKOUxNZDJmUkQtYjJVSmhVd25XdlJFbHJsdkJMLVFFNlZyTTJKSVFuMmhWOXN0a1oz?oc=5",
       "source": "Medical Device Network",
-      "ago": "13 Std.",
+      "ago": "1 Tag",
       "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     },
@@ -95,7 +159,7 @@
       "title": "Apyx Medical Corporation Announces European Launch of AYON Body Contouring System",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV09wZmhyOVhPRXY4UFZ2dk1Cdl9xQWZiOUw4QWpzbHpBLWRVVC1sU0h0c1JHVFRqZDFzNFNwcjB1cW9nbzNKWkFHaS1xbjNxenJyUlp0SXdxVllDYTZtUEp6Y0JUUWI2Yk0tWGNYaVhoX19INnlEb3k0VHk3UnFCYndwVFczX0twMmwxYXU1bVEyX2pxR3dlVGlydzVmeU83UUdnekhTaWg1SlVJdmtz?oc=5",
       "source": "Nasdaq",
-      "ago": "13 Std.",
+      "ago": "1 Tag",
       "group": "Apyx / Renuvion / AYON",
       "summary": ""
     },
@@ -103,31 +167,15 @@
       "title": "MDR-Reform: EU-Staaten einigen sich auf gemeinsame Position",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2VfTHFhUFJzN3I1RjNMZ0J4ajk3ODdpUE1UaGxfcFJway0xMXY1UkxuRWVfSXgxMEdsZVRYR3NpTU1FZEhBQWoxVHlWdUYyU0pBeDNYZG1ldWpKVldNZWpIMGVBeGZ3VllhSU5vTlJxZ3BKWE1Bak9IdHdqVFNpOVlwQXQ2ZThCWkZHbXRxb1c0UFZoRGxyWmZR?oc=5",
       "source": "Pharmazeutische Zeitung",
-      "ago": "15 Std.",
+      "ago": "1 Tag",
       "group": "Regulatorik Schweiz",
-      "summary": ""
-    },
-    {
-      "title": "Apyx Medical Launches AYON Body Contouring System in Europe",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iWXotR0ZFZXVPRDctNHM5WE1ROHNRX1R3UGNPbUVUWkw2VlY3dzM3dGx1aF90bHl4b0hsVEpvb00tcUtTVmtGalVyLXA1UFFtU1ZMX3JFRzR4WEU1UVNkYm9WaXFvcWxkMnRhRVJUcFdDdWc5WmF5aDNB?oc=5",
-      "source": "Wisevoter",
-      "ago": "16 Std.",
-      "group": "Apyx / Renuvion / AYON",
-      "summary": ""
-    },
-    {
-      "title": "Alm. Brand A/S - Weekly report on share buybacks",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNXJremdCQ1VPTVpRZW5PZ1ozNEkwR1BBYlpvaUR2MU9NcjFqVmhWd3BCaVI3eDBQNDVzVEhFZTdUYlJiV3FuQ0RhUjRRM2ZCY1pvMVZyb3NmQnhFVkY5RExRdklCdGJwT1B2T0ktT1MtbXhVWXJDODRjZWNPQlFwQXJhY2tWUkwyVDBZWUQ3V2tlOG96SEppZXl0SkRBMzJHSTB0eDczalcxVHhDVFRTZ0xHdXluSHhBcjZMbWlDY9IBvwFBVV95cUxQNXJremdCQ1VPTVpRZW5PZ1ozNEkwR1BBYlpvaUR2MU9NcjFqVmhWd3BCaVI3eDBQNDVzVEhFZTdUYlJiV3FuQ0RhUjRRM2ZCY1pvMVZyb3NmQnhFVkY5RExRdklCdGJwT1B2T0ktT1MtbXhVWXJDODRjZWNPQlFwQXJhY2tWUkwyVDBZWUQ3V2tlOG96SEppZXl0SkRBMzJHSTB0eDczalcxVHhDVFRTZ0xHdXluSHhBcjZMbWlDYw?oc=5",
-      "source": "The Manila Times",
-      "ago": "16 Std.",
-      "group": "Apyx / Renuvion / AYON",
       "summary": ""
     },
     {
       "title": "Zoll stoppt 916 verdächtige Pakete im Grossraum Zürich",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81X1lmc1ZrWXFnbE52dW50dmRLMFg5UVFUdm55WHdobVVnbzZMdlJXZGM3c0xpc2dVUEl3OVNEMmRyUEhFY3RQaWNQVkszUUFtWUNBNW84aG03ZmNUVmh1c0NGMHdQYk02Wl9GV0twbU5lUQ?oc=5",
       "source": "SuaraGarut.ID",
-      "ago": "18 Std.",
+      "ago": "1 Tag",
       "group": "Regulatorik Schweiz",
       "summary": ""
     },
@@ -135,7 +183,7 @@
       "title": "MDR-Reform: EU-Mitgliedstaaten lassen wichtige Chance zum Bürokratieabbau ungenutzt",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PV200Y1ROVUJBaHhYODlLQjJGaGJrVHhvNms0WXpSLUlCSHUxbnJOU3lOS1dMV3hVeHFld1kzd241dVJmc3NDbmtwLVNmMXgyQktZeFJiMA?oc=5",
       "source": "Presseportal",
-      "ago": "19 Std.",
+      "ago": "1 Tag",
       "group": "Regulatorik Schweiz",
       "summary": ""
     },
@@ -143,7 +191,7 @@
       "title": "Hyundai H Mall launches AI shopping assistant — NBNTV Global",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fTUswWlB0UXZYcXVXQU12OGdxX2lzQllPT0p6OWZCTUtHWWMzcXpHTkVkeHU2cWIyS0dGRjYzUzRvMEhjTm1Nai1pMmFRSFI5aGd2TWh5WkRiZEpmUEdObnI3RFhQeFU0cXd3QUpkVQ?oc=5",
       "source": "내외경제TV",
-      "ago": "23 Std.",
+      "ago": "2 Tage",
       "group": "Skincare & Geraete",
       "summary": ""
     },
@@ -151,56 +199,8 @@
       "title": "Solta Medical Korea Donates 20 Million Won to UNICEF",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwRFpCRVhYbEZZbE5oZVM4b1d6aXJHc05uQkJWanE5MWJ2UWtiaGNTV2FINWlZN3gyOFF4czlpQ0dXdlp0b1Y2UVVkT2x0WHFYV0U2ZjBpdzI?oc=5",
       "source": "파이낸셜뉴스",
-      "ago": "1 Tag",
+      "ago": "2 Tage",
       "group": "Skincare & Geraete",
-      "summary": ""
-    },
-    {
-      "title": "Former SillaJen execs to accuse prosecutors — NBNTV Global",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fZXNnODdDOWV6eGkyM25wcjlXWXcwM2dMcENYZWFHSkxQTkxsM2U5ZlBFXzJBUm42QTQ4eFpXWGRERkFQWmpsNkx6aWl2QWhuSzVfaC1zUWZ6a0FObmtaRk5lbWZuU2FGaW8tN0txZw?oc=5",
-      "source": "내외경제TV",
-      "ago": "1 Tag",
-      "group": "Skincare & Geraete",
-      "summary": ""
-    },
-    {
-      "title": "Asklepios Schweiz: Jetzt wird es konkret",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNlotZ1N5ZWhYZUJ6NjVQVHlyTG93cG9rTjBLQk5FM2F1N3JrYmtfZTZtcUNvYTRjSHpNQUtGNXZkU1ZjT25kaU5wU0tUcUtYRy1CN010Y0dVWnZvSGlrWVJiSlhFWlVxNkpvQ0Q3S3Y5SmoxUlBwbWVSQ3dWbmFOYUx3?oc=5",
-      "source": "Medinside",
-      "ago": "1 Tag",
-      "group": "Kliniken Schweiz",
-      "summary": ""
-    },
-    {
-      "title": "Solta Medical Korea hosts Thermage gala — NBNTV Global",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XLUZaXzFhSk1jaE0zcDRRTWtZREc5OHU3ZVhzZkcwbDhITzFZOXliYWRUZXRHbXJvM3cxSElqOVJUc0MwbnRiZ1RSQjd0M1pnT2lvZkRsd1RCN2RtalhMWGdiYmljU01VaVBCcEJoQQ?oc=5",
-      "source": "내외경제TV",
-      "ago": "1 Tag",
-      "group": "Skincare & Geraete",
-      "summary": ""
-    },
-    {
-      "title": "Merz Aesthetics Korea’s Find Me Campaign Completes 17-Kilometer Chiang Mai International Trail Running Challenge",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOEh4ZmdHalhtT2x1V3VkcDh0cmlRelhtOXR1NnpSTVlvTzU3Z1N1SURQZFBrVFdTOVkwLW9PTHhFc2VPVk9jUkxTdG5fNnZ5UzhKSklMcUVIa3dDaGhjSnM0cXZIX1NpWFBUcjBrelluLXVwLUxZcUV4YXJXbVlTOUpFTFY2cTUzMWc?oc=5",
-      "source": "헬스조선",
-      "ago": "1 Tag",
-      "group": "Wettbewerb Aesthetik",
-      "summary": ""
-    },
-    {
-      "title": "Flight MH370 Search Resumes: What Ocean Infinity’s Deep Dive Means",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVnAzOUw2NXZ3UXdBYU45VTdHbmJqVGI1Ymx6Y2ZoZjZ0engtdm9EbXpKWjJmeURHdkw5NFFPbGk2b1lQb1FHU0M2Vlc3QkQ5anZXcmZUUUZGS3BCM1BSeWhhZGdqNnVaYWd0YzFieWphbEVMdjNDTEoxU3pJOFZpOGhicGkwaFgzZ1pEdnNNMGtTNjBteVpiUzFMeDDSAaIBQVVfeXFMT1pGNmpmNWdSYnJHcXRpNGNQd1FKZXFsdTBFODJacDdUcVhLd0phMWc5WVpMX1hJaXFVNjBqcllVNEM4dHUwREZDcFRPWkhfS2VlQkJQVjFEcVdJY2FrUElWQzdickRSLXA5dHo5NFNnTy0tQ2FDeXZDM0pkSFRUQkZhRGlTTDctSkM4X3RxaHhfTndTdmJ1ZEs3MWtUU0VGUGd3?oc=5",
-      "source": "Cultura Colectiva",
-      "ago": "1 Tag",
-      "group": "Fett & Liposuktion",
-      "summary": ""
-    },
-    {
-      "title": "NASDAQ Composite Index-Titel Integra LifeSciences-Aktie: So viel hätte eine Investition in Integra LifeSciences von vor einem Jahr gekostet",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPenRQV3BKcGpiQWE2ZUFmREJmSnpKQ2xCVklJLWhnQ2NzM3ZJb21YdkNsWmZ0XzRveVc4UkNEd01rQkdMY1UwcEYwZUxXRnNvUEZOek4zcWFnTXg5YURqbzJPSF9ZZEdBdzllZGk5R1Rnamg4LUZtU2xNZW5kVHhOaUZHUG0zYlU3VXB6cWZYZFRYWEVpS3VZQllKWDlBby1uSV9SRFVIdE44bDF1SXlKbU8wTm5pOHU2Zlo4VVBUbFNVdG1kdHpULUVCQm1nLTZhRS16bmxQRnljWFFVSV9aemt6T01KVlZrczRrVjNuRFYyM3dTVmFsNDZBX3ZOcmhJQ3AtNlBoaGp0dFJHRU5IRjhPNmhXVEtfaE9BNDFB?oc=5",
-      "source": "Finanzen.ch",
-      "ago": "1 Tag",
-      "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     }
   ]
