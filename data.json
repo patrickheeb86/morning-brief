@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T15:30:19.043989Z",
+  "generated": "2026-12-16T09:31:56.498637Z",
   "forex": {
     "eur_chf": {
       "rate": 0.9321,
@@ -13,41 +13,89 @@
     }
   },
   "bitcoin": {
-    "price": 44876,
-    "changePct": -4.793133626039486
+    "price": 43740,
+    "changePct": -2.0766038948804115
   },
   "stocks": [
     {
       "ticker": "ESTA",
       "name": "Establishment Labs",
-      "price": 66.81,
-      "change": 0.19,
-      "changePct": 0.2852,
+      "price": 68.85,
+      "change": 2.23,
+      "changePct": 3.3473,
       "asOf": "2026-12-15"
     },
     {
       "ticker": "APYX",
       "name": "Apyx Medical",
-      "price": 2.42,
-      "change": -0.02,
-      "changePct": -0.8197,
+      "price": 2.37,
+      "change": -0.07,
+      "changePct": -2.8689,
       "asOf": "2026-12-15"
     },
     {
       "ticker": "IART",
       "name": "Integra LifeSciences",
-      "price": 13.22,
-      "change": -0.08,
-      "changePct": -0.6015,
+      "price": 12.96,
+      "change": -0.34,
+      "changePct": -2.5564,
       "asOf": "2026-12-15"
     }
   ],
   "news": [
     {
+      "title": "Julia Stiles & Andy Cohen ‘Smooth It Over’ In Botox Ad After ‘Dancing with the Stars’ Drama",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWkxoVm5HSGkxNC1keDRhQUdzSVJrS1dXMzl3eTVMWXVHU0RFQTE4R2pBT2dka1FzR1N3eUVJenBMZTF1WUwxWU11NnMzQ2xsYU0tcnZBNW9jQVI4YWpoal9IN1VGWHN3Y3dfZ044VGtwbUJYaGdSX3dRalhuYzdDaUxSbnJmSlRCRUpxSjVJdDhxNXBYZzgtbm1PUERaSHozUW9XWVNTaGVfcXVLVjF0Y25aRXZlTmVTbFVRY1psQmk?oc=5",
+      "source": "Just Jared",
+      "ago": "3 Std.",
+      "group": "Wettbewerb Aesthetik",
+      "summary": ""
+    },
+    {
+      "title": "BESTie's Dahye addresses plastic surgery rumors, says she has 'never had any'",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIMXdOQ0dCZ1V5VDdfZzhuNDFjM0RTMGNJUWtUc29zZmYyUWhnNGdzaXNFR1kxMjQzUHVCa0Rpd2N1MVJlRmdUVlFndWl6aVJUQzlENkk5YnQ4S0FVb1NnSmJHWWdlVTl3Z3g3Y1FyeTJiZzRjNFpj?oc=5",
+      "source": "머니투데이",
+      "ago": "7 Std.",
+      "group": "Skincare & Geraete",
+      "summary": ""
+    },
+    {
+      "title": "Bestie’s Dahye Says She Has Never Had Plastic Surgery, Only Cosmetic Procedures",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tX1phZk11N3pHcWNoSVZPN1VlNzNMbF9VakF2V0pBNllGNHZHLTBaSFpITDVRYkdaRGJwZWMxM05OWjRsUTZ5c0lIVDQ5aDMz?oc=5",
+      "source": "매일경제",
+      "ago": "8 Std.",
+      "group": "Skincare & Geraete",
+      "summary": ""
+    },
+    {
+      "title": "BESTie’s Dahye Flatly Denies ‘Plastic Surgery’ Rumors... ‘I Get Treatments Regularly’ Is Her Secret to Youthful Looks",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZjZYYUhhZWNJOExZX0JhY0xPS1dMWTZfNFN3c1V3OVN2bkVHS1VaQTFUNVBaWU1fLXhnVDFhdUFpN2NKejhNMC0zZHJRZEdnS1pBWi1FLWdjM2lfaVg2WWZYVS1nZlRoRnRJNHlYV1VBWHJhaXFaRXBWbFY4XzZ0S0Vvbw?oc=5",
+      "source": "스포츠조선",
+      "ago": "9 Std.",
+      "group": "Skincare & Geraete",
+      "summary": ""
+    },
+    {
+      "title": "The World’s Largest Beauty Company Is Betting Big on Injectables",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR3RNTnRTMkpDS083WGVrdGhKazBfeDVwc3UtZ3QxdUJPRHBXLThScTUxWjFlZGFBd25pUWZuTmkxNFpfN3BzV3VMSVllYlB4NWRld1puY3hPZExJTzJfS1hEei01THJUSW1IUkdYYkFwUlNMalNjS3hTT2JHQmlYUEpGblcyZ2h6aV9pR3lGcmp1ZjRDX25DVnl0bGEzV0tsQ2JfaTFsR0Z6elhrYWVGcUhObDVHeGdyZXZqU0o5NmpwN25xVEx1dg?oc=5",
+      "source": "Bloomberg.com",
+      "ago": "11 Std.",
+      "group": "Galderma Aesthetik",
+      "summary": ""
+    },
+    {
+      "title": "Hyaluronic Acid Fillers Vary in Price: Five Brands Reveal How Cross-Linking Technology Shapes Their Medical Effects",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSGpSQnRsaHU3Nlp2cDRvc0FZejNPQUdCeVFKekFRWUZfMTVUTWtQODlIVFd4OWpqbGR2SkZkV3duMUFRN1QxUDhJb2xqbGhaWFhnSWloTHNPd05LUFljU2Z2R1hGTmY0aU9aeWFjVEJnblM2UWNseWlsemgxZ0k1ZDBEYVpndlhJTlE?oc=5",
+      "source": "헬스조선",
+      "ago": "17 Std.",
+      "group": "Galderma Aesthetik",
+      "summary": ""
+    },
+    {
       "title": "Cryotherapy Marina del Rey Near Santa Monica: Inside CryoHealthcare on Lincoln Boulevard",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJa0NJOGpscXBsQldiV2Z2Y1hGSnQ2S0NDdlp0cEUxekx5M2VMWFhmV05JWHE5MnlwZlZYTXNiSVV6N3h1cnBXRTgwYUdmaFpmZVp2cXlTSkRuN0hzVmlzaWdrRklKX2JFQlVkY3lrTUZHLVBB?oc=5",
       "source": "Santa Monica Mirror",
-      "ago": "1 Std.",
+      "ago": "19 Std.",
       "group": "Markt & Kongresse",
       "summary": ""
     },
@@ -55,47 +103,23 @@
       "title": "BTL Announces Settlement of U.S. Patent Litigation with InMode",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYTdHQlFWb1BrQlRuQ3JyX3BZTG9RU2VGY1BIejZfOTd0ZXN1cGxLVXhvZWZOeU1SS0YxcVhWaDZLUlBZdU1jZnRuWllXQWtBNC0wZGpVMlMtbXRoN2UtYmk1LUhkY3lrVmpOR2xvMms3ckk2cVFlNlcxdlBpcTlkdUh5TDc2UlBXalE?oc=5",
       "source": "Yahoo! Finance Canada",
-      "ago": "1 Std.",
+      "ago": "19 Std.",
       "group": "Wettbewerb Aesthetik",
-      "summary": ""
-    },
-    {
-      "title": "InMode Ltd. and BTL Industries, Inc. (d/b/a BTL Aesthetics) Settle Patent Infringement Litigation with BTL Agreeing to Permanent Injunction",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNcm12VzJjVFZZMW52XzdReTUtQTVCOHU4aWM5WlZraDRmNm1zMGwySUhLRHZ1dW5tYmZnRzhFeHUzd2lXSngySnFFTWZ5OUxwRnNWOHplbmYtMlgwV2h0RFk0NDk0QVpOVFhQT3VmM3NMcUp0LUVtSGNaczBqYVNEX1NBaEo0NFl0emlWZkNoQTdlWXdtSG9CWTlTNndfWkhqaVBqS3hTTkQ0b0VPV2pXdE1KSkZnc0ZVeHpSZXFLVDZsdmM1YzRITTlUVTg3NDh3WFcwOWNHMEhiS0xncnF0MFp5eFRiNTgwUGlLTUNGeGtHaFF1VWZjZDlwUmdPNVQ3bEpEaFdmdWZRRTZLa0hCUU84Ml8xOGJPVFFR?oc=5",
-      "source": "PR Newswire",
-      "ago": "1 Std.",
-      "group": "Wettbewerb Aesthetik",
-      "summary": ""
-    },
-    {
-      "title": "Aromatherapie – Die positive Kraft der Düfte",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUnVkaG1qTmhWeEF0TXB3UjYzWmxNSHNzVE04VmRuYW9wM0Z5eTNKWW01ZjBycXVqa2JUbXNMRUNocUhJalNCcDAxNldqZnlkNUNPTHdjVEJxSFNPTWlZeWNFeTVDMW9wNFoxY191Ylc2Mk5yRFdzbFVGU3ZFMjdhMS1BT2x3a3ZfT0l4ZHNVVkZIMVREanNFeXduRlpISzZzN0lFN09XM1ExUmUtRjQ1cDRSQUQzRzFTSFpHbWVYTEprdkN0U0VVdnVQMkpLbzhab2dqQw?oc=5",
-      "source": "SRF",
-      "ago": "2 Std.",
-      "group": "Kliniken Schweiz",
       "summary": ""
     },
     {
       "title": "\"I Am Solo\" Season 34's Young-sook Shares Weight During Filming",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVdzhQaGo3eHB6T0F0TkNGSFpFTFJETDRsWU1VWWw4MC1vQ1FRcDZzUzhFVDBwa3dwLXdCWW1CTEFpdHdqZ3dnN21DV0tsY1hJWEg3QmFJWjlwX2lpNHlBb1ZFOGJTbjlHOFlYMzEtbFlwZU5iX2Nr?oc=5",
       "source": "스타뉴스",
-      "ago": "5 Std.",
+      "ago": "23 Std.",
       "group": "Skincare & Geraete",
-      "summary": ""
-    },
-    {
-      "title": "Sculptra Awakens Collagen Beneath the Skin ... 15 Years of Evolution Since Its Launch in Korea",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45RlVzanF2MGo5NmVjN1VVcUFoQnRXQzdZZTBPSTRUVE5NZ3Flc2NxT2ZUWUJrdDI5bTFCNnNmSGZMSXBlRDZTcHdNVQ?oc=5",
-      "source": "매일경제",
-      "ago": "8 Std.",
-      "group": "Galderma Aesthetik",
       "summary": ""
     },
     {
       "title": "Microsoft Azure Cloud Outage Grounds Nearly 300 IndiGo Flights Across India",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9BTlgwcVhNcjdVdURDYktwYzl0UTFvVWZsNzdxT3VfUHBYaFhMMm1fcDFTUXo2bHVqSnhr?oc=5",
       "source": "Howl.Link",
-      "ago": "14 Std.",
+      "ago": "1 Tag",
       "group": "Fett & Liposuktion",
       "summary": ""
     },
@@ -103,16 +127,8 @@
       "title": "Establishment Labs Expands Mia, Preservé Product Lines",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSUlza0JiSUlHREYzNFRFQTNYWTRwbHd1N0dhbEpOZE04cXBjQjRzZnM1eHZaamRYVG1NN0M2aUJ3VjVlaUJFMGEtTTJNRVhOZWNqd2tyeEZOal8wSy1ncHREMnE3cVFubjlxU2g2d083M2puakRPNGx6d3JKQUk3YzA3YUExcEFLMXV4Y0xvM1hXc2RrNXZJ?oc=5",
       "source": "Medical Product Outsourcing",
-      "ago": "18 Std.",
+      "ago": "1 Tag",
       "group": "Motiva / Establishment Labs",
-      "summary": ""
-    },
-    {
-      "title": "K-Wellness Skin Longevity: Why Preventive Care, Personalization and Proven Efficacy Define 2027 Beauty Trends",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeENqaFhYbFdSbFFMQ1ZZd1V0UUM0d2hLUlYxZ094UTF0aUpFdmpvNmxIYUZzWVdPTDNYQkJPdWM3RkkyTFFOSG5aRzN2bEZBSkcxM0RobDk3Z0RxVEprOFZaMG5TVWdWVXlsSUNQcTBjY0p1ZVhEOUp2VnpUWVl1TUQtbkg3SG5TR1E?oc=5",
-      "source": "헬스조선",
-      "ago": "20 Std.",
-      "group": "Skincare & Geraete",
       "summary": ""
     },
     {
@@ -124,26 +140,10 @@
       "summary": ""
     },
     {
-      "title": "Estée Lauder Advances Anti-Aging Competition Into Pre & Post Medical Aesthetic Scenarios | Industry Frontline",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93NFRJekxTRk1sakg5dFhlMFBLQ0RMWTNhZUVrclRrbF9sa0FORFVBZkpBV3kzR1NfeGptVEZYU1RsalVRQW16eHpNUDllUGExcXZz?oc=5",
-      "source": "36Kr",
-      "ago": "2 Tage",
-      "group": "Skincare & Geraete",
-      "summary": ""
-    },
-    {
-      "title": "Die Estée Lauder Companies dominiert den Anti-Aging-Wettbewerb im Bereich vor und nach medizinisch-ästhetischen Eingriffen – An vorderster Front der Branche",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pLXd3Vms4Q1RZVjFzX0E5UDlPOHd5X0lBYkd3NHlBWk9KOXVjUnh5a3FEdFFndEJhVmIwNmhIMEdjb1Z4bzVXZGk3cGpYa1lrY1V3?oc=5",
-      "source": "36Kr",
-      "ago": "2 Tage",
-      "group": "Skincare & Geraete",
-      "summary": ""
-    },
-    {
       "title": "China’s C919 narrow-body jet crosses 10 million passenger trips across 70 routes",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOWVrR0NnQVRkRHFocW53Mi1tSnNmQkYyd3lEMlRpdkFqT1RjUk03Z2UycjVDQ01ldzZFclhfa2VvVkU5UGxxWVR5WnJRRmNVZVdCQXBQZlBBVGZjemNrZHZSTkREQk1uVGVyMms3NmFWOWRWZ18yN05DMUdHVThPSWZ5UGdmQWlwcDNhNkd3?oc=5",
       "source": "Interesting Engineering",
-      "ago": "2 Tage",
+      "ago": "3 Tage",
       "group": "Fett & Liposuktion",
       "summary": ""
     },
@@ -159,7 +159,7 @@
       "title": "IART: Integra LifeSciences Holdings Corporation filed SEC Form 8-K...",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOazhwWFJEdEVrb2NJQ2FkRFRUY2NwUnZvM2txMTlBNDZ6NmlnLTE1LV9HQnh1TmdjcDRuTk9TNGpRb25DWUFvOEUwaUNVOE1RRElzQzNRaWczb3BSV1dNOWk1d05yaU0tOGRxZzc2RFJEeWxHTTkyWXlmcWJ0N05xZjFSeEQ1dlkybFdRWFRhcG9WeXlnQ3YwNEFLenkxT1hGbURleFNtb1RhWGloWXVNazN5YjRoOE5yaVBuOUpB?oc=5",
       "source": "Quantisnow",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     },
@@ -167,7 +167,7 @@
       "title": "Volkswagen targets smarter cars with custom-designed chips",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZVQxZmVMbFdSTktHejUtZDBwSmFPVmJvN25kaXJ1TlBacWV2djlEWTBtQkZBYkJIRy1qWlhQbGprbUVGa0RjZDIzM2p2TGVNZVkwUTB5SEZIQ2ZxN0s0UGd1ekk5a3JhR2hKNWZKYVhvR1dzY1BtYjhITTlWblFzcjJOOGRvWm4xMkM1bUstNnBEWXJmMTRDWXRB?oc=5",
       "source": "Interesting Engineering",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Fett & Liposuktion",
       "summary": ""
     },
@@ -175,7 +175,7 @@
       "title": "Integra LifeSciences Holdings Corporation Adopts Change in Control Severance Program",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTUx4V0JlYko5TlVpRURQdFRvYnF1Zms2LTU5YVFTZmkyZ1A4Tnp3cWN1RlRKVjZIdTlXVF9iZl9UX2VwSXo0czlGZ0NxdExoYk5RQjhGMkhYb3BCMkcweWpUR2Y5V1VsYkRDWTJRUV9kQlRtSkgwNWVqN3F1Sl85T1g0Y201MXhOOXZPQVZKMmtpNjZzcHdCSXlhTDd1X0FHM185bFh4QlFZSkVTY3lpZGdMbw?oc=5",
       "source": "Nasdaq",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     },
@@ -183,7 +183,7 @@
       "title": "Integra LifeSciences renews executive severance program effective January 2027",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV3dWQURMYlpwY3hFblNldzFSblF4VEJNbmVvNHMwdTM3QUhfWEdMb1VkNzJucjBHLXBEZjh6cVEwNjFfUkNUSGE1OUdGZ0ZWVjBRYTRwUmY1aExlV1Y2VElfZ3pFZzZ4bnE0YkxwYU5ZcjNmTThCNUFZU0k3aTBlVXdEaDJhTVlDV2JmazVHd2NlX0ZrYzVpUWotX1MyNVEyajB5Q2NuaHRWeW55Q0FyWmRuUVBUZktGYWg5QjJzYXVOUWtPdnpBeGhPMVA0cVE?oc=5",
       "source": "Investing.com",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     },
@@ -191,7 +191,7 @@
       "title": "Apyx Medical Corporation Common Stock (APYX) Stock Price and Data",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rUDhkbU5ZRVdzRzdxcDlEVXg2dVEyMXZONThDckl3ckR5ajVUM1BvV0JZdE9DRjBlcm9HaU95Y1V1S2RzdHpCekY4RGpIWHZWMTdkRXc1SFFPeHlRdndjWFUzeHRwd0lN?oc=5",
       "source": "Business Insider",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Apyx / Renuvion / AYON",
       "summary": ""
     },
@@ -199,7 +199,7 @@
       "title": "Bovie Medical Corporation gibt ungeprüfte konsolidierte Gewinnzahlen für das zweite Quartal und die sechs Monate bis zum 30. Juni 2016 bekannt und gibt eine Gewinnprognose für das Gesamtjahr 2016 ab",
       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOMTl5ZnVHWDJMYnJGdjdiaDNGYkg1a21IMGlXVElOUDRGQjVVSDlrcnpyMnh5NUZIS3Z5V3I4czV1OUZ2TXJmTUFqVlNJaTU4dFdDM24xUnBrNXBQT2s0NDF5cnVmUHBRQ19scnRSVHVRd3E5LXVsZzR2OVF5bHIycFZsRnBnbThaclF1ZVphWGwwdkVSdlVTZE5XNGRuVlhKdXdJUmpJeVRBWlVJcHN2QmMwM3otOHgzbWd4S1NFTVpuVE1ta3hiWGJhZ2xuS09obllnQlJtVTFqTVFKZnNQa0dGLUFrNmZrY2JXWkhnUjlsNmVaaWtxejl0c28ydzFqNUpkVkpsNkhQQTEtM2xMbG1yQXR5VnM?oc=5",
       "source": "MarketScreener Deutschland",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Apyx / Renuvion / AYON",
       "summary": ""
     }
