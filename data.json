@@ -1,53 +1,117 @@
 {
-  "generated": "2026-12-16T09:31:56.498637Z",
+  "generated": "2026-12-17T01:50:16.355201Z",
   "forex": {
     "eur_chf": {
-      "rate": 0.9321,
-      "change": 0.0015000000000000568,
-      "changePct": 0.16118633139910346
+      "rate": 0.9326,
+      "change": 0.0004999999999999449,
+      "changePct": 0.05364231305653309
     },
     "usd_chf": {
-      "rate": 0.8684431193515327,
-      "change": 0.0030906923476271553,
-      "changePct": 0.3571599560109867
+      "rate": 0.8712630792227205,
+      "change": 0.0028199598711877716,
+      "changePct": 0.32471440078809516
     }
   },
   "bitcoin": {
-    "price": 43740,
-    "changePct": -2.0766038948804115
+    "price": 45093,
+    "changePct": 1.5862733249616707
   },
   "stocks": [
     {
       "ticker": "ESTA",
       "name": "Establishment Labs",
-      "price": 68.85,
-      "change": 2.23,
-      "changePct": 3.3473,
-      "asOf": "2026-12-15"
+      "price": 67.335,
+      "change": -1.515,
+      "changePct": -2.2004,
+      "asOf": "2026-12-16"
     },
     {
       "ticker": "APYX",
       "name": "Apyx Medical",
-      "price": 2.37,
-      "change": -0.07,
-      "changePct": -2.8689,
-      "asOf": "2026-12-15"
+      "price": 2.33,
+      "change": -0.04,
+      "changePct": -1.6878,
+      "asOf": "2026-12-16"
     },
     {
       "ticker": "IART",
       "name": "Integra LifeSciences",
-      "price": 12.96,
-      "change": -0.34,
-      "changePct": -2.5564,
-      "asOf": "2026-12-15"
+      "price": 13.31,
+      "change": 0.35,
+      "changePct": 2.7006,
+      "asOf": "2026-12-16"
     }
   ],
   "news": [
     {
-      "title": "Julia Stiles & Andy Cohen ‘Smooth It Over’ In Botox Ad After ‘Dancing with the Stars’ Drama",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWkxoVm5HSGkxNC1keDRhQUdzSVJrS1dXMzl3eTVMWXVHU0RFQTE4R2pBT2dka1FzR1N3eUVJenBMZTF1WUwxWU11NnMzQ2xsYU0tcnZBNW9jQVI4YWpoal9IN1VGWHN3Y3dfZ044VGtwbUJYaGdSX3dRalhuYzdDaUxSbnJmSlRCRUpxSjVJdDhxNXBYZzgtbm1PUERaSHozUW9XWVNTaGVfcXVLVjF0Y25aRXZlTmVTbFVRY1psQmk?oc=5",
-      "source": "Just Jared",
-      "ago": "3 Std.",
+      "title": "Breast implant (IMAGE)",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IR04teVNGaklCbkpEckxISVl1UVk0NkZwSGdxREV2Qkt2b3JZcGg5UkdyekJqOWx5QVR3Y3ZTajVRVzlVaVdoMFRnREs1OWpSaVlHUUJqNGM?oc=5",
+      "source": "EurekAlert!",
+      "ago": "1 Std.",
+      "group": "Markt & Kongresse",
+      "summary": ""
+    },
+    {
+      "title": "I Tried the New Body Contouring Treatment That Promises Results With Zero Downtime",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeGN0R1BZclNGWGh4RG12SjM3cU93WmdQOFBiSmFWQmZoZnZhX0VwTWNfYUJ3QjZ2YkhvcmhQWGNrd2plZzJnSzR6VGNnd3RiWVlZbkkwV0pxaDJobEdhS1RhVVAtT2VkSzJGRGpEMU5zcVVpakgtZ0tuX25Gbm5KWkJRc05RT2xYM3c?oc=5",
+      "source": "Yahoo Lifestyle Singapore",
+      "ago": "2 Std.",
+      "group": "Markt & Kongresse",
+      "summary": ""
+    },
+    {
+      "title": "L'Oreal Moves Under the Skin, Taking On Botox Makers",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY2lPaXcyZ1ZMNWVOWUJiNUFmeUpkNVB3YndEQWtKbk11SmtGelRRbGZxS3BtbE1aNU5YU0IxdU1GczhsbTctQ1BSMTgwMWs5NVNGOGJ6MlpPTXRxNHhpQ1BwVnZzS2xZUDE3bjFnVkNfYVBTcWl1am4tX2x4SmRPY2luN0NuYkEwZW1nV1N1b0FzNno1?oc=5",
+      "source": "Seoul Economic Daily",
+      "ago": "5 Std.",
+      "group": "Galderma Aesthetik",
+      "summary": ""
+    },
+    {
+      "title": "Swissmedic warnt: Rückruf von Benerva 300 mg wegen Verwechslung",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZVd4RTBjWkZnd3VERm9IcGpjMzFCZ3BibURtZVIzVGlacU11Sm1ua3hmZHdwSEhyS0x3VUtXeUwxbjBvejQwRXZrOXI2cDFRZXo2VjBZRkp3MEZBMEpPRnRkcjFOMlF4NHlZUHhLQllrQnZKMmdtQXQtQURJSFBRTURya1RkaUhXT3phLQ?oc=5",
+      "source": "imTicker",
+      "ago": "9 Std.",
+      "group": "Regulatorik Schweiz",
+      "summary": ""
+    },
+    {
+      "title": "Medizinprodukte: EU-Parlament stimmt mit großer Mehrheit für MDR-Reform",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWTlrUlpaaGJBQVRhUnRYdnRYMS1hNk5UdnpKVkVtZ2hDSlA3VmUxSTQzUE9ISXZNVE4tMkVEd2R3M1Ata3gtM1J2OTZ3U2tFMGFpbWF5RVdlczNodE5KOUEyU284X0dJb3RNNnRXZjFBV1JCcTZ5Vm9tYTlTQlhfYThjV3B4bE1uSGRkaUhqbTJ5Z3lwZkhjTkJteXhsUlJsMWY3MEln?oc=5",
+      "source": "Pharmazeutische Zeitung",
+      "ago": "11 Std.",
+      "group": "Regulatorik Schweiz",
+      "summary": ""
+    },
+    {
+      "title": "Swissmedic – Farmaceutica Teofarma Suisse SA ruft die Charge 25044T von Benerva 300 mg Tabletten, Packung zu 100 bis auf Stufe Patient vom Markt zurück",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByZjR2a3pERHhJUnVQcFVIcFowVm9hWWJqeWFkX0hoTHVkZFh1YXdWdmNRYTZWQ2dUNFAzZlQ2b0FJamlId3laWTQ2bzdZUmNoRkU1amRn?oc=5",
+      "source": "admin.ch",
+      "ago": "11 Std.",
+      "group": "Regulatorik Schweiz",
+      "summary": ""
+    },
+    {
+      "title": "Gefährliche Verwechslung: Swissmedic ruft Benerva zurück",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPclNDUXU1b2NsZ3ZvdHo2WEJfWXNkZmNiUXUwUjRXc0NyV1ZlNGZwbHlJdXVJdGxYZUJ3RjdGQ3FVbkxKRHg5dkt2REswNUtEd0I1TkNGd19mSFhMTDd5LXR6R2V1QzYxRlI1NTZBcTF4UG5iZ215dEpERFhwY2s4czV2cjR3TWxtdFE2b3BsUXRWV3BLQ0ZLSmdKNTnSAaQBQVVfeXFMT1hjQ2pFM3c0VXNTeF80SGhVczZ4US1QT2RoeGtZUHZ0X0E3ZXYxbG9qV3lLeXQwclAzaTctN0tOX2NhbzdzdFBSS3JHSVh3V1dlRXV5ZlFvM0hSQ1VOZkFBT01uMS1ibnlSTHZiSE1SaXJPS01HZWM3a2ZHTkxQRlg2STkwb0I0VzR1aTFaMHJRdTJEekNqajdqbVdQWHJJUmsxN2U?oc=5",
+      "source": "Unfallmeldungen.ch",
+      "ago": "11 Std.",
+      "group": "Regulatorik Schweiz",
+      "summary": ""
+    },
+    {
+      "title": "Zürich: 19,03 Millionen Franken für Sanierung in Hirslanden",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOUpEYmJRbGpsblhrb25CYXB5WEFaemJxaWJNVFMwN3dJWUx4czRZX3V2c251VW52Mko3N3dxQUJXaFY2M2FMUXdtbzJnRllHRXdJRXJZZTZuQWJCUmdvM0piaHVMQV92WVpxeVFQNDA4LTdUcHFicDJ1V1FoWl9aY2ZQakZyWFZCT0VwVjhNVHNqSnBJSjk3Q2I3NWQ?oc=5",
+      "source": "Nau",
+      "ago": "14 Std.",
+      "group": "Kliniken Schweiz",
+      "summary": ""
+    },
+    {
+      "title": "InMode Ltd (154.HM) options chain",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvc1liM3liaUYwRmtXaWdEUVlyZnRiOGw4MzFoc2JQd3FIZXk0WXphSTkxWjdpZG04TGRMcWJuU1BKUWNLM05jWm8wU2xCMmlld0s2WTlWdGhWb09hR3dJ?oc=5",
+      "source": "Yahoo Finance UK",
+      "ago": "19 Std.",
       "group": "Wettbewerb Aesthetik",
       "summary": ""
     },
@@ -55,15 +119,23 @@
       "title": "BESTie's Dahye addresses plastic surgery rumors, says she has 'never had any'",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIMXdOQ0dCZ1V5VDdfZzhuNDFjM0RTMGNJUWtUc29zZmYyUWhnNGdzaXNFR1kxMjQzUHVCa0Rpd2N1MVJlRmdUVlFndWl6aVJUQzlENkk5YnQ4S0FVb1NnSmJHWWdlVTl3Z3g3Y1FyeTJiZzRjNFpj?oc=5",
       "source": "머니투데이",
-      "ago": "7 Std.",
+      "ago": "23 Std.",
       "group": "Skincare & Geraete",
+      "summary": ""
+    },
+    {
+      "title": "Air Canada Adds Tenerife, Boosts Winter Sun Routes From Western Canada",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFNWekdzdTJsSWxzek9MRUNSMXlCQ0hvUWd2NVdxWjNXTGdKOVBCbEQ3VTltbXJuMVRUalFIQ2g2Z3dZQ2RGZWM4cHZNeFZ6QXpRbTZNVDlBU3Bjb1BscTFIS3M1NG51VXN6LWhPVnE2QXh2SnFiclNwMTZRVUxFamtHX3J5ZmxIYTFtZkNRSjlpQWpBRFNmNVZTdW52MlU?oc=5",
+      "source": "https://www.thetraveler.org/",
+      "ago": "1 Tag",
+      "group": "Fett & Liposuktion",
       "summary": ""
     },
     {
       "title": "Bestie’s Dahye Says She Has Never Had Plastic Surgery, Only Cosmetic Procedures",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tX1phZk11N3pHcWNoSVZPN1VlNzNMbF9VakF2V0pBNllGNHZHLTBaSFpITDVRYkdaRGJwZWMxM05OWjRsUTZ5c0lIVDQ5aDMz?oc=5",
       "source": "매일경제",
-      "ago": "8 Std.",
+      "ago": "1 Tag",
       "group": "Skincare & Geraete",
       "summary": ""
     },
@@ -71,47 +143,15 @@
       "title": "BESTie’s Dahye Flatly Denies ‘Plastic Surgery’ Rumors... ‘I Get Treatments Regularly’ Is Her Secret to Youthful Looks",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZjZYYUhhZWNJOExZX0JhY0xPS1dMWTZfNFN3c1V3OVN2bkVHS1VaQTFUNVBaWU1fLXhnVDFhdUFpN2NKejhNMC0zZHJRZEdnS1pBWi1FLWdjM2lfaVg2WWZYVS1nZlRoRnRJNHlYV1VBWHJhaXFaRXBWbFY4XzZ0S0Vvbw?oc=5",
       "source": "스포츠조선",
-      "ago": "9 Std.",
+      "ago": "1 Tag",
       "group": "Skincare & Geraete",
-      "summary": ""
-    },
-    {
-      "title": "The World’s Largest Beauty Company Is Betting Big on Injectables",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR3RNTnRTMkpDS083WGVrdGhKazBfeDVwc3UtZ3QxdUJPRHBXLThScTUxWjFlZGFBd25pUWZuTmkxNFpfN3BzV3VMSVllYlB4NWRld1puY3hPZExJTzJfS1hEei01THJUSW1IUkdYYkFwUlNMalNjS3hTT2JHQmlYUEpGblcyZ2h6aV9pR3lGcmp1ZjRDX25DVnl0bGEzV0tsQ2JfaTFsR0Z6elhrYWVGcUhObDVHeGdyZXZqU0o5NmpwN25xVEx1dg?oc=5",
-      "source": "Bloomberg.com",
-      "ago": "11 Std.",
-      "group": "Galderma Aesthetik",
-      "summary": ""
-    },
-    {
-      "title": "Hyaluronic Acid Fillers Vary in Price: Five Brands Reveal How Cross-Linking Technology Shapes Their Medical Effects",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSGpSQnRsaHU3Nlp2cDRvc0FZejNPQUdCeVFKekFRWUZfMTVUTWtQODlIVFd4OWpqbGR2SkZkV3duMUFRN1QxUDhJb2xqbGhaWFhnSWloTHNPd05LUFljU2Z2R1hGTmY0aU9aeWFjVEJnblM2UWNseWlsemgxZ0k1ZDBEYVpndlhJTlE?oc=5",
-      "source": "헬스조선",
-      "ago": "17 Std.",
-      "group": "Galderma Aesthetik",
-      "summary": ""
-    },
-    {
-      "title": "Cryotherapy Marina del Rey Near Santa Monica: Inside CryoHealthcare on Lincoln Boulevard",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJa0NJOGpscXBsQldiV2Z2Y1hGSnQ2S0NDdlp0cEUxekx5M2VMWFhmV05JWHE5MnlwZlZYTXNiSVV6N3h1cnBXRTgwYUdmaFpmZVp2cXlTSkRuN0hzVmlzaWdrRklKX2JFQlVkY3lrTUZHLVBB?oc=5",
-      "source": "Santa Monica Mirror",
-      "ago": "19 Std.",
-      "group": "Markt & Kongresse",
-      "summary": ""
-    },
-    {
-      "title": "BTL Announces Settlement of U.S. Patent Litigation with InMode",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYTdHQlFWb1BrQlRuQ3JyX3BZTG9RU2VGY1BIejZfOTd0ZXN1cGxLVXhvZWZOeU1SS0YxcVhWaDZLUlBZdU1jZnRuWllXQWtBNC0wZGpVMlMtbXRoN2UtYmk1LUhkY3lrVmpOR2xvMms3ckk2cVFlNlcxdlBpcTlkdUh5TDc2UlBXalE?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "ago": "19 Std.",
-      "group": "Wettbewerb Aesthetik",
       "summary": ""
     },
     {
       "title": "\"I Am Solo\" Season 34's Young-sook Shares Weight During Filming",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVdzhQaGo3eHB6T0F0TkNGSFpFTFJETDRsWU1VWWw4MC1vQ1FRcDZzUzhFVDBwa3dwLXdCWW1CTEFpdHdqZ3dnN21DV0tsY1hJWEg3QmFJWjlwX2lpNHlBb1ZFOGJTbjlHOFlYMzEtbFlwZU5iX2Nr?oc=5",
       "source": "스타뉴스",
-      "ago": "23 Std.",
+      "ago": "1 Tag",
       "group": "Skincare & Geraete",
       "summary": ""
     },
@@ -119,7 +159,7 @@
       "title": "Microsoft Azure Cloud Outage Grounds Nearly 300 IndiGo Flights Across India",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9BTlgwcVhNcjdVdURDYktwYzl0UTFvVWZsNzdxT3VfUHBYaFhMMm1fcDFTUXo2bHVqSnhr?oc=5",
       "source": "Howl.Link",
-      "ago": "1 Tag",
+      "ago": "2 Tage",
       "group": "Fett & Liposuktion",
       "summary": ""
     },
@@ -127,23 +167,23 @@
       "title": "Establishment Labs Expands Mia, Preservé Product Lines",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSUlza0JiSUlHREYzNFRFQTNYWTRwbHd1N0dhbEpOZE04cXBjQjRzZnM1eHZaamRYVG1NN0M2aUJ3VjVlaUJFMGEtTTJNRVhOZWNqd2tyeEZOal8wSy1ncHREMnE3cVFubjlxU2g2d083M2puakRPNGx6d3JKQUk3YzA3YUExcEFLMXV4Y0xvM1hXc2RrNXZJ?oc=5",
       "source": "Medical Product Outsourcing",
-      "ago": "1 Tag",
+      "ago": "2 Tage",
       "group": "Motiva / Establishment Labs",
       "summary": ""
     },
     {
-      "title": "Als Heilmittel beworben: Dieser Stoff kann gefährlich sein",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQVg5Zk8tSFg0MGt4NTd0NERfbTAtU3ZRSHpRaHVqSmFLTUlPX1dGR3ZON1Q5UUJzRTBrbUpyWjBOTzFaMkw2SFAxTXlhYUVtRE9PUnBoa2FQbXNHM2ZSZTNodEF1WEZ3bEhUM2l1MnhQRDlMNEhJWjh6cloxa3hfSWFDa1FySmc?oc=5",
-      "source": "KOSMO | Eine starke Verbindung!",
-      "ago": "1 Tag",
-      "group": "Regulatorik Schweiz",
+      "title": "Lufthansa Waits: Another Setback for Boeing's 777X",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdHNPcU92S2FLbERsdVZjdzZKZjlLNVJaRGNoXzh4VWlpbi0zZXBKOUlkV2U2VXlEcEsyM2xPWW13QjdGLUNDNkR6Z0tyVWVWdDd3WV9SN3NEZ1p1X0RPU3BhSlBRUXBLOHVwN1lrS1B2c2owa3Axb2U2MmJ4d19qeVNScTIzeHhCZWVCaFdMc3RKSHNtUVE?oc=5",
+      "source": "blue News",
+      "ago": "2 Tage",
+      "group": "Fett & Liposuktion",
       "summary": ""
     },
     {
-      "title": "China’s C919 narrow-body jet crosses 10 million passenger trips across 70 routes",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOWVrR0NnQVRkRHFocW53Mi1tSnNmQkYyd3lEMlRpdkFqT1RjUk03Z2UycjVDQ01ldzZFclhfa2VvVkU5UGxxWVR5WnJRRmNVZVdCQXBQZlBBVGZjemNrZHZSTkREQk1uVGVyMms3NmFWOWRWZ18yN05DMUdHVThPSWZ5UGdmQWlwcDNhNkd3?oc=5",
-      "source": "Interesting Engineering",
-      "ago": "3 Tage",
+      "title": "Boeing Faces New Delays with the 777X. Stock Prices Have Fallen",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb3hyLVFyX3YtRDgzREs3UG9FX0cyMWNYVHhNRXhfZGtCcjJfNXpjUGRLeTNFeUZLLUNUZG9INl9ab3prZ1hCaEJENzFCYk9JTURVWkVvSk92MUJ4QzhyZEdWaUQzeTc1dThySXFEeXNfb2h2b3dZTmxFSDJyR1UxV3E5d0lzNmxULUNKNV8tQ1hjVDRYbE1YU3d3?oc=5",
+      "source": "Oninvest",
+      "ago": "2 Tage",
       "group": "Fett & Liposuktion",
       "summary": ""
     },
@@ -151,7 +191,7 @@
       "title": "Can HIVEN Integration Change The Case For Integra LifeSciences Stock",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNczNhVlotT3F5aWR2VDFTeFgtejF5b0dFT1hNRTc1Z01uNlg3WG1lM0lGY21JQUd3aWxiU29XQUdTMkxLUkxPRzcxN3VYY3Y5Q3RTWlZhRjZ1anVZWGNnY0tNWTZBZkdZSXBfc3pub2I4VWdCVURTNDVVR205bFhSbXBXSzhDdVhjdjBsaHBTTGVRb0FpSzNRODNLb2RSNm8?oc=5",
       "source": "Yahoo Finance",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     },
@@ -161,46 +201,6 @@
       "source": "Quantisnow",
       "ago": "4 Tage",
       "group": "Integra / Lipoelastic / Absorbest",
-      "summary": ""
-    },
-    {
-      "title": "Volkswagen targets smarter cars with custom-designed chips",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZVQxZmVMbFdSTktHejUtZDBwSmFPVmJvN25kaXJ1TlBacWV2djlEWTBtQkZBYkJIRy1qWlhQbGprbUVGa0RjZDIzM2p2TGVNZVkwUTB5SEZIQ2ZxN0s0UGd1ekk5a3JhR2hKNWZKYVhvR1dzY1BtYjhITTlWblFzcjJOOGRvWm4xMkM1bUstNnBEWXJmMTRDWXRB?oc=5",
-      "source": "Interesting Engineering",
-      "ago": "4 Tage",
-      "group": "Fett & Liposuktion",
-      "summary": ""
-    },
-    {
-      "title": "Integra LifeSciences Holdings Corporation Adopts Change in Control Severance Program",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTUx4V0JlYko5TlVpRURQdFRvYnF1Zms2LTU5YVFTZmkyZ1A4Tnp3cWN1RlRKVjZIdTlXVF9iZl9UX2VwSXo0czlGZ0NxdExoYk5RQjhGMkhYb3BCMkcweWpUR2Y5V1VsYkRDWTJRUV9kQlRtSkgwNWVqN3F1Sl85T1g0Y201MXhOOXZPQVZKMmtpNjZzcHdCSXlhTDd1X0FHM185bFh4QlFZSkVTY3lpZGdMbw?oc=5",
-      "source": "Nasdaq",
-      "ago": "4 Tage",
-      "group": "Integra / Lipoelastic / Absorbest",
-      "summary": ""
-    },
-    {
-      "title": "Integra LifeSciences renews executive severance program effective January 2027",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV3dWQURMYlpwY3hFblNldzFSblF4VEJNbmVvNHMwdTM3QUhfWEdMb1VkNzJucjBHLXBEZjh6cVEwNjFfUkNUSGE1OUdGZ0ZWVjBRYTRwUmY1aExlV1Y2VElfZ3pFZzZ4bnE0YkxwYU5ZcjNmTThCNUFZU0k3aTBlVXdEaDJhTVlDV2JmazVHd2NlX0ZrYzVpUWotX1MyNVEyajB5Q2NuaHRWeW55Q0FyWmRuUVBUZktGYWg5QjJzYXVOUWtPdnpBeGhPMVA0cVE?oc=5",
-      "source": "Investing.com",
-      "ago": "4 Tage",
-      "group": "Integra / Lipoelastic / Absorbest",
-      "summary": ""
-    },
-    {
-      "title": "Apyx Medical Corporation Common Stock (APYX) Stock Price and Data",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rUDhkbU5ZRVdzRzdxcDlEVXg2dVEyMXZONThDckl3ckR5ajVUM1BvV0JZdE9DRjBlcm9HaU95Y1V1S2RzdHpCekY4RGpIWHZWMTdkRXc1SFFPeHlRdndjWFUzeHRwd0lN?oc=5",
-      "source": "Business Insider",
-      "ago": "4 Tage",
-      "group": "Apyx / Renuvion / AYON",
-      "summary": ""
-    },
-    {
-      "title": "Bovie Medical Corporation gibt ungeprüfte konsolidierte Gewinnzahlen für das zweite Quartal und die sechs Monate bis zum 30. Juni 2016 bekannt und gibt eine Gewinnprognose für das Gesamtjahr 2016 ab",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOMTl5ZnVHWDJMYnJGdjdiaDNGYkg1a21IMGlXVElOUDRGQjVVSDlrcnpyMnh5NUZIS3Z5V3I4czV1OUZ2TXJmTUFqVlNJaTU4dFdDM24xUnBrNXBQT2s0NDF5cnVmUHBRQ19scnRSVHVRd3E5LXVsZzR2OVF5bHIycFZsRnBnbThaclF1ZVphWGwwdkVSdlVTZE5XNGRuVlhKdXdJUmpJeVRBWlVJcHN2QmMwM3otOHgzbWd4S1NFTVpuVE1ta3hiWGJhZ2xuS09obllnQlJtVTFqTVFKZnNQa0dGLUFrNmZrY2JXWkhnUjlsNmVaaWtxejl0c28ydzFqNUpkVkpsNkhQQTEtM2xMbG1yQXR5VnM?oc=5",
-      "source": "MarketScreener Deutschland",
-      "ago": "4 Tage",
-      "group": "Apyx / Renuvion / AYON",
       "summary": ""
     }
   ]
