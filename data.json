@@ -1,53 +1,101 @@
 {
-  "generated": "2026-12-21T00:32:06.537625Z",
+  "generated": "2026-12-22T02:45:57.677098Z",
   "forex": {
     "eur_chf": {
-      "rate": 0.9293,
-      "change": -0.0009000000000000119,
-      "changePct": -0.09675338636852417
+      "rate": 0.9277,
+      "change": -0.0016000000000000458,
+      "changePct": -0.17217260303454704
     },
     "usd_chf": {
-      "rate": 0.8681801195814649,
-      "change": -0.0002728726694921635,
-      "changePct": -0.03142054572060377
+      "rate": 0.8664425142430185,
+      "change": -0.0017376053384463575,
+      "changePct": -0.20014341485774031
     }
   },
   "bitcoin": {
-    "price": 46247,
-    "changePct": -1.3751237292522507
+    "price": 45516,
+    "changePct": -0.6964241480146018
   },
   "stocks": [
     {
       "ticker": "ESTA",
       "name": "Establishment Labs",
-      "price": 66.63,
-      "change": 2.9,
-      "changePct": 4.5504,
-      "asOf": "2026-12-18"
+      "price": 69.64,
+      "change": 3.01,
+      "changePct": 4.5175,
+      "asOf": "2026-12-21"
     },
     {
       "ticker": "APYX",
       "name": "Apyx Medical",
-      "price": 2.64,
-      "change": 0.15,
-      "changePct": 6.0241,
-      "asOf": "2026-12-18"
+      "price": 2.55,
+      "change": -0.09,
+      "changePct": -3.4091,
+      "asOf": "2026-12-21"
     },
     {
       "ticker": "IART",
       "name": "Integra LifeSciences",
       "price": 13.54,
-      "change": -0.13,
-      "changePct": -0.951,
-      "asOf": "2026-12-18"
+      "change": 0.0,
+      "changePct": 0.0,
+      "asOf": "2026-12-21"
     }
   ],
   "news": [
     {
+      "title": "Establishment Labs Holdings (ESTA) Jumps 4.5%, GF Score 76/100",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbXRQbVJYNWFtM0FpZjVpaHA2V09nWHlBZ1pWM1ppaDFQbVlHZXFVa0NBMUJyT2ZZVmpuWW9BME1zX19GdzlXRm42T2R6ZkxRa0JuVVp6TWhkeW5SZEM5SVJocktDTUhGcU90MXJ5a1kyX0pwX2VBWFVBWXZqRmVKUnVQSkpkR0FWektOMHN1TGtRUjZWSnd2d294RQ?oc=5",
+      "source": "GuruFocus",
+      "ago": "1 Std.",
+      "group": "Motiva / Establishment Labs",
+      "summary": ""
+    },
+    {
+      "title": "Christina Applegate Gives Fans An Update On Her Health Status In A ...",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOdE10ZC1PYU5LVTR4SjBCSjhncFdubmZvclBRTFZoUUNsc2FMdXBualNCdy1DcGVqY0ZTbnpybFNwWVI0MnRQUVBmUkF4Y0d0aHBZRTBRd3o5a1VrR09nM0Z3WUpWN01ya3pUQlZLeFV5a3J0UWd1MzFuOGNRSjVpNjdnaloxdnNaRmxySUo2XzNQUlR2NUtJdjBKUl9CTUtuazczbmN4YTd6QUV1RnBRU3B2aGlLcVNfUEVVSFllcXVLeHplYXF0UllNYUc2dmJ4Z0M3cTZUT0hVckhUNnZCYWRxdFQ5T1d6TnU1QXVwQUZ3bjhERlRERU5heF9ocmdnbjBIMDc0X2N4ZUNTM2NZaFZfM29YVnI0OGllcXRleUxSOVdubjY2Y3Fra290MjA?oc=5",
+      "source": "SheFinds",
+      "ago": "4 Std.",
+      "group": "Markt & Kongresse",
+      "summary": ""
+    },
+    {
+      "title": "ESTA Rejected at $71.96 Resistance, $59.73 Support Next",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNENaUlVPVkdDY1NtZldGMk8xT25SUVZ1TzZHQU5EOGh2dFJkWlZBcTVrajFCZ1QwQWNldjNNeFNnX2l5YzAxWno3UzVRRzlxdU9HLUxMVXFYNGlfWnpXU0hpNEQtRURCUE1lcFFTS1h0UV9VX0sxazh0WDMwUXFQY1VoMmJUZDJrakZNVDhMQVdtbWVLZmJvRW9SSlEwSjZRZldwNl9oZ3JKV3hxYlRVMnd3Z2kwQVhUV1JsekN2RGxiM2cx?oc=5",
+      "source": "Stock Traders Daily",
+      "ago": "8 Std.",
+      "group": "Motiva / Establishment Labs",
+      "summary": ""
+    },
+    {
+      "title": "Mahama cuts sod for new 100,000-Passenger Wa Regional Airport",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd2JnY0lkeTQ5bFlzbFhXSzV3dEpRWFplUldMNEktTnRVdDlSSFdlOEtrZTdvMHR5RkZqeTdTNkY4dUY4S3R4SkQ2MkQ2Yk0yem5SZHdIU0NMUWpJZGxNSXFHM21xY2ppbHc1LXJIRWdwVl8zeGxpd1BVSlpwbjRoa3IyOEk0VFZRYldFYWRWYXlFWDA?oc=5",
+      "source": "MyJoyOnline",
+      "ago": "10 Std.",
+      "group": "Fett & Liposuktion",
+      "summary": ""
+    },
+    {
+      "title": "NASDAQ Composite Index-Papier Integra LifeSciences-Aktie: So viel Verlust hätte ein Investment in Integra LifeSciences von vor 5 Jahren bedeutet",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOVzRQcEJhdmpNRkxvM3lSbXNJVXJHSHhpZXF0ZkNWRjVsUDNNTTZTS1pJTXU3QVJDbHVNdFBGQ29ldWdOY2EtVmJtSUppNElIS2xRVE9LSFZLRnRTR2hEVmhrRldVS2czOFdwc1hUbEFlU2wtSF9xUWpmNzFNS01KWWl1aFJ6QmRDTEU0NTRITUZrWEZMQk51c29fTW1UTGRHTWVrTDFNdWVGR1dSdjhyeVM2U0tidExxRDdZSGxsWlZGcG1veFZwVWNEMmxvbDNHQ0NhbGh6cWVuYThMdTU0NEhYbXIwUHotWURaTGxSUkFval9zT1VXZGJ4UmpIZkZlSmY4cUdqLXNrWUgtcF9NbDI0TE9xbkRwMV9XVGlUVG01bFZq?oc=5",
+      "source": "finanzen.ch",
+      "ago": "10 Std.",
+      "group": "Integra / Lipoelastic / Absorbest",
+      "summary": ""
+    },
+    {
+      "title": "IMCAS World 2027: Advancing Clinical Dermatology Innovation",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObUtreW8zem1fT0JhN2VWY2NiZWZ0ODg3YnBQYW5UQjQ2cFk1YzlyV29wVWJmbEw5OXUxWUlwNHBOdUNjTUNMUklsOXN6a0V0Tmh2Xy05ZkFGR0tPdWJBT0k2a0RoZFF2RjJnd2tDSTAzSEsyeFFudHcwU1hQbmc3SzRaWHBydC1wOUJ4bGczTDlNLTBSdXpaWE9JVy1yQmxLSTBBdmRR?oc=5",
+      "source": "EMJ",
+      "ago": "12 Std.",
+      "group": "Markt & Kongresse",
+      "summary": ""
+    },
+    {
       "title": "Aesthetic Injections — Loreal Expands Beyond Cosmetics as Demand Surges",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wTm1KcU1zajJBeVZNS25XczZacHI1Z1U2dDJxakl4d2twWEhFdkJNNXpTcFRESlN3R1VpNEhqZ2Fqa0ZKVXNOTGduM2h0X00wZVRlbDZJVHZPN2llVUhGRDVNUzlGMFdOQWVnMTNLMA?oc=5",
       "source": "The Korea Daily",
-      "ago": "9 Std.",
+      "ago": "1 Tag",
       "group": "Galderma Aesthetik",
       "summary": ""
     },
@@ -55,23 +103,23 @@
       "title": "L'Oréal setzt im grossen Stil auf Schönheitsspritzen: Folgt nun der Ausbau der Galderma-Beteiligung?",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdnR4bUhYOHV5aEF5cjBLeHMxQWNIeVFDdElDeUpJV1Z5Y0piRXlOOXRlZkVrY1ZiNFRaWHRXV2syYy11WWhUQ1NXMjZNeXF4SV9RY2ZxTUdpcll5UTgtUTlOa0VNUlpyYkN2WG5US2NmeUdUaUFzODdOc3FUazRvSVR0c2RndkozMlljSU9KSC1uQW56TVQxWi1TSmpvTnRRZWVEeklnM25nbDVvUnpZX2lLZ1E1cXBETlVBZXplaDhVa3VUU040b0pRVmRsRTlXLWN6Yg?oc=5",
       "source": "Cash",
-      "ago": "14 Std.",
+      "ago": "1 Tag",
       "group": "Galderma Aesthetik",
       "summary": ""
     },
     {
-      "title": "Establishment Labs Holdings (ESTA) Jumps 4.5%, GF Score 76/100",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdWJIMFhLSUxrMkJiSmtMVE9VTVVkbE1GdG9IdDFTdHRFRnJqUTczZnI1alJneW5sWjRDb1N2d0FjNUxpNjZIZk0wTmF2N2RjWEtMR2VvUEZIb3RWMG9VdlNQckViWFBlTjNLT2JoaDZXWENuNXZ0QUFOQnRuQTdib1pLUzFWWmZkeTJzXzI2TWsyOGVZQk0tWXZnWQ?oc=5",
-      "source": "GuruFocus",
+      "title": "InMode Ltd. (INMD) options chain",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSm5Ka0ZyV3lsdndoQXpwalBUZHVWYUw5MzhqV1pnWTNqN1dRSlZrZ3dOVXA4LWJ1V1hRODRYd3NSY0F1c0tRT0JpMTNhRXExNXhyZWJPQUZPZ2FFbEw0REJMZWlyMG5rM1RFdVN2UUdJbW9xUkVTcGYyVXpYbzZrUkRBOFdxTkREMV9mM19GUmdzdw?oc=5",
+      "source": "Yahoo Finance Australia",
       "ago": "1 Tag",
-      "group": "Motiva / Establishment Labs",
+      "group": "Wettbewerb Aesthetik",
       "summary": ""
     },
     {
       "title": "Analysts Offer Insights on Healthcare Companies: Ceribell, Inc. (CBLL) and AN2 Therapeutics, Inc. (ANTX)",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNaV9kaUEzUjZXRjZuWTFaMjNLYnNJdFdFenNRS0xUX21JMTRpQ1BIaUxoVldQRmIzb0UxQlpTZXdSWFRvcVp6b2lUdzFPcngtVUpvUEVubmFRdHQtZ3ByMl90cmZyX2JuNmthTkhhbVN2MTNILWJhdWk3Mzl3bDJZQkZSaG9ueG5RUVpBdVRPV2VuZ2ZBMWdhU2JUeUdVbVhWVl9xZ0xXWndZN2ZPclFFM3RVVWpRa0lVTnNSSVlUWlh4QVFRSGlQbGR2TVowZ1JjQkxtVENGcTFHMTcwaFN5UjVfSmk4SC1PWkJXVTgxUmQ1M3FrYmJ6bUVIVXMzbGR4RzQ1TGd5UQ?oc=5",
       "source": "The Globe and Mail",
-      "ago": "2 Tage",
+      "ago": "3 Tage",
       "group": "Motiva / Establishment Labs",
       "summary": ""
     },
@@ -79,7 +127,7 @@
       "title": "Vanderfelt Reports Zero Apyx Medical Shares in Amendment 7",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGx3LUJjcUMyUWRodWRPdXVtNjJHTDN2eUV2VUNaX0lkWDdhbmlvUW5LOXp4R1lHVUdaWF9SZFBUSzdZR0VTQjc0cWZ2NHYzbUFEUlVnU0tFd1NYbmNyZkp6MFpZbDNhbnpVem9uNU1aVzVpZ1hpcDAxXzZpcURlb2QzOWZJTmhEMU16aW1FT0thVmJOUHN6RXFJSkhZdw?oc=5",
       "source": "kalkine.com",
-      "ago": "2 Tage",
+      "ago": "3 Tage",
       "group": "Apyx / Renuvion / AYON",
       "summary": ""
     },
@@ -87,7 +135,7 @@
       "title": "Vanderfelt Reports 0 Shares of Apyx Medical Common Stock",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNWpwMmNzQ1ZlLUZabVpNcnJRYnZxa0hEQkNOS1M4aHhESEprM3J3SVdwODFUaXlILU1UUnl1U3RqVmloYVFmUFZrSHBzX2RWVEtXOXFFVmJfOHBFVk44Q2FRbWRnZFAwZTROaW1IUDd4cjRWd05JYmk2Q2ZNZTB1SS1IRVJMSkpwVzhITXFmRDhSNTFSWjU5c1F2RUNJM0YzYzlZcmZvYWFXOGVSWThNQTFYSzZGenRzRktrc1k0dGd1aHpsZmowXzB3VQ?oc=5",
       "source": "StockTitan",
-      "ago": "2 Tage",
+      "ago": "3 Tage",
       "group": "Apyx / Renuvion / AYON",
       "summary": ""
     },
@@ -95,7 +143,7 @@
       "title": "Vanderfelt Reports 8.4% Stake in Apyx Medical | APYX SEC Filing",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNHNFSU40RTZKbzR3NENROWlHX1A0X3VPcnRySjlONHNvd2p5UnpxNU5LWnMwOEFwZUJSUlJMUW1majUzYXZlWVFRLUNtVFIxNm8tRENETEtadGdCVkE4ejlKcnBiZG9vQVlxeThwbmRZYm9RU294OFVQUmFQX1BlRU1ZNXZEOHNya21TZmIzeTRCVUU3a2tDZEM1Ui10Y3hFUzh1NUhoTUVCSjNCWGlwb3NkckJPUllYRTJJMTcwVlplVjZWUUgxRDU5WQ?oc=5",
       "source": "StockTitan",
-      "ago": "2 Tage",
+      "ago": "3 Tage",
       "group": "Apyx / Renuvion / AYON",
       "summary": ""
     },
@@ -103,31 +151,15 @@
       "title": "William Weeks Vanderfelt Reports 9.0% Stake in Apyx Medical",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV2pmUGlBN1Jjb29wVzJWakhYZVlJaDhyZklDR2FmREZlbEJuTXgxRUFvM0NfN1RCZXduYjMtTEV2SmZTek5XOUtoT3RKOEZ0aVFaT2ZWVFVUNUZpN0hBVDVuU1FPZXpkdTVQcXpCS25BeEZYZzRTekN0VE9XTlg0cEhSRG94TWFwU1Y1UnBGMXFiNnFjcjN2ZnN0Y2h3X19WcDA3VkZWREg2VE5qS0VEQ0E4UG96a3hCaDlNZk84MTduZlNxV1dBWC1sRQ?oc=5",
       "source": "StockTitan",
-      "ago": "2 Tage",
+      "ago": "3 Tage",
       "group": "Apyx / Renuvion / AYON",
-      "summary": ""
-    },
-    {
-      "title": "5 famous stars who suffered horrifying breast implant complications",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVFU1WDJFMFRmQlZzaDliakxFd09yYWVpWEg4aFlpaFdvUjdSbHdTQUZKMFFEby11RkpmNEdwVW9NMUZxTHVJX1gzMXlvTkw5Ylc5aWZJMkRObVBvRV96SUtRU2FXWlNMZkpkUmxQVEUzV2Y3M21mRmdfa0QyOG9URWJDWjBYbFYySUdQMWV5OUl6LVFFTEd0TGVuYURlNXRRT3JqcGttYUJSRkJyN25lVGh6b2xBVjFn?oc=5",
-      "source": "HELLO!",
-      "ago": "2 Tage",
-      "group": "Markt & Kongresse",
-      "summary": ""
-    },
-    {
-      "title": "Mehr Wohnraum durch Aufstockung in Hirslanden",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU0FKRC1KbWx0a29rV0xROWRqWXgwcDNqX2hNNWlrcy1WQW1vOHRwSTdxNENuamNfZWwtWlBtVE5Ua3FjdmNZUUM4VGZXM2ZQU19WdmkxTHYzVmVNQWRad0JQdzJBVlRCWERmVmptRWFza2ZhQUoxMWpqeGNRYnpLM25SN1FqN1pwWVE?oc=5",
-      "source": "Zürich24",
-      "ago": "2 Tage",
-      "group": "Kliniken Schweiz",
       "summary": ""
     },
     {
       "title": "VietJet settles lessor dispute, clearing way for Airbus, Boeing deliveries, sources say",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42Q3R4VjRKY3Y5TldRQ2hWcDAtakhoRDhsU0VUZmhHM05vQ0s4VVROQ0hYdzNGeVdfRm4zeWtXVUZ6MFcwZkIyVTZPbkpLeU5xUENydW0yaW1lbllnajJkM3RGX3Jad0pjTXBMSTFXU1M4SGta?oc=5",
       "source": "Tacoma News Tribune",
-      "ago": "2 Tage",
+      "ago": "3 Tage",
       "group": "Fett & Liposuktion",
       "summary": ""
     },
@@ -135,31 +167,15 @@
       "title": "Sehverlust nach Abnehmspritze: Swissmedic kennt 12 Verdachtsfälle und plant keine weiteren Massnahmen",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObDMzaDVURjFRdFlIcW1xT05HMF9iTzhFUjlrWVY0TXZiSU5SeGo3REJta3hBZE5rZWt1bGZEVFQzeTRHQkJNNmUySVY0RDVxYWFtVUxCSE9kemp3Qjd5bzRFcXlwOGloZ2NQcnZPeVpSdmhEMDR2Wm44NXVTblZrLW45b0FxOXY4cEZBNHNoQTVsTFp3TF9BdGNKcXBpWWctbmI0c3Rwa281a29uYW1HNmZWMklBaDBwWGc?oc=5",
       "source": "20 Minuten",
-      "ago": "2 Tage",
-      "group": "Regulatorik Schweiz",
-      "summary": ""
-    },
-    {
-      "title": "InMode Ltd (154.HM) cash flow",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JZEFfcDZpOFpUTXY5QW9ibFRYZHZ6N29YTWxZdVRtTWc0VEJpbV9NQVZmb3Z6dFJSNFFKaUtqdXkwSGw1eFJCYVpWTkFneVdFY3J3WktQYzEwdEZoRDN3djVB?oc=5",
-      "source": "Yahoo Finance UK",
       "ago": "3 Tage",
-      "group": "Wettbewerb Aesthetik",
+      "group": "Regulatorik Schweiz",
       "summary": ""
     },
     {
       "title": "Establishment Labs Holdings (ESTA)'s True Worth: A Complete Analysis of Its Market Value",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOS1ibFgzWm9IZnZRVjJBOThjRFdtN1FycjJ6UE8wdFM4ZmtYbjNIbmRpODkwU0tlSC0wSlJiTVNIMWNPUDVRTWk3VkI1RzRGTE9pM2plQnJwX1pfMFExY2dkb3lRMTlYSWVlemFsWlppWFcySWFobWVlWncyTURCN05xdmZaUWl0ZU9zSHl4YUN2NVpmd293em9NbTh1SUp6X1lpbW5fLTMtNTRZYnRianZ1QlNtU2l4cktURlc1eEI?oc=5",
       "source": "GuruFocus",
-      "ago": "3 Tage",
-      "group": "Motiva / Establishment Labs",
-      "summary": ""
-    },
-    {
-      "title": "Why Are Establishment Labs (NASDAQ:ESTA) Shares Sliding 3.79% Even After a Higher 2026 Revenue Forecast?",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxON001akcwRF9DQXZDdVpiYWhQdXQxRUtySEdPZVZYcmozV2FpSWxZZXpyc2xnREt1eGUzOUVieFRZU3Q0RDVRNV9XSjBwdGNOX3Y3MGtiTVZLVG85d1EycENkY2VreFRVYkFyaVNmT3ZFQUgxSGNvUWF0Z2c1TW9xeGtDdTlRMTRUMEV4dTR4akE2Ti1nSGZoalBIUXJkVXR5eFdmeDV4VlR5UDhXcTFqZ1FEWVhkWGxiX1JyRkdKM2REeFpjRk1PQkFUYzBLUQ?oc=5",
-      "source": "kalkine.ca",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Motiva / Establishment Labs",
       "summary": ""
     },
@@ -167,7 +183,7 @@
       "title": "Banobagi Dermatology's Dr. Jae-Yong Ban Presents Korean Thermage FLX Consensus at KOREADERMA 2026",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMXg5TnhFc2t1Y3JBR3U5aTl3RE4tRjNqSjJoY2ZrMEI3bjR6bXBRaTFRTHNqcERDR3dhRUtKTXJMTlVYcmYxeUt3Y0hyTEJ3S25mZ29WR19HMF9xRC1OQXRUSmk4RG5jcmRWSW8yOWdjekNDRHFqdGVpRFpXd3JtejdKcFVzY2d2SnJVOHVpcUNQS19tNXlaSnhrZ2dZWjRjeDl2N24zR2pKcnZDOWQ2bThydmpIWUZTR3VxZ3VwRkQ2YmtKaS02aVA4WHowWHVJSXlyMTR4WXNRdHFKMmc?oc=5",
       "source": "Detroit Free Press",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Skincare & Geraete",
       "summary": ""
     },
@@ -175,7 +191,7 @@
       "title": "Gefährliche Verwechslung: Vitaminpackung enthält Blutdrucksenker – Swissmedic warnt",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUZObVFaNElhU1l4V0liMDRJWWljX3lmd3BHWXpld3lmUFBMMFF4c3QwTWhxVy1TdExNXzFQR0hFMzlhRGhSTUN2YmM3Y1ExSTRkVWN0NHNlUFFndzRxRzhLeGRjZkJFZ2lueWpRNTN1UEFTemZ0dVptTlNHTGRhY3BVS3RBLUhlM09wRXJqVzNBai1HVDBJdzlrMldfYmZ0MkdPQnlCQ1NBaUJ0a1lpaU9zbURlUVVmRk0zbkV0MWpOck5oNXJMTg?oc=5",
       "source": "Südostschweiz",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Regulatorik Schweiz",
       "summary": ""
     },
@@ -183,24 +199,8 @@
       "title": "Solta Medical Korea sponsors KOREA DERMA 2026 — NBNTV Global",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ub2RhQlJWUXgxMnpmV1pXd3c0SlBOa3E2RE94a0ZYNnF0YkxOR21mRTRRb3RwbG9pWm52TkVueHBqcDJJQk9xNkhudnJXMkRuaUhSejlNV3dLdWdyU1lNb3ljMVdwM1JibnE4YlpPWQ?oc=5",
       "source": "내외경제TV",
-      "ago": "3 Tage",
+      "ago": "5 Tage",
       "group": "Skincare & Geraete",
-      "summary": ""
-    },
-    {
-      "title": "Healthcare & Life Sciences Private Equity Deal Tracker: Solta Medical Secures $40 Million Financing From Capital Royalty Partners",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNbDZ2NHZOTF9lVDgtMXY0N0JXRkY0OTB2MDVZTU50WDFpSHpLaGhidldncy0yZm5hYjQ2bUNNd1RTd0Q0aG1IbjhNd1N5Q0JOUlhUVktjVndPZzdRZE43Y2dEMDZSbXJkeDE0QkFCemFhYWFkUUNqcEo3VlhrZzVKQnd4bGZ5azNFOHFPUmhYakxxcUM2VGNrd2pucFhOX1FtR3ZCN2ZKMkZpenNnVTJJTG5fT01PT0hVcmtXVF9leEhxUzFYWEpHS0Vxb2d2d0ZsYV9BZVlxNGpWa21IamU4czNwT3NMVGE3bW5EX1hMVHhvekViUTRyX2kzSHE1aDhUQnBMYl9mMDdBdmJJcjRyWVhGT0V6cS13VkxIU3gwNTdudXZHaHBz?oc=5",
-      "source": "Legal 500",
-      "ago": "4 Tage",
-      "group": "Skincare & Geraete",
-      "summary": ""
-    },
-    {
-      "title": "Swissmedic warnt: Rückruf von Benerva 300 mg wegen Verwechslung",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZVd4RTBjWkZnd3VERm9IcGpjMzFCZ3BibURtZVIzVGlacU11Sm1ua3hmZHdwSEhyS0x3VUtXeUwxbjBvejQwRXZrOXI2cDFRZXo2VjBZRkp3MEZBMEpPRnRkcjFOMlF4NHlZUHhLQllrQnZKMmdtQXQtQURJSFBRTURya1RkaUhXT3phLQ?oc=5",
-      "source": "imTicker",
-      "ago": "4 Tage",
-      "group": "Regulatorik Schweiz",
       "summary": ""
     }
   ]
