@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T00:57:25.645928Z",
+  "generated": "2026-12-28T01:24:26.777542Z",
   "forex": {
     "eur_chf": {
       "rate": 0.9249,
@@ -13,8 +13,8 @@
     }
   },
   "bitcoin": {
-    "price": 49283,
-    "changePct": -1.2782027086492915
+    "price": 49085,
+    "changePct": -0.39960082630571936
   },
   "stocks": [
     {
@@ -47,7 +47,7 @@
       "title": "'Our daughter was diagnosed with cancer — a year later she was gone’",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaVFST0RtQUVCaTZkVXhzN1lCM210blNBalo2VWxhaEp3Q0dsMlpMR0M0UFBnajNSc0FSUTJZX0RFRHlZMHVZcEE0UVB5SUFjZ0wxcHkyMXdiNlljUzFMSkdXTnBmSnNTUDdOZEdLenNfd3FyTXRKVkN2ZDdNNGRNWE9wOHFjZ9IBiwFBVV95cUxPbDJReGNxREp3RDNSX3E3bEhSc2lhMlBoVU1nTTk2NkVGYTdWZEw4WEFOMm9aME9CTl9zdXRraVl6M0g4c3NUOEF0a2JkVGRKbDh0Y1d2RUV4YzlmTFVZWHA5TXZCb3g5NUdMMGxMcDRXS3c3WDFjTUZ2R2lUXzlEU1R0RlZWdDljZWJn?oc=5",
       "source": "The Mirror",
-      "ago": "17 Std.",
+      "ago": "1 Tag",
       "group": "Markt & Kongresse",
       "summary": ""
     },
@@ -55,7 +55,7 @@
       "title": "Irish Influencer Reciel Xarson Reveals Wearing Two T-shirts and Bra After Botched Breast Implant Surgery in Turkey",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdzI5ZG1iMkJhTVEzVzBJSkxPYU1WOURtc1ZEd25VaDBHdncyZV9Cc3dJNlhSWDdrQWgwaVBIY0xYSXhsZS1fMWlfazlBeHhhejhUUWh3MzM3N3Y2MDZjT29kNmEtLUtQOTVBMjFOT0dGaS0zMllzcklxTHdKQ2FDVW12QklYeFp1dlBFUTZEcTZwY0JtZE4yMjJyRmdwdE45?oc=5",
       "source": "Head Topics",
-      "ago": "1 Tag",
+      "ago": "2 Tage",
       "group": "Markt & Kongresse",
       "summary": ""
     },
@@ -63,7 +63,7 @@
       "title": "Apyx Medical Corporation (APYX) Stock Chart",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqSTdyRC1MNEdLR0F2MWQ0N3VXV09Ga25Da2FYSWhTQ1c5QVFVOTZQNDVQTHpPLUdfYmtKNnVJa3JXR2ZNV0tvZkJKVU5NWjdV?oc=5",
       "source": "StockTitan",
-      "ago": "2 Tage",
+      "ago": "3 Tage",
       "group": "Apyx / Renuvion / AYON",
       "summary": ""
     },
@@ -71,7 +71,7 @@
       "title": "FORMED ist Partner der VSAPS 2026 Konferenz.",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZZUFKSGVybXRvNTY0OGxPRDRLam1PNjNJZ18zSWtsTjN2cFNTLXA4SjRYQTZ2WUpJcUlLa2p1TDVZSzhILUVHal84YjZZUmVvTXM4MzNvM2NuRzUzMFBOVmFGSlkyUTYtY3d4THJCQUxqRHR6dkE?oc=5",
       "source": "Vietnam.vn",
-      "ago": "2 Tage",
+      "ago": "3 Tage",
       "group": "Branche Schweiz",
       "summary": ""
     },
@@ -79,7 +79,7 @@
       "title": "Integra Lifesciences Holdings (IART) Jumps 3.7%, GF Score 76/100",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNG5mSEt4Uk9GTkQ3RVFHdktPYXRoZ0RQMjQ1MkhuczJsWS1yVGFZQTNJVVVGdHYxNDctenNmMjVjZlczeDN0WFNCZTdwU1VHdnJyZnZhY21BeERBb2hELU5NTVNpdDRLQUhoLTNXNGp3Z0JNanM2em1ucUZIR3ZXS0xCZ0VaaGlabmc3djFxN0E3YmY3Q21pVjRGcDFIZw?oc=5",
       "source": "GuruFocus",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     },
@@ -87,7 +87,7 @@
       "title": "Beauty Updates: Sacheu Launches Lip Maxxer Oil Stain & More",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbkN2ZVR0QjR0Sm1CYTZXdkRqSmZ4QzJvQWlrNUdSYXFRZUFhYjlnelZ2QnZwOVNLenBxR1ZlQmh4ZzRSTjU0MWwzSm54YWpXMXpHdHFsOVd0dVlzVTZ0bU91NzFVMkdYX040TkNTcDZ2RXR2XzBXam5xMmtULTE1Nw?oc=5",
       "source": "BeautyNewsDaily",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Galderma Aesthetik",
       "summary": ""
     },
@@ -95,7 +95,7 @@
       "title": "#RHOP Surgical Sorcery: Gizelle Bryant Comes Clean About Tasteful Touch-Ups Amid Facelift Speculation--'One Or Two'",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYd2h3YVBwNlhKZ3hQYzgtWE5GVDhXS2xnN1VBb0Z0aGxnUEFheVNMZ0ZTTWxWbi02Rk96YXFiVF8tOXhnZVRFbWlTNmNRT3NJV1dvNEQ4S0kyNlY4UU51SkExeXVSNE1ySXVlZ0Rzck5wdDlvR1N3?oc=5",
       "source": "Bossip",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Apyx / Renuvion / AYON",
       "summary": ""
     },
@@ -103,7 +103,7 @@
       "title": "La Mer bets on clinical anti-aging, can Estée Lauder return to growth relying on high-end skincare? | Frontline",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBya0lTOTVUYVRsQk5IZUZrYlYyOEFXeFdQUVpuWE1qbDZwclhCdF9PMkFnMHd1N3BhaVAtSzk1NldRNUxDOEI1czdyVm1Pb01Ub1Jj?oc=5",
       "source": "36Kr",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Skincare & Geraete",
       "summary": ""
     },
@@ -111,7 +111,7 @@
       "title": "Horror-Operation: Influencer bekam angeblich weibliche Brustimplantate statt männliche",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWklwbUlaRk85RXNudmlmWkhKQkU3bXdJbzdXYmxIVDZHNDU0OUxjdXBvalo4OVpXZURhOEVOTV9IVGFTRlZlNmZGYlp4cEtYc2xCNFdfeThWMFVqQVZUNWFvaTVxeHB3eGNDNE9jWFlqZ24xc1pxUW9qVDVtSGRSWk8zMjhBYjlzdUFqMk5INllWZ2g4dzZRSzl6elp5SnZIVTk4aXdudm4xUQ?oc=5",
       "source": "fnp.de",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Branche Schweiz",
       "summary": ""
     },
@@ -119,7 +119,7 @@
       "title": "Jet Zero beantragt Musterzulassung für Nurflügler Z4",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM3k3SUpRcDBGMGFzWXZYejJuS1BicXlBQ1R2cTl4aUNNNUF1RVh6SS1OMzNiYkxJand5cE5Dejg5UXFhR3VaTVhWeGd1Z0M1aDVQWklodVRwemJrOWx4YnViWE1Ja2hzT3VHcEVaaC1WTVlFQVYzVGtQVTBsSG9BOF9tRmNSZWxuSVBzM0hnR294alpyM3ZIZnFHOW5XeG5G?oc=5",
       "source": "aeroTELEGRAPH",
-      "ago": "3 Tage",
+      "ago": "4 Tage",
       "group": "Fett & Liposuktion",
       "summary": ""
     },
@@ -127,7 +127,7 @@
       "title": "Integra LifeSciences Holdings Corporation Market Cap – NASDAQ:IART",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44MlR0Zk9MNTh1U2tzdXlqRmljeWRyVmVFQmo1VzhwRU1vbWtIM1ExcFlrNkdBX2VJVmxyUHVXVDdxdGZWclhtWEdvb0RZRmN1RG5UQkp0amlSN19lU0FObU45enJxTk5WeFJkOERLNVFuRTQ4c3BGa2JR?oc=5",
       "source": "TradingView",
-      "ago": "4 Tage",
+      "ago": "5 Tage",
       "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     },
@@ -135,7 +135,7 @@
       "title": "Establishment Labs Holdings Inc. Market Cap – NASDAQ:ESTA",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXQjRpUnU5enZmTGsxY2FzYV9pV1JrQVZzeVFpb1ltNnFBQjBkUXMtSUVtLTdSWEpKRnhlUjRVWGExOEF0WHh6RWJzY0RFYWQwUnFGN2dSTFJWZkVwUDhtNFRKV1ZkTWNQT0lPcy1rZUFwTU5mdXpWdG5R?oc=5",
       "source": "TradingView",
-      "ago": "4 Tage",
+      "ago": "5 Tage",
       "group": "Motiva / Establishment Labs",
       "summary": ""
     },
@@ -143,7 +143,7 @@
       "title": "Apyx Medical Corporation Market Cap – NASDAQ:APYX",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmSnN1WDM1Q0M0VzBjLVNDcWQwTEMzQ0FlUGtaTDREOHBGcmZGcDZ4OVhWTzdrdUJhNnNudmE1N1dINHR4dFRGdk5ILW9xSGEyNG5nTUZYOHJfS2RnNmI3REhmRDZjUzAyclZDWnp2RGEyTFI3c0V0RFR3?oc=5",
       "source": "TradingView",
-      "ago": "4 Tage",
+      "ago": "5 Tage",
       "group": "Apyx / Renuvion / AYON",
       "summary": ""
     },
@@ -151,7 +151,7 @@
       "title": "OBOCY Stock Price and Chart — OTC:OBOCY",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QU09rTHU4dUdyQjQxaURLQzhuQVA1akpsdnNNVTVVbmxhOG84TTZqenNmZ0ExUm1SSnVxaTJGR3FZRncza0RlM01RcUp5aUNyMUxHNHk0LTlPYzRFVldWaG9JN2Y4M1h0bTNPeGJCMks4TFR2RGc?oc=5",
       "source": "TradingView",
-      "ago": "4 Tage",
+      "ago": "5 Tage",
       "group": "Motiva / Establishment Labs",
       "summary": ""
     },
@@ -159,7 +159,7 @@
       "title": "Establishment Labs Holdings (ESTA) Jumps 4.5%, GF Score 76/100",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbXRQbVJYNWFtM0FpZjVpaHA2V09nWHlBZ1pWM1ppaDFQbVlHZXFVa0NBMUJyT2ZZVmpuWW9BME1zX19GdzlXRm42T2R6ZkxRa0JuVVp6TWhkeW5SZEM5SVJocktDTUhGcU90MXJ5a1kyX0pwX2VBWFVBWXZqRmVKUnVQSkpkR0FWektOMHN1TGtRUjZWSnd2d294RQ?oc=5",
       "source": "GuruFocus",
-      "ago": "4 Tage",
+      "ago": "6 Tage",
       "group": "Motiva / Establishment Labs",
       "summary": ""
     },
@@ -167,7 +167,7 @@
       "title": "ESTA Rejected at $71.96 Resistance, $59.73 Support Next",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNENaUlVPVkdDY1NtZldGMk8xT25SUVZ1TzZHQU5EOGh2dFJkWlZBcTVrajFCZ1QwQWNldjNNeFNnX2l5YzAxWno3UzVRRzlxdU9HLUxMVXFYNGlfWnpXU0hpNEQtRURCUE1lcFFTS1h0UV9VX0sxazh0WDMwUXFQY1VoMmJUZDJrakZNVDhMQVdtbWVLZmJvRW9SSlEwSjZRZldwNl9oZ3JKV3hxYlRVMnd3Z2kwQVhUV1JsekN2RGxiM2cx?oc=5",
       "source": "Stock Traders Daily",
-      "ago": "5 Tage",
+      "ago": "6 Tage",
       "group": "Motiva / Establishment Labs",
       "summary": ""
     },
@@ -175,7 +175,7 @@
       "title": "Mahama cuts sod for new 100,000-Passenger Wa Regional Airport",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd2JnY0lkeTQ5bFlzbFhXSzV3dEpRWFplUldMNEktTnRVdDlSSFdlOEtrZTdvMHR5RkZqeTdTNkY4dUY4S3R4SkQ2MkQ2Yk0yem5SZHdIU0NMUWpJZGxNSXFHM21xY2ppbHc1LXJIRWdwVl8zeGxpd1BVSlpwbjRoa3IyOEk0VFZRYldFYWRWYXlFWDA?oc=5",
       "source": "MyJoyOnline",
-      "ago": "5 Tage",
+      "ago": "6 Tage",
       "group": "Fett & Liposuktion",
       "summary": ""
     },
@@ -183,7 +183,7 @@
       "title": "NASDAQ Composite Index-Papier Integra LifeSciences-Aktie: So viel Verlust hätte ein Investment in Integra LifeSciences von vor 5 Jahren bedeutet",
       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOVzRQcEJhdmpNRkxvM3lSbXNJVXJHSHhpZXF0ZkNWRjVsUDNNTTZTS1pJTXU3QVJDbHVNdFBGQ29ldWdOY2EtVmJtSUppNElIS2xRVE9LSFZLRnRTR2hEVmhrRldVS2czOFdwc1hUbEFlU2wtSF9xUWpmNzFNS01KWWl1aFJ6QmRDTEU0NTRITUZrWEZMQk51c29fTW1UTGRHTWVrTDFNdWVGR1dSdjhyeVM2U0tidExxRDdZSGxsWlZGcG1veFZwVWNEMmxvbDNHQ0NhbGh6cWVuYThMdTU0NEhYbXIwUHotWURaTGxSUkFval9zT1VXZGJ4UmpIZkZlSmY4cUdqLXNrWUgtcF9NbDI0TE9xbkRwMV9XVGlUVG01bFZq?oc=5",
       "source": "finanzen.ch",
-      "ago": "5 Tage",
+      "ago": "6 Tage",
       "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     },
@@ -191,7 +191,7 @@
       "title": "NASDAQ Composite Index-Wert Integra LifeSciences-Aktie: So viel Verlust hätte ein Integra LifeSciences-Investment von vor 5 Jahren eingebracht",
       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNeG5jYXlDNFNPaWlmdkV2ZkprY213ZHhrZUNVYVczVzVydmpQbGF4T1UzQ2dVVl9wUkh2bkROM1h0QWxxQ0VXM1ljVThPRzlYa01ONy1JQ1J3X2ZZSGt1YkxCdTR5aHIzNGtXQlR4dGh5d1NjTGd2RzlzX0dVZDl3R1JTVW1jaUg2U0doMVdDdVgyNEQtZWc1NHhSUWh2R2xxN0h3TkQxbk9zeURvZkN6eTNYRmFRUmdvdktERU1xZzdaLU9TVFhqTjdIc3NHNFMyYWlEaUJubXozQ1V1U1B3Z1FMVmtobVN4Q2JHOWdjSFRvemVDNm1xRzZKNXZaV0RoUVdBOGFUcjR1bzBoUmQ0OENaYU1nR3RqNGdGRDlR?oc=5",
       "source": "Finanzen.net",
-      "ago": "5 Tage",
+      "ago": "6 Tage",
       "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     },
@@ -199,7 +199,7 @@
       "title": "Vanderfelt Reports Zero Apyx Medical Shares in Amendment 7",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGx3LUJjcUMyUWRodWRPdXVtNjJHTDN2eUV2VUNaX0lkWDdhbmlvUW5LOXp4R1lHVUdaWF9SZFBUSzdZR0VTQjc0cWZ2NHYzbUFEUlVnU0tFd1NYbmNyZkp6MFpZbDNhbnpVem9uNU1aVzVpZ1hpcDAxXzZpcURlb2QzOWZJTmhEMU16aW1FT0thVmJOUHN6RXFJSkhZdw?oc=5",
       "source": "kalkine.com",
-      "ago": "8 Tage",
+      "ago": "9 Tage",
       "group": "Apyx / Renuvion / AYON",
       "summary": ""
     }
