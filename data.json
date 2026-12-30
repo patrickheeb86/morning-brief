@@ -1,93 +1,157 @@
 {
-  "generated": "2026-12-29T03:48:14.226673Z",
+  "generated": "2026-12-30T01:59:30.235189Z",
   "forex": {
     "eur_chf": {
-      "rate": 0.9237,
-      "change": -0.0012000000000000899,
-      "changePct": -0.12974375608174826
+      "rate": 0.9242,
+      "change": 0.000500000000000056,
+      "changePct": 0.05413012882971267
     },
     "usd_chf": {
-      "rate": 0.8651306546782803,
-      "change": 0.0003340207371862469,
-      "changePct": 0.03862419487735875
+      "rate": 0.8668167323203901,
+      "change": 0.0016860776421098178,
+      "changePct": 0.19489283300645802
     }
   },
   "bitcoin": {
-    "price": 49107,
-    "changePct": 1.1350088559763245
+    "price": 48206,
+    "changePct": -1.631012844640773
   },
   "stocks": [
     {
       "ticker": "ESTA",
       "name": "Establishment Labs",
-      "price": 65.36,
-      "change": -0.43,
-      "changePct": -0.6536,
-      "asOf": "2026-12-28"
+      "price": 65.12,
+      "change": -0.24,
+      "changePct": -0.3672,
+      "asOf": "2026-12-29"
     },
     {
       "ticker": "APYX",
       "name": "Apyx Medical",
-      "price": 2.54,
-      "change": 0.02,
-      "changePct": 0.7937,
-      "asOf": "2026-12-28"
+      "price": 2.48,
+      "change": -0.06,
+      "changePct": -2.3622,
+      "asOf": "2026-12-29"
     },
     {
       "ticker": "IART",
       "name": "Integra LifeSciences",
-      "price": 13.9,
-      "change": -0.27,
-      "changePct": -1.9054,
-      "asOf": "2026-12-28"
+      "price": 13.6,
+      "change": -0.3,
+      "changePct": -2.1583,
+      "asOf": "2026-12-29"
     }
   ],
   "news": [
     {
+      "title": "The Wellness Suite by Allegheny Medical Opens January Consultations in Pittsburgh",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNajZ2S1JvcEwtZnBySGppeVhtOVJDLUFQWEN3R3A2ZU14M25VcEV3RGQ4Ynh2VlJVdU9GendITVlESDJwSzlOMF9SMnBfaTI1anloX1dzN3JJTzRINXpmZ3c5anowOS03ZndQV0RnMzNRNjRBUVRtOGFmQnA3NFBmYnFXZnVVdzQ0ZDZUMGU2MUJORDFaVWFQZ1NGc3FfLUpGQkhLNEs3ejVlNFdUS0FfMGExU3lRU3YwLUdmSXBXZFFac1FpaXJnWGVjRUZ1MDVIb29F?oc=5",
+      "source": "The Detroit News",
+      "ago": "4 Std.",
+      "group": "Markt & Kongresse",
+      "summary": ""
+    },
+    {
+      "title": "«Die Mutter sah kaum älter aus als ihre Tochter»: Autorin über Schönheitswahn",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORFQ1MWFTOHYtXzJrTzF1TWxSWnliU2d5ZXFTZk5QUG8wRjZBYnRvVVZuTDhld1dseGNEbU1wc0YwWUdBcl9aMWxYdkVKUXZfSmIwNDhiLVk4aWExeUptY0h3TjZJQnVMTjhBQjU0d1hrZVhSTFh6eEY1LTZzZnZ6STdRVDFNc1lDVXpEYmNZNGgtSGJDMEpleWlFa1Q?oc=5",
+      "source": "Tages-Anzeiger",
+      "ago": "6 Std.",
+      "group": "Branche Schweiz",
+      "summary": ""
+    },
+    {
+      "title": "FDA Clears Evolus’ Sculpt Cheek Filler",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGYU1jbWU4bUoyc002R0xRUEtrWGxqS3JXZFV4cHNQc0FkVTlNcEZIU1p0blhjWjNIWmk3VDM5MkdnbE50RTRaZ1J6SERodTlyUTlQQXBORjlPMHNsMnE4WVFzbnlLMHp2cVRBNk8ybjNXZ1MwZWFyOERn?oc=5",
+      "source": "Orange County Business Journal",
+      "ago": "8 Std.",
+      "group": "Galderma Aesthetik",
+      "summary": ""
+    },
+    {
+      "title": "Shine Plastic Surgery Highlights the AYON Body Contouring System with Renuvion in Houston",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSGFzdmxsZmIxY3ZRYUVpNUwyQUdwSkNtRzNLSGQ3a3BRajZCSnhhLVVLYkpFSkdFZXhpdTM3dFdkOXZ1aVVVR3p3TmtiNFA3M09wNlpxcVVKUWhrb1ZtS1lldmlySWd6WURuNDVzOFdmQWxkNV9Ob3pPdTlHOXkwaWk4YkVYMFlFdGFPcHV6aWJtRzJPVERfVzhYVEsxdXFiWlEwSFYzblNoT0d0LTlVbVhYYktDRjZqLWRtWV8tU3gtUzh2LUp2OFA5ZXM3N2lQZi1hM2l0UkI4S3RMSXJHQTVycWs3SEFpekIwUVgxcEFzN2FGdFI4Q2NOcE5CQnVMT2RSWWhB?oc=5",
+      "source": "Times Argus",
+      "ago": "11 Std.",
+      "group": "Apyx / Renuvion / AYON",
+      "summary": ""
+    },
+    {
+      "title": "When Will Apyx Medical Launch Its Apyx One Console in Europe?",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOWNpT1VFa0RrVTRYazhpMDlxa1dBZUJSNThSdk5hSEF6aFJpRXpkVnNfYzdNRmNlc3ZKemEtd0R2Z3NQQWt2bi1VNUJoSTJYWjNEY0tVeU1lcF9zbERBOVkyTzdheE5iSzZPRDlNUl9LcEtTQmtUVmNHRnUxanZRT1R2QTVrNnRCZER4Rk1HSldUMTBNQVhmUTNjd0RlOGhN?oc=5",
+      "source": "Kalkine",
+      "ago": "15 Std.",
+      "group": "Apyx / Renuvion / AYON",
+      "summary": ""
+    },
+    {
+      "title": "Song Hye Kyo Brings Her Philosophy of Beauty to Bangkok",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcHEydVZaRm05amJVbWFIc2IzUTFac001alF5YVFMQ0ZfZDgzUFRpYy1aTGI1RC1oQjRwLXVYM29oc3NQMXp3MnI4UjBITTg3bEMxR2dRQlljc3lSUmtyNm5fUllXZWMxSzdBYU5MNW5KUjRER1dWYUFzdjk2N3BnT25PbTB4NjF6ZzdhMUl3?oc=5",
+      "source": "Grazia Malaysia",
+      "ago": "15 Std.",
+      "group": "Wettbewerb Aesthetik",
+      "summary": ""
+    },
+    {
+      "title": "Obesity Drugs Spur Uneven Weight Loss, Opening Market for Local Fat Removal",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfeno5dXJ6M2tfOXp3ZF96ZkQtOTNSWG1fandERGdyclN5X1k2VG5VcWJhLTI2UzZJOXIybVFWbzFlcVlpb2N3c19KMA?oc=5",
+      "source": "매일경제",
+      "ago": "17 Std.",
+      "group": "Markt & Kongresse",
+      "summary": ""
+    },
+    {
+      "title": "Powered By MRP - Aesthetic Equipment Marketplace",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB5ZHFOaEpKc0V5ZHpQUEZqTjhoVHFYdzdISW15UTBaZVVheUxxTTEwRGNsckNmUG1VdGQyeDlpREdCYVRSNnhnS1Nn?oc=5",
+      "source": "yespress.io",
+      "ago": "20 Std.",
+      "group": "Skincare & Geraete",
+      "summary": ""
+    },
+    {
+      "title": "Apyx Medical (APYX) Secures CE Mark For Apyx One Console In Europe",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUkRqS3Vsdl85eF8ybkg4OXBqU21NQnNIX3NLb2U0a3daaTlnYUZ6bzV0dE43c3NiUEpkY3dQVThCMGZ3elRvX004UGdJZDhkS2ItMkdPcVZGRkhzakc0WE5Zb2RvVXJ5QnhDS0xiWi14ODdvQk8zSGJLcEhDYXJ4alNOWk5USnBDM09GdEo3b3dlME0?oc=5",
+      "source": "Nasdaq",
+      "ago": "21 Std.",
+      "group": "Apyx / Renuvion / AYON",
+      "summary": ""
+    },
+    {
       "title": "Meet the Chinese planemaker aiming to break the Airbus-Boeing duopoly",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnVGTE9DdkFYbWZNSjRSRUsxdW4yM2w0VG9zZXpNM051UzN4WFVGbk0xTTdKZ3hZcmFnLXppWGtwYVVTaEhENmJJMUNpTjY0UXp1NTRGN0IzVElHSFJaSEhaODNUdEx5cXA5dmFLNmdOeWpWUF9FSmp0NVNEb3Vka2RkTmE4a2pEOXJDamlDT2pOUmhDV3poSWpYb01wN0JVMm1oa1l6WFFnZDJ0?oc=5",
       "source": "Politico",
-      "ago": "48 Min.",
+      "ago": "22 Std.",
       "group": "Fett & Liposuktion",
       "summary": ""
     },
     {
-      "title": "Alix Earle Teases ‘Fully’ Dissolving Her Lip Filler After First Session Left Her Feeling ‘So Good’",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORlczOVQxQVl5Zi0zQmd5QngzTkxCcFlBTmRqMExWeXoyNHk1NlpYY1ZNU2R6VDZsU0lfMlV5YjU5aGVDeFZNVm5MZl9Tc1p4NXRVdDRYRmljV3BUWnVfOVAyeEhLVXRkZHZPX09WbzluMXI0RklXcVN5M0tFUkF3OWNGMmdqb0E?oc=5",
-      "source": "AOL.co.uk",
-      "ago": "9 Std.",
-      "group": "Markt & Kongresse",
+      "title": "B.A.R.E. Essentials Spa Announces Exclusive Thermage Skin Tightening Access in Windsor-Essex-Tecumseh",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQTVpIdE9aTTUxUHRQNWZjM25QcTZXSC1qUndETUEtZ2F1cklyendudy1WV0d4SzBFa1lva0l5WlVlQUdNWE1tZVBqTkQ0MXNoc3c3eEpvOHc2MGdfMUlYWTh4czF1UmJ6ejJObnV1TDNzbWg5dVNMVnI5X3AyRXBzd1V2QUxabm5uejk3eTBZQ3c4WFpMQy1GSzFkd3VlRkNxYzFPN3Y1TXd4a0tPbVdOVFg0RTQxZnZkVGFGVWhlSXVvOXNGNmctVTdERENsbU5aNGFLYnoxcTg5N2hPOWExMDZaZTRHMzFzY1BhRVBSWmVZUFFYREhSaWV3UEh0Ynh2OF9wZ05jVjFOU2tiSTItQ0ZXMXJUWlRianZZWUZ3?oc=5",
+      "source": "WBOC TV",
+      "ago": "23 Std.",
+      "group": "Skincare & Geraete",
+      "summary": ""
+    },
+    {
+      "title": "Establishment Labs Holdings Inc. Marktkapitalisierung – NASDAQ:ESTA",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1weFNXSWVWSUM3bjNqbjc4UUd3QU1hb2w3dWwxN0JENU50dVN3VFlqX3NoVExJMlZHQmp6Q3RjS3ZtaVJidnBLUF9PRkdCbHNUZDVnWWlDaDNXdlNBM1FVTmMtZGI2OVBDRFFTOHVDYnNpd0haVTZtbg?oc=5",
+      "source": "TradingView",
+      "ago": "1 Tag",
+      "group": "Motiva / Establishment Labs",
+      "summary": ""
+    },
+    {
+      "title": "NASDAQ Composite Index-Wert Integra LifeSciences-Aktie: So viel Verlust wäre bei einem Investment in Integra LifeSciences von vor 10 Jahren angefallen",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQcl8yOWJlM0JKV2V3Z2tWbGdvWHl5SXdWRlZOMlhfdVJVVlFoSDN6NlZlY1JNeUhMdHpuS2dHaFBKUURsbjRaV25sNlF5aTdWbkR6UFhQSHpDRWJnUDI3SFJXM0IteHhqQ2xmNlo5MjBEZzJDZFVVOE5vTE0wcXJ3ZWx6NTUyMVhPSTdVd2VTQkV6SGVzNkdURENjeDRuTXY3OG1hVFNLRThYY0M4TVo0XzBRR0Z1aXhqNTV0SWN1T2dyVlpKSlVycWU0UUpzZW1CSzljU0JJTEZmUlhVd21GNWxZM2lWRHNCQmNwMDJxU082LWhld3ptWGpxTWxqN0dKWUZVM3FYVUk5UmU2YVVlWktYeUJzWFBDQ0Yza0lDTXFwdnVGYjNScg?oc=5",
+      "source": "Finanzen.net",
+      "ago": "1 Tag",
+      "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     },
     {
       "title": "Apyx Medical Corporation Announces Commercial Launch of Apyx One Console in Europe",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDY5Ym9wNmp4cU0zY2Vnc1lPeHg5Qkw4ZDE0R2VOZFlZeENTd24yQWt2MS04YlhDWmxndmZzOFJwemNtMFl2MVpvYkJGX0o2c2ZVNkJBZDhxT1JHNUZMSmFDbll5b0xoMHBQZzlTVThuR01iMmp4MzVuQ2xod0FSamxCcS1oc2NVQ1NRdVJCR3YyLXBfXzNaWFlZanYwSHlqSTl1eU5xdlBfODNr?oc=5",
       "source": "Nasdaq",
-      "ago": "13 Std.",
-      "group": "Apyx / Renuvion / AYON",
-      "summary": ""
-    },
-    {
-      "title": "Apyx Medical Announces CE Marking for Apyx One Console",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVlB4TmJzeFlYYXhCd1dYOUkydTc0RzA5cVVIYl9QTnBNaVZndWc5WVNSMHdLeXgtYlhNU2pySUN4M3VWZUhVOXZXTld3WThXdVBuMjZSckZNOUdGMHZYdnNZSS0ySlgxOEhJV3JYLWduekhGV1IyNjY3Zl90ajVQRDl1X3dxOXR0ODNaRWx0NEJ1UjdEOXlNZFRjQU8tblp4YjNVU29BTU5ndw?oc=5",
-      "source": "TipRanks",
-      "ago": "14 Std.",
-      "group": "Apyx / Renuvion / AYON",
-      "summary": ""
-    },
-    {
-      "title": "Form 8K Apyx Medical Inc For: 28 December",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa3lPMDVPLXJMWnI1VkNPV2hsRWVVU3BQS2JUNTVoZmQzRjQxT2lrT2Eta28wV0JkVDZxaTl3QlZNVXppeVFYM2NTYnFXVW1Takc2cDJ6dlc1UEVzdWtxTk5ZdGxGc3IzRzJJSGE4NDVwbGNNZDRWWno0Y0NiSk9rNUdFaTlBN3pTWHctbHp1Qjk0d3FtODM4WlBBMlYzUmJST2xZ?oc=5",
-      "source": "Investing.com India",
-      "ago": "14 Std.",
-      "group": "Apyx / Renuvion / AYON",
-      "summary": ""
-    },
-    {
-      "title": "Apyx Medical announces EU CE marking for Apyx O...",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORVhzdi15MWRXZ3JpalhVejZSV1VYNVUwWDdXaE56WWdqRl9YOU54a2xjSUFaa0JMSkVHVlZvRDB1clppTWpMd1RCbElSOWt2bkVDTTdWcmY3ZGp6eVV3cHQ5UzRvaDM4Q2V6ZUNZQVpzbVFZbUdHOEhfQjROT2xsWkR4aDZ1Z3hVdlpnSVRqclotNHlnWVA0?oc=5",
-      "source": "Pluang",
-      "ago": "14 Std.",
+      "ago": "1 Tag",
       "group": "Apyx / Renuvion / AYON",
       "summary": ""
     },
@@ -95,71 +159,39 @@
       "title": "Solta Medical - Energy-Based Aesthetic Devices",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hdEZIX1JGU1VTZ2s1Y1FjR1p1Ykh3c3FWcnFFR3hEbWFWSFJNX2VPOHVOc0FCVExtTTNDMWhzUm8wUFEwY3gyWQ?oc=5",
       "source": "yespress.io",
-      "ago": "16 Std.",
+      "ago": "1 Tag",
       "group": "Skincare & Geraete",
-      "summary": ""
-    },
-    {
-      "title": "Clinical Precision, An Artist's Eye",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtUndlRzNTSmN6N0thd3FHVnJXNVZzZHNsdGJYTGUtdlZmUnFWd1ZGUVpFNVIyaDNSOHU0Y3BubkZTUzV6dkcxZHZBVVJ5NGJLSVhUOVRkUzNfVUg1Z0xMNnpnQnRHd3FlU0ZtWGVrSnVYMThHX0xv?oc=5",
-      "source": "City Lifestyle",
-      "ago": "19 Std.",
-      "group": "Markt & Kongresse",
       "summary": ""
     },
     {
       "title": "Integra Lifesciences Holdings Stock Price Forecast. Should You Buy IART?",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9qZTZqcXZmLVBIUDZhUjI1bFl6NVdXRVRRaHR3STFJZ3ZIelcwMHhSX21HMy1XVDVIVER3alJrbzFnNGhQVTNjMA?oc=5",
       "source": "StockInvest.us",
-      "ago": "4 Tage",
+      "ago": "5 Tage",
       "group": "Integra / Lipoelastic / Absorbest",
-      "summary": ""
-    },
-    {
-      "title": "FORMED ist Partner der VSAPS 2026 Konferenz.",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZZUFKSGVybXRvNTY0OGxPRDRLam1PNjNJZ18zSWtsTjN2cFNTLXA4SjRYQTZ2WUpJcUlLa2p1TDVZSzhILUVHal84YjZZUmVvTXM4MzNvM2NuRzUzMFBOVmFGSlkyUTYtY3d4THJCQUxqRHR6dkE?oc=5",
-      "source": "Vietnam.vn",
-      "ago": "4 Tage",
-      "group": "Branche Schweiz",
       "summary": ""
     },
     {
       "title": "Integra Lifesciences Holdings (IART) Jumps 3.7%, GF Score 76/100",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNG5mSEt4Uk9GTkQ3RVFHdktPYXRoZ0RQMjQ1MkhuczJsWS1yVGFZQTNJVVVGdHYxNDctenNmMjVjZlczeDN0WFNCZTdwU1VHdnJyZnZhY21BeERBb2hELU5NTVNpdDRLQUhoLTNXNGp3Z0JNanM2em1ucUZIR3ZXS0xCZ0VaaGlabmc3djFxN0E3YmY3Q21pVjRGcDFIZw?oc=5",
       "source": "GuruFocus",
-      "ago": "5 Tage",
+      "ago": "6 Tage",
       "group": "Integra / Lipoelastic / Absorbest",
-      "summary": ""
-    },
-    {
-      "title": "Beauty Updates: Sacheu Launches Lip Maxxer Oil Stain & More",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbkN2ZVR0QjR0Sm1CYTZXdkRqSmZ4QzJvQWlrNUdSYXFRZUFhYjlnelZ2QnZwOVNLenBxR1ZlQmh4ZzRSTjU0MWwzSm54YWpXMXpHdHFsOVd0dVlzVTZ0bU91NzFVMkdYX040TkNTcDZ2RXR2XzBXam5xMmtULTE1Nw?oc=5",
-      "source": "BeautyNewsDaily",
-      "ago": "5 Tage",
-      "group": "Galderma Aesthetik",
       "summary": ""
     },
     {
       "title": "La Mer bets on clinical anti-aging, can Estée Lauder return to growth relying on high-end skincare? | Frontline",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBya0lTOTVUYVRsQk5IZUZrYlYyOEFXeFdQUVpuWE1qbDZwclhCdF9PMkFnMHd1N3BhaVAtSzk1NldRNUxDOEI1czdyVm1Pb01Ub1Jj?oc=5",
       "source": "36Kr",
-      "ago": "5 Tage",
+      "ago": "6 Tage",
       "group": "Skincare & Geraete",
-      "summary": ""
-    },
-    {
-      "title": "Horror-Operation: Influencer bekam angeblich weibliche Brustimplantate statt männliche",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWklwbUlaRk85RXNudmlmWkhKQkU3bXdJbzdXYmxIVDZHNDU0OUxjdXBvalo4OVpXZURhOEVOTV9IVGFTRlZlNmZGYlp4cEtYc2xCNFdfeThWMFVqQVZUNWFvaTVxeHB3eGNDNE9jWFlqZ24xc1pxUW9qVDVtSGRSWk8zMjhBYjlzdUFqMk5INllWZ2g4dzZRSzl6elp5SnZIVTk4aXdudm4xUQ?oc=5",
-      "source": "fnp.de",
-      "ago": "5 Tage",
-      "group": "Branche Schweiz",
       "summary": ""
     },
     {
       "title": "Jet Zero beantragt Musterzulassung für Nurflügler Z4",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM3k3SUpRcDBGMGFzWXZYejJuS1BicXlBQ1R2cTl4aUNNNUF1RVh6SS1OMzNiYkxJand5cE5Dejg5UXFhR3VaTVhWeGd1Z0M1aDVQWklodVRwemJrOWx4YnViWE1Ja2hzT3VHcEVaaC1WTVlFQVYzVGtQVTBsSG9BOF9tRmNSZWxuSVBzM0hnR294alpyM3ZIZnFHOW5XeG5G?oc=5",
       "source": "aeroTELEGRAPH",
-      "ago": "5 Tage",
+      "ago": "6 Tage",
       "group": "Fett & Liposuktion",
       "summary": ""
     },
@@ -167,40 +199,8 @@
       "title": "Integra LifeSciences Holdings Corporation Market Cap – NASDAQ:IART",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44MlR0Zk9MNTh1U2tzdXlqRmljeWRyVmVFQmo1VzhwRU1vbWtIM1ExcFlrNkdBX2VJVmxyUHVXVDdxdGZWclhtWEdvb0RZRmN1RG5UQkp0amlSN19lU0FObU45enJxTk5WeFJkOERLNVFuRTQ4c3BGa2JR?oc=5",
       "source": "TradingView",
-      "ago": "6 Tage",
+      "ago": "7 Tage",
       "group": "Integra / Lipoelastic / Absorbest",
-      "summary": ""
-    },
-    {
-      "title": "Establishment Labs Holdings Inc. Market Cap – NASDAQ:ESTA",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXQjRpUnU5enZmTGsxY2FzYV9pV1JrQVZzeVFpb1ltNnFBQjBkUXMtSUVtLTdSWEpKRnhlUjRVWGExOEF0WHh6RWJzY0RFYWQwUnFGN2dSTFJWZkVwUDhtNFRKV1ZkTWNQT0lPcy1rZUFwTU5mdXpWdG5R?oc=5",
-      "source": "TradingView",
-      "ago": "6 Tage",
-      "group": "Motiva / Establishment Labs",
-      "summary": ""
-    },
-    {
-      "title": "OBOCY Stock Price and Chart — OTC:OBOCY",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QU09rTHU4dUdyQjQxaURLQzhuQVA1akpsdnNNVTVVbmxhOG84TTZqenNmZ0ExUm1SSnVxaTJGR3FZRncza0RlM01RcUp5aUNyMUxHNHk0LTlPYzRFVldWaG9JN2Y4M1h0bTNPeGJCMks4TFR2RGc?oc=5",
-      "source": "TradingView",
-      "ago": "6 Tage",
-      "group": "Motiva / Establishment Labs",
-      "summary": ""
-    },
-    {
-      "title": "Establishment Labs Holdings (ESTA) Jumps 4.5%, GF Score 76/100",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbXRQbVJYNWFtM0FpZjVpaHA2V09nWHlBZ1pWM1ppaDFQbVlHZXFVa0NBMUJyT2ZZVmpuWW9BME1zX19GdzlXRm42T2R6ZkxRa0JuVVp6TWhkeW5SZEM5SVJocktDTUhGcU90MXJ5a1kyX0pwX2VBWFVBWXZqRmVKUnVQSkpkR0FWektOMHN1TGtRUjZWSnd2d294RQ?oc=5",
-      "source": "GuruFocus",
-      "ago": "7 Tage",
-      "group": "Motiva / Establishment Labs",
-      "summary": ""
-    },
-    {
-      "title": "ESTA Rejected at $71.96 Resistance, $59.73 Support Next",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNENaUlVPVkdDY1NtZldGMk8xT25SUVZ1TzZHQU5EOGh2dFJkWlZBcTVrajFCZ1QwQWNldjNNeFNnX2l5YzAxWno3UzVRRzlxdU9HLUxMVXFYNGlfWnpXU0hpNEQtRURCUE1lcFFTS1h0UV9VX0sxazh0WDMwUXFQY1VoMmJUZDJrakZNVDhMQVdtbWVLZmJvRW9SSlEwSjZRZldwNl9oZ3JKV3hxYlRVMnd3Z2kwQVhUV1JsekN2RGxiM2cx?oc=5",
-      "source": "Stock Traders Daily",
-      "ago": "7 Tage",
-      "group": "Motiva / Establishment Labs",
       "summary": ""
     }
   ]
