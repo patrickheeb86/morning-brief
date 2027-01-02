@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T01:57:33.670970Z",
+  "generated": "2027-01-02T02:04:07.628318Z",
   "forex": {
     "eur_chf": {
       "rate": 0.9209,
@@ -13,8 +13,8 @@
     }
   },
   "bitcoin": {
-    "price": 49143,
-    "changePct": -3.341739256719035
+    "price": 47184,
+    "changePct": -4.028547304670195
   },
   "stocks": [
     {
@@ -44,18 +44,50 @@
   ],
   "news": [
     {
-      "title": "Brandi Glanville returns to OnlyFans to help cover medical bills",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONTM1MFJVbzJpYWFoa2dyMjdvT3VKc29rb1hzUU5xZFR4RERpdUxMQjNmTFVVN0gwVmZ4YmQ4RG55ZEtBekV2LWpxRTlDN0daRnhRd0V3UlNmak1MdE5yNG10NHlGQUlYZFRsU3VRSF80dHhlMkFRVjN6Nk0tX0hrX2FLTHI5UmxHUm5sSGNHakJQWENCN3lxU3Z1VUQ?oc=5",
-      "source": "dukagjini.com",
-      "ago": "2 Std.",
+      "title": "INMD Breaks Below $12.48 Support",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWkpIMkd5eTEyN0R6UHh6eW9KZDh1MWtIYVNEMFNPZW51QTZhQzFrelUtdlI4TEtRSmtjMl9aaEJ5blBIaFBmWFBXM1FJdEc1SDEwbXo4LWRvM0RqeEkzYUZuU1gxN2NNZjJGVi1aNHllTkFTRllKRFFSallUbXBMWUxycE8xMlk1MzRUc1JHOTZjOVF5ZDg2eVRkZE9HZW00amhiNTUzTmRfeDNUbFBUV0kzbDNkaWZoRUoxMGNZQQ?oc=5",
+      "source": "Stock Traders Daily",
+      "ago": "5 Std.",
+      "group": "Wettbewerb Aesthetik",
+      "summary": ""
+    },
+    {
+      "title": "Latest Trending News",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPUmFQbF9vVjJvem5aN2hMNDk2OC15OUxtSWJxbDhsdFZJQW9LQkV1a3JjYlZrbmpvQ09HTEw1N0pSaDFxalJ3R1BUdFNsWUpfMHUyVlQwcEFNb2lQcUNqX0xDYkhSNGM1VUMtb1ViMlNDTktqSDZRWjhfc2ZRZTJSRnEzWE5jYlJwUU5Ec0todG1KRDQxeHMyTU5kOGpCcUtjV0N5SmE1QUR5cGM4Y3lmR3U1azc1LXYyTHR2ckdRbmRkS1k2c25sS2o5OE54eUpmYzd0eUk5ZzhzUDNGRS1aWko4ZWRjWXQ5YWNFc0J4MnZ2SXJpSHplNHhhclFiS2pmTXd5OUZDRkJHYTFMaS1Fb0swOA?oc=5",
+      "source": "The Sun Malaysia",
+      "ago": "6 Std.",
       "group": "Markt & Kongresse",
+      "summary": ""
+    },
+    {
+      "title": "Brandi Glanville Returns to Onlyfans To Fund Breast Implant Removal and Oral Surgery Amid Financial Struggles",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNczhLclllaVgxQ29rTUROcTVWR29RTWI1MG5oRlRBQnNvUjdVMG5pSGxkWGJ6V1Y5czR1M0RWSWFod0J4TS00TDExU0JvNXptWG9Sa2JnaS10aWlWX1N2M0IyODVQLWRpRmg5V1NnaXNDaUpicTRDbGpDdkhhNGxsM0JCLUNiNEQ3?oc=5",
+      "source": "International Business Times UK",
+      "ago": "12 Std.",
+      "group": "Markt & Kongresse",
+      "summary": ""
+    },
+    {
+      "title": "InvestingPro Fair Value: Rechtzeitiges Warnsignal schützte vor Kurssturz von 38 % bei Apyx Medical Von Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMkUyUFhSRWNMN3NoSlVqTmU0UmlEcWYyS1Vmc0prWjRsa1prOTFRZmN1S24tY3p0X1RNNUE2dklxbTdWWkZfejVjcEpCTm5ldDdtclZ5aGlRYWRhN3pCZW1lY041NmoybVE3X1EtR0tqa3VNNGc0RHlMOTctTDNjbnpSa2dMTUJpS2s3a2FTbG0ydkFHMGhWVlhBekhWNFlEVVkyUHdFTm9GN3M1VG5PcHJVMGVzcHo3LXlmdjJGVHV2QXBzX0h2UHM5UVJHbmZUekRrN1RVeTdBUVlrY2FsYlFYQlBiWTNLaTM2cw?oc=5",
+      "source": "Investing.com Deutsch",
+      "ago": "14 Std.",
+      "group": "Apyx / Renuvion / AYON",
+      "summary": ""
+    },
+    {
+      "title": "Richard Caruso - Founder and former chairman and CEO, Integra LifeSciences",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBhN2ZUZ09oUWp0NkhRS3p6Z0MxdW8tQ1ZEZ3dtSE1BN2FuSzQta1lySEFqaEpUOWhjRGY2SW5WVFJJNTJvcDNlN09n?oc=5",
+      "source": "yespress.io",
+      "ago": "19 Std.",
+      "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     },
     {
       "title": "ESTA Rejected at $71.35 Resistance, $59.45 Support Next",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUWgwclV5emlZOUNUZl9EaC1feFY2eHN5WWFhLWpXUUpBTE54d0oxVlBIdDNCZlM2T1ZBWHI4YzcyZ0hzeFhYU1Viajd0SVZjSnBOTklZckc0N3lHNm1HWWJfRzFHc0dDSGZtNlQ4c2Rad05taXRWMU4td2xOQktzbjFXS1g1U295VkFKOWlQYXhSWFB4dkh5UFhIWDRoYlJoVHZYaXl5MGhLajJrVjhJYWZDNXZfVWF1eHhBa3pBSXNyZUFVd0E?oc=5",
       "source": "Stock Traders Daily",
-      "ago": "3 Std.",
+      "ago": "1 Tag",
       "group": "Motiva / Establishment Labs",
       "summary": ""
     },
@@ -63,7 +95,7 @@
       "title": "Freedom Broker nimmt Apyx Medical mit „Buy“ in die Bewertung auf und legt das Kursziel auf $3.40 fest",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vdHhQOUp5ajhPejJRcEtQRDZlSkZ4X0x2QkhjYkRsWGx6OGRzcUtweGdNcTM0QVR5ZmtzOXU4bjZ5NVpra2pMSGt2Wmc5OEZ0OW8xYnBMRWM4aW5vdzBDV0REVWFfYkVDXzhRbQ?oc=5",
       "source": "TradingView",
-      "ago": "5 Std.",
+      "ago": "1 Tag",
       "group": "Apyx / Renuvion / AYON",
       "summary": ""
     },
@@ -71,23 +103,15 @@
       "title": "Freedom Broker initiates coverage of Apyx Medical at Buy, sets price target at $3.40",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTzFaa21Ud2ZELUJsRzZNU1dTSlpZMG51TVFhMWxickVZU2kzZDhCOUZTSzNEVnpadmwyUS1ja2puWGhLZ1JsSmd5SGNKNkZ3cjZaMWZLakxXcTJzNldWY3Zvck9yTF9YZ3BLTWp5NWFZZWtyNEF2R1hyNUR6MVZGZ2pjZTQ2Y2ZHZ0YwNTJXWDRSdER1SWxLb3UxWExObmtwWUpDbFEwQWJZVFB2czI4N0RYOUxVSHBhQjBsbl9RN01jZmxhcnN3aGF4cVFSSWp6VzdWcUFmSTlxM2xX?oc=5",
       "source": "TradingView",
-      "ago": "5 Std.",
+      "ago": "1 Tag",
       "group": "Apyx / Renuvion / AYON",
-      "summary": ""
-    },
-    {
-      "title": "Brandi Glanville Restarting OnlyFans As She Struggles to Pay Medical Bills",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQXREbFhBeGpLUFhDYlZJbGlyX2xSdmkwMHlRa2dCVENvSVh2SmxqVUFhOEZuTUhROWdoWEpUaVhuTVZnTkpYZlNwX3Qzems4TDhkQmVpekgzaUJ4TkVBX2xjZU5pWUh6eW94dGpHU1A2Ri1SR1NZdmdjczN2R096NElFYnZ4ZU1OaV9idA?oc=5",
-      "source": "AOL.com",
-      "ago": "6 Std.",
-      "group": "Markt & Kongresse",
       "summary": ""
     },
     {
       "title": "Moshe Mizrahy",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBLX2FOY3Zvakc1dVZta3B2T1JYanEwY1U5R0ZEWTlJZ19ILW5zZ1ZoV2REQzI5dXNZR2hYQ3V6aXNtV2U0S3c2Uw?oc=5",
       "source": "yespress.io",
-      "ago": "9 Std.",
+      "ago": "1 Tag",
       "group": "Wettbewerb Aesthetik",
       "summary": ""
     },
@@ -95,31 +119,23 @@
       "title": "Freedom Broker initiated coverage on Apyx Medical with a new price target",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTjZjamRmaDJoV1JUQTJ4emFsSDBiOVpydE55T2RvemJaRC16eERFU3pfSXFRMm9UdWwtTDNPVTBkSzFvWnBlTTU3RXYyTDJ0UnExMkNtbjdWNWZLVGtOLURpWWpMTXFhdmZkY21RaHZUVk1UWlQ5MGJyaVd2U2l6Vzd0MGNCZnI5NG9zbUN4SFhBSnNwV0RSR1FIdTVzS1pFdFhUXzhB?oc=5",
       "source": "Quantisnow",
-      "ago": "9 Std.",
+      "ago": "1 Tag",
       "group": "Apyx / Renuvion / AYON",
       "summary": ""
     },
     {
-      "title": "Freedom Broker initiated coverage on The Beauty Health Company with a new price target",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQczN4MHJIMGk2YTVVX1Bpb2Q2U2JJQkt1MmJIRVpYa0tXS2RVNWJYY2FUdHg3N3J5SC14VzZXZnNoSEZWVUZTZ3V3QkJIcEFzRDNLNDZsZmtWR1MzNElLODNGTDktbzVpdnlwZHFDX1Y0eVRhLXhjQlQ2Qk8tc3hRWUpPY0FYbmIwekpIbWNwNVZ5OGI5bjhlaEZMVzhaS1RnTk8zLURHZ0JCTTFOOFo0?oc=5",
-      "source": "Quantisnow",
-      "ago": "9 Std.",
-      "group": "Apyx / Renuvion / AYON",
-      "summary": ""
-    },
-    {
-      "title": "APR Expands Beauty Tech Ecosystem with the Launch of medicube MAXTRI, Its First Energy-Based Medical Aesthetic Device",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONGNDeS1BNFktOWkyRkk5cWh4V3lsT1VSRFJRVFZaODc5cTNZbUxhTFB6STRRUVdzTlJWYndFdUlfX2hJV2tyUEExXzhKdXJJTEZmc3NXcDVTaUt6RC15X1FuOXh2dVZTSnowd3k5UllGOUNTcExYUU0wMDJiNVdoY2VnVkNPTWo3X3BkTXZzVmZlWXk5dFI4d2wyWENZOEl0dVdTQi1kMGVaR2x0eXdzeW5UWFhTT1RaMWZtblp3X3FaelJpR1BPcVBkMmlxOWlaR0RoMWlOdF9yalg2aFExaDNfd1ExM2gxb21jVm1qdTQ3Um1SS1A4WGRHcHI?oc=5",
-      "source": "Press Release Hub",
-      "ago": "17 Std.",
-      "group": "Wettbewerb Aesthetik",
+      "title": "Nachfrage nach Periost-Elevatorien dürfte bis 2035 mit mehr Traumachirurgie und Zahnimplantationen steigen",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUUxlbUZBSVFwb0dRNndwZlZ2Tmo3Z0VMUzFMYjdZVFhiN1BpblB4eU1nU2gwaFUwU2pjUF9zRld6cnczdS1JYmoxalVGeldXbFQ5b1k0YVFCZG50SU5tZGdwSDI2dHF4VkthakVxUnFoTHZTeWdtVWtQWE5Wa3ZQQUNWcWpiaTZsaE13TGlHblBaUXAwQmtqRU5LdTJxOGVXOXNvRVI3R01pWGExV2NvWEJtVjdTNy1paDlJeUFNYU9IbXc0b0hQQjJ5WGJ0MkFkcGk2RHA3U0F2bnhJM2ow?oc=5",
+      "source": "IndexBox",
+      "ago": "1 Tag",
+      "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     },
     {
       "title": "Swissmedic – Boehringer Ingelheim ruft Charge 501194A von Jardiance Met zurück",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMEI2WEVITktncXZteGpuc3MwUnNQV3d2TGpwN0hmcEROSkJUOWtRM0xGQUdqZzViWEFEZHp5aHFJeDItMGlTME9ueDJkbzNPTEE3VUNzd0dNVkRlVFhCanRzaHlLRkhSUnpkYnYyVjFRZWNXQlFOR1FKaVZHX3FFQ3E1WQ?oc=5",
       "source": "Swiss-Press.com",
-      "ago": "17 Std.",
+      "ago": "1 Tag",
       "group": "Regulatorik Schweiz",
       "summary": ""
     },
@@ -127,7 +143,7 @@
       "title": "Die Schweiz in 60 Sekunden | 31. Dezember 2026 · 09:00 Uhr",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFM1pNTU5fZHh6ZnRSRi1FTzU5OHpIaS1aaXJOeWx2b25LMENtYnpLeUtTeExKY1o5bWFYSExFZjlMdUJsOV9qdzFkc2w0VXdKXzdPLUxyMU9ONUJ2c1dXOUFhN0Vac1J6OFHSAWpBVV95cUxQRTNaTU1OX2R4emZ0UkYtRU81OTh6SGktWmlyTnlsdm9uSzBDbWJ6S3lLU3hMSmNaOW1hWEhMRWY5THVCbDlfancxZHNsNFV3Sl83Ty1McjFPTjVCdnNXVzlBYTdFWnNSejhR?oc=5",
       "source": "imTicker",
-      "ago": "17 Std.",
+      "ago": "1 Tag",
       "group": "Regulatorik Schweiz",
       "summary": ""
     },
@@ -135,7 +151,7 @@
       "title": "MAYPHARM Introduces SKINCOLLA ECM RE18, Bringing Organoid ECM Technology to the Next Generation of Skin Rejuvenation",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUEFWeUVmU0xSVk5BeEJlRUt6VWlaeW82ajRqc2lvM3BSN2xWeDlWQWduM1ZQNTA5YWlScW5WUnFkSWJmV0NUSmllbDlIenBTV2wtRThRbUswRm1ISmptRFVtOW5VdlI3YXJDdjFWQk5aM2Y1TkhFLWZoRDJXdE1Kb2tNcGdROEVWbmhWS2dPdGJPSnNMR0ZUaHNMYU84ZmJuQk5ObUN0a3JxWVdEVGFzQVpVWUxQdV9iVm1menMxSUFfOF9RVHU1OGJlX0VCYWJCbVJ5eWwzYkRvd3B5eFBrTVFfNDZrOU02UFhmV1U1N3pZSnIwVURscUprTQ?oc=5",
       "source": "Press Release Hub",
-      "ago": "22 Std.",
+      "ago": "1 Tag",
       "group": "Galderma Aesthetik",
       "summary": ""
     },
@@ -143,7 +159,7 @@
       "title": "Establishment Labs Holdings (ESTA) Down 3.1%, Now Undervalued?",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM2JhbHkzajJPZFZUeUhvc0lGZWFWWmtrY3RpeEhYang1WFVLVUtqaWhrb21Vb3Vyd0V3RmJxdGlkLWNZc1AxMVlreVI0YWI3RGdsQnlWSjM3NTdES1Znb0s2RERlcU1xY0JyalIycmZPa3dBVHVkOG1XNmRwbXRpSlh5VkNiLWIxNmNlS2J0Qnd3eGdMeEZQQU5Obw?oc=5",
       "source": "GuruFocus",
-      "ago": "1 Tag",
+      "ago": "2 Tage",
       "group": "Motiva / Establishment Labs",
       "summary": ""
     },
@@ -151,7 +167,7 @@
       "title": "Swissmedic-Rückruf: Diabetes-Medikament Jardiance Met unterdosiert",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeWJuVzQyb1Q4V2YtZ2p5R0lKQkV6VUtMMUpIUVFFMjQ1dU9pWXM2d2lleEdJdm5ENllNTWcyT3lIMFRLMkNEQ1RFRWJncHJUTmwyOEdrOVFCcDh1Vnl1S3BjR003bzNMTTd4aXFJaWtVOGFMSnUyRDVCT0M1Nk4waGVQV1l3VWk0STQtWVpHR25FalZ1REFacTEzSi1TbWc2SzhEQWF2dnXSAbABQVVfeXFMTmoyWnZvUHV0VzhTTnVDWlc1M0dCLVF3V3Jya0hFckJqcUM1NUMtTVl6eVlCYUlCMVRSM3dOMTZyUFhTOUdBb01fRDR2UHpOM1ROa29CajI2cGdCTXVBdmdsd0NUVms2bTNtWENQcUZ5dWFoQXdmV2Y3b1ZLZUdNaXE4MzNNemc2TFJaRWtIMXJ2cUI2WkU2N0NUYkdab0QzbGU3dWlyZGdWaHdXaDR1OXk?oc=5",
       "source": "Unfallmeldungen.ch",
-      "ago": "1 Tag",
+      "ago": "2 Tage",
       "group": "Regulatorik Schweiz",
       "summary": ""
     },
@@ -159,7 +175,7 @@
       "title": "Swissmedic – Boehringer Ingelheim (Schweiz) GmbH ruft die Charge 501194A von Jardiance Met, Filmtabletten 5mg/1000 mg bis auf Stufe Patient vom Markt zurück",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yS0RzMG9GU1o4RG1vX0pKR0FKdWlwOGRPRjA2emlkNFVhSWZQc2xuSnMtYXF4NTFkQll2Y3JXYmVOMUZxUmFlamxET0IyY2VTOWVNR0hn?oc=5",
       "source": "admin.ch",
-      "ago": "1 Tag",
+      "ago": "2 Tage",
       "group": "Regulatorik Schweiz",
       "summary": ""
     },
@@ -167,7 +183,7 @@
       "title": "IART Holds $12.57 Support, Eyes $15.91 Resistance",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ0MxWThCZ0p1dEsxUXZqWXp3Q0NId2xEYUhZOVJvaXJmWHZEY3RKLWZNa3FTMWhBaHNFWnE0MUpHRHc5cUpPUEJhT1JrZ1Y2cG9TY19EaUlOQ2tuczkyNjhiU0FWV3kzQkttbWxNSHMxWC1lNDF5eWhYNDFOVnBXS29yb1dnbzlhbzJuUTlFLTRnUzNIeTlmM3NYM3U3b05XRm43UXJkdnJuN29WZllfYzFBblBwWGh5aHg1RUh6M1hWUnRuT084QnI2Nzk1c2V0N29z?oc=5",
       "source": "Stock Traders Daily",
-      "ago": "1 Tag",
+      "ago": "2 Tage",
       "group": "Integra / Lipoelastic / Absorbest",
       "summary": ""
     },
@@ -175,7 +191,7 @@
       "title": "Powered By MRP - Aesthetic Equipment Marketplace",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB5ZHFOaEpKc0V5ZHpQUEZqTjhoVHFYdzdISW15UTBaZVVheUxxTTEwRGNsckNmUG1VdGQyeDlpREdCYVRSNnhnS1Nn?oc=5",
       "source": "yespress.io",
-      "ago": "2 Tage",
+      "ago": "3 Tage",
       "group": "Skincare & Geraete",
       "summary": ""
     },
@@ -183,24 +199,8 @@
       "title": "Meet the Chinese planemaker aiming to break the Airbus-Boeing duopoly",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnVGTE9DdkFYbWZNSjRSRUsxdW4yM2w0VG9zZXpNM051UzN4WFVGbk0xTTdKZ3hZcmFnLXppWGtwYVVTaEhENmJJMUNpTjY0UXp1NTRGN0IzVElHSFJaSEhaODNUdEx5cXA5dmFLNmdOeWpWUF9FSmp0NVNEb3Vka2RkTmE4a2pEOXJDamlDT2pOUmhDV3poSWpYb01wN0JVMm1oa1l6WFFnZDJ0?oc=5",
       "source": "Politico",
-      "ago": "2 Tage",
-      "group": "Fett & Liposuktion",
-      "summary": ""
-    },
-    {
-      "title": "B.A.R.E. Essentials Spa Announces Exclusive Thermage Skin Tightening Access in Windsor-Essex-Tecumseh",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQTVpIdE9aTTUxUHRQNWZjM25QcTZXSC1qUndETUEtZ2F1cklyendudy1WV0d4SzBFa1lva0l5WlVlQUdNWE1tZVBqTkQ0MXNoc3c3eEpvOHc2MGdfMUlYWTh4czF1UmJ6ejJObnV1TDNzbWg5dVNMVnI5X3AyRXBzd1V2QUxabm5uejk3eTBZQ3c4WFpMQy1GSzFkd3VlRkNxYzFPN3Y1TXd4a0tPbVdOVFg0RTQxZnZkVGFGVWhlSXVvOXNGNmctVTdERENsbU5aNGFLYnoxcTg5N2hPOWExMDZaZTRHMzFzY1BhRVBSWmVZUFFYREhSaWV3UEh0Ynh2OF9wZ05jVjFOU2tiSTItQ0ZXMXJUWlRianZZWUZ3?oc=5",
-      "source": "WBOC TV",
-      "ago": "2 Tage",
-      "group": "Skincare & Geraete",
-      "summary": ""
-    },
-    {
-      "title": "Establishment Labs Holdings Inc. Marktkapitalisierung – NASDAQ:ESTA",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1weFNXSWVWSUM3bjNqbjc4UUd3QU1hb2w3dWwxN0JENU50dVN3VFlqX3NoVExJMlZHQmp6Q3RjS3ZtaVJidnBLUF9PRkdCbHNUZDVnWWlDaDNXdlNBM1FVTmMtZGI2OVBDRFFTOHVDYnNpd0haVTZtbg?oc=5",
-      "source": "TradingView",
       "ago": "3 Tage",
-      "group": "Motiva / Establishment Labs",
+      "group": "Fett & Liposuktion",
       "summary": ""
     }
   ]
